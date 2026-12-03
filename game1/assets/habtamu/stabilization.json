@@ -1,0 +1,693 @@
+{
+ "_doc": "Per-frame horizontal draw corrections in source canvas px (see game1/tools/build_stabilization.py). Positive = draw further toward facing.",
+ "animations": {
+  "character/normal/idle": {
+   "mode": "heel",
+   "dx": [
+    -75.0,
+    -28.0,
+    17.0,
+    63.48
+   ]
+  },
+  "character/normal/walk_forward": {
+   "mode": "torso",
+   "dx": [
+    -49.0,
+    -17.0,
+    25.0,
+    59.0
+   ]
+  },
+  "character/normal/walk_backward": {
+   "mode": "torso",
+   "dx": [
+    -60.0,
+    10.0,
+    73.0,
+    119.0
+   ]
+  },
+  "character/normal/jump_start": {
+   "mode": "torso",
+   "dx": [
+    -73.0,
+    -2.0,
+    67.0,
+    89.0
+   ]
+  },
+  "character/normal/jump_rise": {
+   "mode": "torso",
+   "dx": [
+    -31.0,
+    -12.0,
+    29.0,
+    89.0
+   ]
+  },
+  "character/normal/fall": {
+   "mode": "torso",
+   "dx": [
+    -20.0,
+    27.0,
+    64.0,
+    95.0
+   ]
+  },
+  "character/normal/landing": {
+   "mode": "torso",
+   "dx": [
+    -18.0,
+    25.0,
+    43.0,
+    64.0
+   ]
+  },
+  "character/normal/volleyball_landing": {
+   "mode": "torso",
+   "dx": [
+    -31.0,
+    49.0,
+    90.0,
+    89.0
+   ]
+  },
+  "character/normal/attack_1_left_punch": {
+   "mode": "heel",
+   "dx": [
+    -10.0,
+    20.0,
+    54.0,
+    84.0,
+    65.0
+   ]
+  },
+  "character/normal/attack_2_right_punch": {
+   "mode": "heel",
+   "dx": [
+    -12.0,
+    43.0,
+    92.0,
+    130.0,
+    76.0
+   ]
+  },
+  "character/normal/attack_3_kick": {
+   "mode": "heel",
+   "dx": [
+    -15.0,
+    -34.0,
+    5.0,
+    57.0,
+    54.0
+   ]
+  },
+  "character/normal/block_student_grab": {
+   "mode": "heel",
+   "dx": [
+    -70.89,
+    -4.0,
+    5.0,
+    16.49
+   ]
+  },
+  "character/normal/block_student_hold": {
+   "mode": "mixed",
+   "dx": [
+    -15.0,
+    6.5,
+    29.5,
+    36.0
+   ]
+  },
+  "character/normal/block_student_impact": {
+   "mode": "mixed",
+   "dx": [
+    -4.0,
+    3.51,
+    19.5,
+    31.5
+   ]
+  },
+  "character/normal/block_student_release": {
+   "mode": "heel",
+   "dx": [
+    -7.0,
+    11.0,
+    22.0,
+    28.0
+   ]
+  },
+  "character/normal/volleyball_startup": {
+   "mode": "heel",
+   "dx": [
+    -71.32,
+    -11.0,
+    33.0,
+    76.0
+   ]
+  },
+  "character/normal/volleyball_launch": {
+   "mode": "heel",
+   "dx": [
+    -27.0,
+    19.0,
+    81.0,
+    119.0
+   ]
+  },
+  "character/normal/volleyball_auto_jump": {
+   "mode": "torso",
+   "dx": [
+    -10.0,
+    29.0,
+    15.0,
+    32.0
+   ]
+  },
+  "character/normal/volleyball_spike": {
+   "mode": "torso",
+   "dx": [
+    -78.0,
+    -67.0,
+    113.0,
+    136.0
+   ]
+  },
+  "character/normal/hit_light": {
+   "mode": "torso",
+   "dx": [
+    -44.0,
+    -3.0,
+    11.0,
+    67.0
+   ]
+  },
+  "character/normal/hit_heavy": {
+   "mode": "torso",
+   "dx": [
+    -44.0,
+    4.0,
+    8.0,
+    65.0
+   ]
+  },
+  "character/normal/knockback": {
+   "mode": "torso",
+   "dx": [
+    5.0,
+    94.0,
+    151.0,
+    153.0
+   ]
+  },
+  "character/normal/knockdown": {
+   "mode": "torso",
+   "dx": [
+    68.0,
+    116.0,
+    88.0,
+    24.0
+   ]
+  },
+  "character/normal/grounded": {
+   "mode": "torso",
+   "dx": [
+    -16.0,
+    -12.0,
+    39.0,
+    108.0
+   ]
+  },
+  "character/normal/getup": {
+   "mode": "torso",
+   "dx": [
+    60.0,
+    1.0,
+    17.0,
+    52.0
+   ]
+  },
+  "character/normal/victory": {
+   "mode": "heel",
+   "dx": [
+    -14.0,
+    7.0,
+    36.0,
+    52.0
+   ]
+  },
+  "character/normal/defeat": {
+   "mode": "torso",
+   "dx": [
+    -1.0,
+    7.0,
+    28.0,
+    60.0
+   ]
+  },
+  "character/normal/ultimate_activation": {
+   "mode": "heel",
+   "dx": [
+    -54.0,
+    -1.0,
+    49.0,
+    106.0
+   ]
+  },
+  "character/normal/transformation_start": {
+   "mode": "heel",
+   "dx": [
+    -12.0,
+    49.0,
+    79.0,
+    130.0
+   ]
+  },
+  "character/normal/transformation_growth": {
+   "mode": "heel",
+   "dx": [
+    12.0,
+    76.0,
+    110.0,
+    153.0
+   ]
+  },
+  "character/normal/transformation_complete": {
+   "mode": "heel",
+   "dx": [
+    42.0,
+    83.0,
+    125.0,
+    142.0
+   ]
+  },
+  "character/muscular/idle": {
+   "mode": "heel",
+   "dx": [
+    -32.0,
+    0.0,
+    35.0,
+    69.0
+   ]
+  },
+  "character/muscular/walk_forward": {
+   "mode": "torso",
+   "dx": [
+    -21.0,
+    10.0,
+    30.0,
+    49.0
+   ]
+  },
+  "character/muscular/walk_backward": {
+   "mode": "torso",
+   "dx": [
+    -9.0,
+    40.0,
+    62.0,
+    75.0
+   ]
+  },
+  "character/muscular/jump_start": {
+   "mode": "torso",
+   "dx": [
+    -27.0,
+    37.0,
+    70.0,
+    53.0
+   ]
+  },
+  "character/muscular/jump_rise": {
+   "mode": "torso",
+   "dx": [
+    -10.0,
+    27.0,
+    19.0,
+    91.0
+   ]
+  },
+  "character/muscular/fall": {
+   "mode": "torso",
+   "dx": [
+    -15.0,
+    24.0,
+    33.0,
+    53.0
+   ]
+  },
+  "character/muscular/landing": {
+   "mode": "torso",
+   "dx": [
+    -8.0,
+    38.0,
+    58.0,
+    67.0
+   ]
+  },
+  "character/muscular/volleyball_landing": {
+   "mode": "torso",
+   "dx": [
+    -61.0,
+    34.0,
+    68.0,
+    52.0
+   ]
+  },
+  "character/muscular/attack_1_left_punch": {
+   "mode": "heel",
+   "dx": [
+    1.0,
+    34.0,
+    71.0,
+    102.0,
+    94.0
+   ]
+  },
+  "character/muscular/attack_2_right_punch": {
+   "mode": "heel",
+   "dx": [
+    1.0,
+    48.0,
+    104.0,
+    134.0,
+    100.0
+   ]
+  },
+  "character/muscular/attack_3_kick": {
+   "mode": "heel",
+   "dx": [
+    -1.0,
+    11.0,
+    45.0,
+    56.0,
+    59.0
+   ]
+  },
+  "character/muscular/block_student_grab": {
+   "mode": "heel",
+   "dx": [
+    -82.0,
+    8.0,
+    27.0,
+    64.0
+   ]
+  },
+  "character/muscular/block_student_hold": {
+   "mode": "mixed",
+   "dx": [
+    -7.0,
+    31.0,
+    62.0,
+    88.0
+   ]
+  },
+  "character/muscular/block_student_impact": {
+   "mode": "mixed",
+   "dx": [
+    -6.5,
+    13.5,
+    54.0,
+    92.5
+   ]
+  },
+  "character/muscular/block_student_release": {
+   "mode": "heel",
+   "dx": [
+    -9.0,
+    24.0,
+    61.0,
+    79.0
+   ]
+  },
+  "character/muscular/volleyball_startup": {
+   "mode": "heel",
+   "dx": [
+    -66.0,
+    -4.0,
+    13.0,
+    65.0
+   ]
+  },
+  "character/muscular/volleyball_launch": {
+   "mode": "heel",
+   "dx": [
+    -15.0,
+    12.0,
+    62.0,
+    71.0
+   ]
+  },
+  "character/muscular/volleyball_auto_jump": {
+   "mode": "torso",
+   "dx": [
+    14.0,
+    43.0,
+    10.0,
+    13.0
+   ]
+  },
+  "character/muscular/volleyball_spike": {
+   "mode": "torso",
+   "dx": [
+    -55.0,
+    -54.0,
+    127.0,
+    131.0
+   ]
+  },
+  "character/muscular/hit_light": {
+   "mode": "torso",
+   "dx": [
+    -40.0,
+    5.0,
+    12.0,
+    68.0
+   ]
+  },
+  "character/muscular/hit_heavy": {
+   "mode": "torso",
+   "dx": [
+    -36.0,
+    11.0,
+    17.0,
+    72.0
+   ]
+  },
+  "character/muscular/knockback": {
+   "mode": "torso",
+   "dx": [
+    20.0,
+    113.0,
+    159.0,
+    166.0
+   ]
+  },
+  "character/muscular/knockdown": {
+   "mode": "torso",
+   "dx": [
+    87.0,
+    124.0,
+    88.0,
+    34.0
+   ]
+  },
+  "character/muscular/grounded": {
+   "mode": "torso",
+   "dx": [
+    -19.0,
+    -12.0,
+    63.0,
+    120.0
+   ]
+  },
+  "character/muscular/getup": {
+   "mode": "torso",
+   "dx": [
+    63.0,
+    4.0,
+    22.0,
+    54.0
+   ]
+  },
+  "character/muscular/victory": {
+   "mode": "heel",
+   "dx": [
+    -46.0,
+    -28.46,
+    -3.0,
+    14.0
+   ]
+  },
+  "character/muscular/defeat": {
+   "mode": "torso",
+   "dx": [
+    -3.0,
+    8.0,
+    29.0,
+    63.0
+   ]
+  },
+  "character/muscular/transformation_end": {
+   "mode": "heel",
+   "dx": [
+    -13.0,
+    -13.0,
+    -14.0,
+    -15.0
+   ]
+  },
+  "character/muscular/return_to_normal": {
+   "mode": "heel",
+   "dx": [
+    -14.0,
+    -14.0,
+    -15.0,
+    -16.0
+   ]
+  },
+  "students/junho/idle_waiting": {
+   "mode": "heel",
+   "dx": [
+    -58.0,
+    -15.0,
+    21.0,
+    54.12
+   ]
+  },
+  "students/junho/surprised_grab": {
+   "mode": "heel",
+   "dx": [
+    -62.0,
+    -17.0,
+    47.0,
+    139.0
+   ]
+  },
+  "students/junho/pitiful_shield_hold": {
+   "mode": "heel",
+   "dx": [
+    -53.0,
+    -16.0,
+    24.0,
+    64.0
+   ]
+  },
+  "students/junho/distressed_shield_impact": {
+   "mode": "heel",
+   "dx": [
+    -56.0,
+    -8.0,
+    16.0,
+    56.0
+   ]
+  },
+  "students/junho/relieved_recovery": {
+   "mode": "heel",
+   "dx": [
+    -61.0,
+    -24.0,
+    10.0,
+    57.0
+   ]
+  },
+  "students/junho/return_to_waiting": {
+   "mode": "torso",
+   "dx": [
+    -14.0,
+    11.0,
+    56.0,
+    75.0
+   ]
+  },
+  "students/deokho/idle_waiting": {
+   "mode": "heel",
+   "dx": [
+    -12.0,
+    -4.0,
+    7.0,
+    16.0
+   ]
+  },
+  "students/deokho/surprised_grab": {
+   "mode": "heel",
+   "dx": [
+    -10.0,
+    13.0,
+    62.38,
+    89.0
+   ]
+  },
+  "students/deokho/pitiful_shield_hold": {
+   "mode": "heel",
+   "dx": [
+    -10.0,
+    6.0,
+    23.0,
+    38.0
+   ]
+  },
+  "students/deokho/distressed_shield_impact": {
+   "mode": "heel",
+   "dx": [
+    4.3,
+    -12.0,
+    18.0,
+    34.0
+   ]
+  },
+  "students/deokho/relieved_recovery": {
+   "mode": "heel",
+   "dx": [
+    -7.0,
+    10.0,
+    39.0,
+    39.0
+   ]
+  },
+  "students/deokho/return_to_waiting": {
+   "mode": "torso",
+   "dx": [
+    -20.0,
+    -13.0,
+    8.0,
+    24.0
+   ]
+  }
+ },
+ "reference": {
+  "normal": {
+   "idle": "character/normal/idle",
+   "heel_target": 355.0,
+   "anchor": [
+    448,
+    768
+   ]
+  },
+  "muscular": {
+   "idle": "character/muscular/idle",
+   "heel_target": 302.0,
+   "anchor": [
+    448,
+    768
+   ]
+  },
+  "junho": {
+   "idle": "students/junho/idle_waiting",
+   "heel_target": 359.0,
+   "anchor": [
+    448,
+    768
+   ]
+  },
+  "deokho": {
+   "idle": "students/deokho/idle_waiting",
+   "heel_target": 374.0,
+   "anchor": [
+    448,
+    768
+   ]
+  }
+ }
+}

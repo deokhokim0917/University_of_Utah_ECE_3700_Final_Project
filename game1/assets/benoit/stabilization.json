@@ -1,0 +1,249 @@
+{
+ "_doc": "Per-frame horizontal draw corrections in source canvas px (see game1/tools/build_stabilization.py). Positive = draw further toward facing.",
+ "animations": {
+  "character/idle": {
+   "mode": "heel",
+   "dx": [
+    -1.0,
+    -2.0,
+    -2.0,
+    -0.15
+   ]
+  },
+  "character/walk_forward": {
+   "mode": "torso",
+   "dx": [
+    4.0,
+    21.0,
+    -6.0,
+    -13.0
+   ]
+  },
+  "character/walk_backward": {
+   "mode": "torso",
+   "dx": [
+    20.0,
+    79.0,
+    10.0,
+    12.0
+   ]
+  },
+  "character/jump_start": {
+   "mode": "torso",
+   "dx": [
+    -2.0,
+    3.0,
+    -5.0,
+    -1.0
+   ]
+  },
+  "character/jump_rise": {
+   "mode": "torso",
+   "dx": [
+    -23.0,
+    -73.0,
+    -97.0,
+    -36.0
+   ]
+  },
+  "character/fall": {
+   "mode": "torso",
+   "dx": [
+    -28.0,
+    2.0,
+    -32.0,
+    15.0
+   ]
+  },
+  "character/landing": {
+   "mode": "torso",
+   "dx": [
+    16.0,
+    13.0,
+    10.0,
+    1.0
+   ]
+  },
+  "character/attack_1_left_punch": {
+   "mode": "heel",
+   "dx": [
+    -9.0,
+    -9.0,
+    -7.0,
+    -9.0,
+    -8.0
+   ]
+  },
+  "character/attack_2_right_punch": {
+   "mode": "heel",
+   "dx": [
+    -9.0,
+    -9.0,
+    -11.0,
+    -9.0,
+    -10.0
+   ]
+  },
+  "character/attack_3_kick": {
+   "mode": "heel",
+   "dx": [
+    -8.61,
+    18.0,
+    17.0,
+    16.0,
+    -8.0
+   ]
+  },
+  "character/bicycle_shield_raise": {
+   "mode": "heel",
+   "dx": [
+    30.0,
+    27.0,
+    26.0,
+    25.0
+   ]
+  },
+  "character/bicycle_shield_hold": {
+   "mode": "heel",
+   "dx": [
+    20.0
+   ]
+  },
+  "character/bicycle_shield_impact": {
+   "mode": "heel",
+   "dx": [
+    21.0,
+    22.0,
+    22.0,
+    22.0
+   ]
+  },
+  "character/bicycle_shield_release": {
+   "mode": "heel",
+   "dx": [
+    20.0,
+    20.0,
+    18.0,
+    19.0
+   ]
+  },
+  "character/bicycle_skill_summon": {
+   "mode": "heel",
+   "dx": [
+    9.0,
+    10.0,
+    10.75,
+    9.0
+   ]
+  },
+  "character/ultimate_activation": {
+   "mode": "heel",
+   "dx": [
+    13.0,
+    16.0,
+    16.0,
+    17.0
+   ]
+  },
+  "character/special_orbital_targeting": {
+   "mode": "heel",
+   "dx": [
+    20.0,
+    23.0,
+    25.0,
+    39.0
+   ]
+  },
+  "character/special_recovery": {
+   "mode": "heel",
+   "dx": [
+    34.0,
+    22.0,
+    19.0,
+    14.0
+   ]
+  },
+  "character/hit_light": {
+   "mode": "torso",
+   "dx": [
+    2.0,
+    4.0,
+    11.0,
+    9.0
+   ]
+  },
+  "character/hit_heavy": {
+   "mode": "torso",
+   "dx": [
+    -1.0,
+    -16.0,
+    35.0,
+    3.0
+   ]
+  },
+  "character/knockback": {
+   "mode": "torso",
+   "dx": [
+    -38.0,
+    -52.0,
+    56.0,
+    101.0
+   ]
+  },
+  "character/knockdown": {
+   "mode": "torso",
+   "dx": [
+    40.0,
+    104.5,
+    129.0,
+    0.0
+   ]
+  },
+  "character/grounded": {
+   "mode": "torso",
+   "dx": [
+    4.0,
+    8.0,
+    60.0,
+    28.0
+   ]
+  },
+  "character/getup": {
+   "mode": "torso",
+   "dx": [
+    60.0,
+    0.0,
+    -4.0,
+    5.0
+   ]
+  },
+  "character/victory": {
+   "mode": "heel",
+   "dx": [
+    18.0,
+    26.0,
+    39.0,
+    28.0
+   ]
+  },
+  "character/defeat": {
+   "mode": "torso",
+   "dx": [
+    9.0,
+    -3.0,
+    -11.0,
+    64.0
+   ]
+  }
+ },
+ "reference": {
+  "body": {
+   "idle": "character/idle",
+   "heel_target": 359.0,
+   "anchor": [
+    448,
+    768
+   ]
+  }
+ }
+}

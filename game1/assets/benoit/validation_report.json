@@ -1,0 +1,156 @@
+{
+  "status": "pass",
+  "checks": 3358,
+  "failures": [],
+  "required_asset_folders": 68,
+  "actual_asset_folders": 70,
+  "png_count": 281,
+  "attached_pairs_verified": 10,
+  "max_grip_error_world_px": 0.148,
+  "decoded_source_frames_mib": 806.44,
+  "duplicate_motion_sequences": [],
+  "manual_review": [
+    "Approved identity, clothing, orange bicycle and cyan satellite design",
+    "Distinct left/right punches and kick; body root and grounded soles",
+    "Actual-game-scale shield and large grip compositing",
+    "Complete rolling wheels/crank with same bicycle shield design",
+    "Three visually distinct strike groups with independent warnings",
+    "Alpha compositing, isolated VFX and cleanup sequences"
+  ],
+  "unverified": [
+    "Full live Pygame integration and animation timing in game",
+    "Prediction, dodge detection, damage cap and per-strike hit IDs",
+    "Physical control mapping and FPGA operation",
+    "Browser display; simulated preview rendering is tested separately"
+  ],
+  "offline_preview": {
+    "javascript_parse": "pass",
+    "simulated_renders": 1846,
+    "draw_calls": 3847,
+    "distinct_pngs_loaded": 281,
+    "both_facing_directions": true,
+    "assembled_and_independent": true,
+    "triple_strike_timeline_exercised": true,
+    "browser_display_tested": false
+  },
+  "stationary_registration_review": {
+    "idle": {
+      "measured_support_sole_centers": [
+        [
+          384.5,
+          766
+        ],
+        [
+          385.5,
+          766
+        ],
+        [
+          385.0,
+          766
+        ],
+        [
+          384.5,
+          767
+        ]
+      ],
+      "horizontal_span_world_px": 0.2945,
+      "note": "Tracks planted support sole; arm/torso movement remains intentional. Does not replace live integration review."
+    },
+    "attack_1_left_punch": {
+      "measured_support_sole_centers": [
+        [
+          395.5,
+          768
+        ],
+        [
+          396.0,
+          768
+        ],
+        [
+          396.0,
+          767
+        ],
+        [
+          396.0,
+          768
+        ],
+        [
+          395.5,
+          768
+        ]
+      ],
+      "horizontal_span_world_px": 0.1473,
+      "note": "Tracks planted support sole; arm/torso movement remains intentional. Does not replace live integration review."
+    },
+    "attack_2_right_punch": {
+      "measured_support_sole_centers": [
+        [
+          396.0,
+          767
+        ],
+        [
+          396.5,
+          766
+        ],
+        [
+          398.0,
+          768
+        ],
+        [
+          395.5,
+          766
+        ],
+        [
+          396.0,
+          767
+        ]
+      ],
+      "horizontal_span_world_px": 0.7364,
+      "note": "Tracks planted support sole; arm/torso movement remains intentional. Does not replace live integration review."
+    },
+    "attack_3_kick": {
+      "measured_support_sole_centers": [
+        [
+          396.0,
+          767
+        ],
+        [
+          395.0,
+          767
+        ],
+        [
+          395.0,
+          767
+        ],
+        [
+          395.0,
+          766
+        ],
+        [
+          395.5,
+          766
+        ]
+      ],
+      "horizontal_span_world_px": 0.2945,
+      "note": "Tracks planted support sole; arm/torso movement remains intentional. Does not replace live integration review."
+    },
+    "bicycle_shield_hold": {
+      "measured_support_sole_centers": [
+        [
+          367.5,
+          766
+        ]
+      ],
+      "horizontal_span_world_px": 0.0,
+      "note": "Tracks planted support sole; arm/torso movement remains intentional. Does not replace live integration review."
+    }
+  },
+  "archive_validation": {
+    "crc": "pass",
+    "extraction": "pass",
+    "sha256_comparison": "pass",
+    "file_count": 310,
+    "checksum_file": "checksums.sha256",
+    "note": "Final archive revalidated after adding this report; all extracted files match source checksums."
+  }
+}

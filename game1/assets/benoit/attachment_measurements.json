@@ -1,0 +1,449 @@
+{
+  "shield": {
+    "raise": [
+      {
+        "body_frame": 0,
+        "bicycle_frame": 0,
+        "attached": false,
+        "hand_point": [
+          425.532,
+          621.833
+        ],
+        "bicycle_grip": [
+          391.474,
+          605.7470000000001
+        ],
+        "hand_redraw_radius": 22,
+        "layer_order": [
+          "body",
+          "bicycle",
+          "body_gripping_hand_crop"
+        ],
+        "world_scale": 0.29454545454545455,
+        "hand_to_grip_error_source_px": null,
+        "hand_to_grip_error_world_px": null,
+        "bicycle_root_offset": [
+          0,
+          0
+        ],
+        "body_animation": "character/bicycle_shield_raise",
+        "bicycle_animation": "bicycle/shield_raise"
+      },
+      {
+        "body_frame": 1,
+        "bicycle_frame": 1,
+        "attached": true,
+        "hand_point": [
+          429.532,
+          558.391
+        ],
+        "bicycle_grip": [
+          429.474,
+          558.7470000000001
+        ],
+        "hand_redraw_radius": 22,
+        "layer_order": [
+          "body",
+          "bicycle",
+          "body_gripping_hand_crop"
+        ],
+        "world_scale": 0.29454545454545455,
+        "hand_to_grip_error_source_px": 0.3607,
+        "hand_to_grip_error_world_px": 0.1062,
+        "bicycle_root_offset": [
+          0,
+          0
+        ],
+        "body_animation": "character/bicycle_shield_raise",
+        "bicycle_animation": "bicycle/shield_raise"
+      },
+      {
+        "body_frame": 2,
+        "bicycle_frame": 2,
+        "attached": true,
+        "hand_point": [
+          428.532,
+          507.526
+        ],
+        "bicycle_grip": [
+          428.474,
+          507.747
+        ],
+        "hand_redraw_radius": 22,
+        "layer_order": [
+          "body",
+          "bicycle",
+          "body_gripping_hand_crop"
+        ],
+        "world_scale": 0.29454545454545455,
+        "hand_to_grip_error_source_px": 0.2285,
+        "hand_to_grip_error_world_px": 0.0673,
+        "bicycle_root_offset": [
+          0,
+          0
+        ],
+        "body_animation": "character/bicycle_shield_raise",
+        "bicycle_animation": "bicycle/shield_raise"
+      },
+      {
+        "body_frame": 3,
+        "bicycle_frame": 3,
+        "attached": true,
+        "hand_point": [
+          421.718,
+          479.186
+        ],
+        "bicycle_grip": [
+          421.474,
+          478.747
+        ],
+        "hand_redraw_radius": 22,
+        "layer_order": [
+          "body",
+          "bicycle",
+          "body_gripping_hand_crop"
+        ],
+        "world_scale": 0.29454545454545455,
+        "hand_to_grip_error_source_px": 0.5023,
+        "hand_to_grip_error_world_px": 0.148,
+        "bicycle_root_offset": [
+          0,
+          0
+        ],
+        "body_animation": "character/bicycle_shield_raise",
+        "bicycle_animation": "bicycle/shield_raise"
+      }
+    ],
+    "hold": [
+      {
+        "body_frame": 0,
+        "bicycle_frame": 0,
+        "attached": true,
+        "hand_point": [
+          418.429,
+          477.186
+        ],
+        "bicycle_grip": [
+          418.474,
+          476.747
+        ],
+        "hand_redraw_radius": 22,
+        "layer_order": [
+          "body",
+          "bicycle",
+          "body_gripping_hand_crop"
+        ],
+        "world_scale": 0.29454545454545455,
+        "hand_to_grip_error_source_px": 0.4413,
+        "hand_to_grip_error_world_px": 0.13,
+        "bicycle_root_offset": [
+          0,
+          0
+        ],
+        "body_animation": "character/bicycle_shield_hold",
+        "bicycle_animation": "bicycle/shield_hold"
+      }
+    ],
+    "impact": [
+      {
+        "body_frame": 0,
+        "bicycle_frame": 0,
+        "attached": true,
+        "hand_point": [
+          416.667,
+          475.66
+        ],
+        "bicycle_grip": [
+          416.474,
+          475.747
+        ],
+        "hand_redraw_radius": 22,
+        "layer_order": [
+          "body",
+          "bicycle",
+          "body_gripping_hand_crop"
+        ],
+        "world_scale": 0.29454545454545455,
+        "hand_to_grip_error_source_px": 0.2117,
+        "hand_to_grip_error_world_px": 0.0624,
+        "bicycle_root_offset": [
+          0,
+          0
+        ],
+        "body_animation": "character/bicycle_shield_impact",
+        "bicycle_animation": "bicycle/shield_impact"
+      },
+      {
+        "body_frame": 1,
+        "bicycle_frame": 1,
+        "attached": true,
+        "hand_point": [
+          417.718,
+          480.897
+        ],
+        "bicycle_grip": [
+          417.474,
+          480.747
+        ],
+        "hand_redraw_radius": 22,
+        "layer_order": [
+          "body",
+          "bicycle",
+          "body_gripping_hand_crop"
+        ],
+        "world_scale": 0.29454545454545455,
+        "hand_to_grip_error_source_px": 0.2864,
+        "hand_to_grip_error_world_px": 0.0844,
+        "bicycle_root_offset": [
+          0,
+          0
+        ],
+        "body_animation": "character/bicycle_shield_impact",
+        "bicycle_animation": "bicycle/shield_impact"
+      },
+      {
+        "body_frame": 2,
+        "bicycle_frame": 2,
+        "attached": true,
+        "hand_point": [
+          423.769,
+          483.897
+        ],
+        "bicycle_grip": [
+          423.474,
+          483.747
+        ],
+        "hand_redraw_radius": 22,
+        "layer_order": [
+          "body",
+          "bicycle",
+          "body_gripping_hand_crop"
+        ],
+        "world_scale": 0.29454545454545455,
+        "hand_to_grip_error_source_px": 0.3309,
+        "hand_to_grip_error_world_px": 0.0975,
+        "bicycle_root_offset": [
+          0,
+          0
+        ],
+        "body_animation": "character/bicycle_shield_impact",
+        "bicycle_animation": "bicycle/shield_impact"
+      },
+      {
+        "body_frame": 3,
+        "bicycle_frame": 3,
+        "attached": true,
+        "hand_point": [
+          418.429,
+          474.897
+        ],
+        "bicycle_grip": [
+          418.474,
+          474.747
+        ],
+        "hand_redraw_radius": 22,
+        "layer_order": [
+          "body",
+          "bicycle",
+          "body_gripping_hand_crop"
+        ],
+        "world_scale": 0.29454545454545455,
+        "hand_to_grip_error_source_px": 0.1566,
+        "hand_to_grip_error_world_px": 0.0461,
+        "bicycle_root_offset": [
+          0,
+          0
+        ],
+        "body_animation": "character/bicycle_shield_impact",
+        "bicycle_animation": "bicycle/shield_impact"
+      }
+    ],
+    "release": [
+      {
+        "body_frame": 0,
+        "bicycle_frame": 0,
+        "attached": true,
+        "hand_point": [
+          416.667,
+          475.66
+        ],
+        "bicycle_grip": [
+          416.474,
+          475.747
+        ],
+        "hand_redraw_radius": 22,
+        "layer_order": [
+          "body",
+          "bicycle",
+          "body_gripping_hand_crop"
+        ],
+        "world_scale": 0.29454545454545455,
+        "hand_to_grip_error_source_px": 0.2117,
+        "hand_to_grip_error_world_px": 0.0624,
+        "bicycle_root_offset": [
+          0,
+          0
+        ],
+        "body_animation": "character/bicycle_shield_release",
+        "bicycle_animation": "bicycle/shield_release"
+      },
+      {
+        "body_frame": 1,
+        "bicycle_frame": 1,
+        "attached": true,
+        "hand_point": [
+          418.667,
+          540.359
+        ],
+        "bicycle_grip": [
+          418.474,
+          540.7470000000001
+        ],
+        "hand_redraw_radius": 22,
+        "layer_order": [
+          "body",
+          "bicycle",
+          "body_gripping_hand_crop"
+        ],
+        "world_scale": 0.29454545454545455,
+        "hand_to_grip_error_source_px": 0.4334,
+        "hand_to_grip_error_world_px": 0.1277,
+        "bicycle_root_offset": [
+          0,
+          0
+        ],
+        "body_animation": "character/bicycle_shield_release",
+        "bicycle_animation": "bicycle/shield_release"
+      },
+      {
+        "body_frame": 2,
+        "bicycle_frame": 2,
+        "attached": false,
+        "hand_point": [
+          379.359,
+          543.647
+        ],
+        "bicycle_grip": [
+          405.474,
+          572.7470000000001
+        ],
+        "hand_redraw_radius": 22,
+        "layer_order": [
+          "body",
+          "bicycle",
+          "body_gripping_hand_crop"
+        ],
+        "world_scale": 0.29454545454545455,
+        "hand_to_grip_error_source_px": null,
+        "hand_to_grip_error_world_px": null,
+        "bicycle_root_offset": [
+          0,
+          0
+        ],
+        "body_animation": "character/bicycle_shield_release",
+        "bicycle_animation": "bicycle/shield_release"
+      },
+      {
+        "body_frame": 3,
+        "bicycle_frame": 3,
+        "attached": false,
+        "hand_point": [
+          368.545,
+          546.173
+        ],
+        "bicycle_grip": [
+          391.474,
+          605.7470000000001
+        ],
+        "hand_redraw_radius": 22,
+        "layer_order": [
+          "body",
+          "bicycle",
+          "body_gripping_hand_crop"
+        ],
+        "world_scale": 0.29454545454545455,
+        "hand_to_grip_error_source_px": null,
+        "hand_to_grip_error_world_px": null,
+        "bicycle_root_offset": [
+          0,
+          0
+        ],
+        "body_animation": "character/bicycle_shield_release",
+        "bicycle_animation": "bicycle/shield_release"
+      }
+    ]
+  },
+  "bicycle": {
+    "reference": "Approved master orange diamond-frame road bike, turquoise drop bars; required headlight retained from current renderer. Small amber spoke reflectors make rotation readable.",
+    "same_design": "Shield uses exact canonical skill_rolling frame000. Collision reuses rolling phases intentionally; it is not a damaged bike replacement.",
+    "source_canvas": [
+      1024,
+      640
+    ],
+    "ground_anchor": [
+      512,
+      576
+    ],
+    "measured_visible_size": [
+      718,
+      442
+    ],
+    "measured_world_visible_size": [
+      211.484,
+      130.189
+    ],
+    "old_world_draw_size": [
+      211,
+      131
+    ],
+    "world_scale": 0.29454545454545455,
+    "spawn_offset_world": [
+      -98,
+      0
+    ],
+    "source_spawn_delay_seconds": 0.36,
+    "requested_activation": "Spawn event immediately at skill input; do not add a new cast delay. Existing .36s rolling delay is documented, not secretly changed. Decide during integration whether to retain or remove it.",
+    "rolling": "Eight distinct 45-degree wheel/crank phases; choose floor(distance / circumference * 8) mod8. Reflect whole bike for left travel. Existing legacy uses distance/26 mod4; replace lookup for this8frame loop.",
+    "measured_wheel_radius_world": 45.509,
+    "original_logical_wheel_radius_world": 40,
+    "collision": "Apply existing damage at most once per opponent per bicycle attack_id. Trigger independent impact VFX and keep position/speed/distance advancing; never set consumed merely because hit_fighter became true.",
+    "after_collision": "Continue skill_rolling using distance-derived phase, with collision VFX overlaid. The four-frame skill_collision folder is an optional brief rolling continuation.",
+    "exit": "Remove only after full visible bicycle crosses left/right map edge, KO/round cleanup, or existing6-second safety lifetime. Optional mechanical disassembly frames play at/after edge; not on impact. Clear entirely after final frame.",
+    "headlight": "Attach independent bicycle_headlight by per-frame headlight point and mirror together; normal alpha composite, not additive black matte.",
+    "hurtbox_reference": [
+      132,
+      82
+    ],
+    "source_speed_px_per_second": [
+      430,
+      700
+    ],
+    "source_acceleration": 180,
+    "mechanical_materialization": "Spawn and exit intentionally assemble/disassemble parts; rolling and shield art always contain complete bicycles."
+  },
+  "registration": {
+    "coordinate_space": "source PNG pixels, zero-based; points use continuous edge coordinates",
+    "drawing": "draw at world_root - anchor * scale; horizontal reflection maps x to canvas_width - x",
+    "default_world_scale": 0.29454545454545455,
+    "character_reference_height": 550,
+    "standing_game_height": 162,
+    "resample": "Scale complete padded frame and every anchor with the same uniform scale; never normalize each alpha bounding box separately.",
+    "fixed_body_canvas": [
+      1024,
+      832
+    ],
+    "fixed_body_root": [
+      448,
+      768
+    ],
+    "jump": "Physics moves root. Rising/falling art retains pose offsets to its shared row baseline; do not also animate an extra jump offset.",
+    "alpha": "RGBA straight alpha. Composite normally; do not treat hidden RGB in transparent pixels as background color.",
+    "collision_reference": [
+      -30,
+      -145,
+      60,
+      145
+    ],
+    "collision_policy": "Retain game hurtboxes. All new damage, hitboxes and prediction are integration decisions, not alpha bounds."
+  }
+}

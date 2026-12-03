@@ -1,0 +1,8 @@
+{
+  "method": "Mean per-column red-insulation support; R>40,R>1.2G,R>1.2B,alpha>128. Same full-extension run, source x200:550 y400:660 mapped through published crop/1.10 scale. Terminal connectors excluded.",
+  "approved_original_mean_px": 17.06,
+  "delivered_mean_px": 20.594805194805193,
+  "increase_percent": 20.71984287693549,
+  "downstream_draw_scale": 0.2,
+  "note": "Approximately 15-25% thicker at equal downstream draw scale. Compare approved original raster before its separate Python thick_wire pass. Do not apply that pass again. Authoritative reach must remain defined by game."
+}

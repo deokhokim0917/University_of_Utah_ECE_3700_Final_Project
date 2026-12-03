@@ -1,0 +1,44 @@
+Character or effect name,Animation name,Relative file path,Actual frame count,Frame width,Frame height,Suggested FPS,Completion status
+Professor Bhutta,idle,character/idle/frame_*.png,4,768,640,6,Complete - authored keyframes; engine integration pending
+Professor Bhutta,walk_forward,character/walk_forward/frame_*.png,4,768,640,10,Complete - authored keyframes; engine integration pending
+Professor Bhutta,walk_backward,character/walk_backward/frame_*.png,4,768,640,10,Complete - authored keyframes; engine integration pending
+Professor Bhutta,fall,character/fall/frame_*.png,4,768,640,10,Complete - authored keyframes; engine integration pending
+Professor Bhutta,landing,character/landing/frame_*.png,4,768,640,10,Complete - authored keyframes; engine integration pending
+Professor Bhutta,jump_start,character/jump_start/frame_*.png,3,768,640,12,Complete - authored keyframes; engine integration pending
+Professor Bhutta,jump_rise,character/jump_rise/frame_*.png,2,768,640,8,Complete - authored keyframes; engine integration pending
+Professor Bhutta,attack_1_left_punch,character/attack_1_left_punch/frame_*.png,5,768,640,14,Complete - authored keyframes; engine integration pending
+Professor Bhutta,attack_2_right_punch,character/attack_2_right_punch/frame_*.png,5,768,640,14,Complete - authored keyframes; engine integration pending
+Professor Bhutta,attack_3_kick,character/attack_3_kick/frame_*.png,6,768,640,12,Complete - authored keyframes; engine integration pending
+Professor Bhutta,block,character/block/frame_*.png,4,768,640,12,Complete - authored keyframes; engine integration pending
+Professor Bhutta,block_impact,character/block_impact/frame_*.png,4,768,640,12,Complete - authored keyframes; engine integration pending
+Professor Bhutta,hit_light,character/hit_light/frame_*.png,4,768,640,12,Complete - authored keyframes; engine integration pending
+Professor Bhutta,hit_heavy,character/hit_heavy/frame_*.png,4,768,640,12,Complete - authored keyframes; engine integration pending
+Professor Bhutta,knockback,character/knockback/frame_*.png,4,768,640,10,Complete - authored keyframes; engine integration pending
+Professor Bhutta,knockdown,character/knockdown/frame_*.png,4,768,640,10,Complete - authored keyframes; engine integration pending
+Professor Bhutta,grounded,character/grounded/frame_*.png,4,768,640,6,Complete - authored keyframes; engine integration pending
+Professor Bhutta,getup,character/getup/frame_*.png,4,768,640,10,Complete - authored keyframes; engine integration pending
+Professor Bhutta,skill_syntax_error,character/skill_syntax_error/frame_*.png,12,768,640,12,Complete - authored keyframes; engine integration pending
+Professor Bhutta,ultimate_activation,character/ultimate_activation/frame_*.png,4,768,640,10,Complete - authored keyframes; engine integration pending
+Professor Bhutta,ultimate_recovery,character/ultimate_recovery/frame_*.png,4,768,640,10,Complete - authored keyframes; engine integration pending
+Professor Bhutta,victory,character/victory/frame_*.png,4,768,640,7,Complete - authored keyframes; engine integration pending
+Professor Bhutta,defeat,character/defeat/frame_*.png,4,768,640,7,Complete - authored keyframes; engine integration pending
+Professor Bhutta,recovery_to_idle,character/recovery_to_idle/frame_*.png,4,768,640,10,Complete - authored keyframes; engine integration pending
+Shadow clone,idle,clones/idle/frame_*.png,4,768,640,8,Complete - authored keyframes; engine integration pending
+Shadow clone,run,clones/run/frame_*.png,4,768,640,14,Complete - authored keyframes; engine integration pending
+Shadow clone,attack_startup,clones/attack_startup/frame_*.png,4,768,640,14,Complete - authored keyframes; engine integration pending
+Shadow clone,attack,clones/attack/frame_*.png,4,768,640,14,Complete - authored keyframes; engine integration pending
+Shadow clone,attack_recovery,clones/attack_recovery/frame_*.png,4,768,640,14,Complete - authored keyframes; engine integration pending
+Shadow clone,disappear,clones/disappear/frame_*.png,4,768,640,12,Complete - authored keyframes; engine integration pending
+Shadow clone,summon,clones/summon/frame_*.png,4,768,640,12,Complete - authored keyframes; engine integration pending
+holographic_terminal,holographic_terminal,vfx/holographic_terminal/frame_*.png,4,512,512,10,Complete - authored keyframes; engine integration pending
+programming_code,programming_code,vfx/programming_code/frame_*.png,4,512,512,10,Complete - authored keyframes; engine integration pending
+syntax_error_warning,syntax_error_warning,vfx/syntax_error_warning/frame_*.png,4,512,512,10,Complete - authored keyframes; engine integration pending
+digital_glitch,digital_glitch,vfx/digital_glitch/frame_*.png,4,512,512,16,Complete - authored keyframes; engine integration pending
+digital_explosion,digital_explosion,vfx/digital_explosion/frame_*.png,4,512,512,16,Complete - authored keyframes; engine integration pending
+digital_particles,digital_particles,vfx/digital_particles/frame_*.png,4,512,512,16,Complete - authored keyframes; engine integration pending
+residual_digital_fragments,residual_digital_fragments,vfx/residual_digital_fragments/frame_*.png,4,512,512,16,Complete - authored keyframes; engine integration pending
+clone_attack_impact,clone_attack_impact,vfx/clone_attack_impact/frame_*.png,4,512,512,16,Complete - authored keyframes; engine integration pending
+ultimate_dark_energy,ultimate_dark_energy,vfx/ultimate_dark_energy/frame_*.png,4,512,512,10,Complete - authored keyframes; engine integration pending
+clone_spawn,clone_spawn,vfx/clone_spawn/frame_*.png,4,512,512,16,Complete - authored keyframes; engine integration pending
+clone_shadow_trail,clone_shadow_trail,vfx/clone_shadow_trail/frame_*.png,4,512,512,16,Complete - authored keyframes; engine integration pending
+clone_disappearance,clone_disappearance,vfx/clone_disappearance/frame_*.png,4,512,512,16,Complete - authored keyframes; engine integration pending

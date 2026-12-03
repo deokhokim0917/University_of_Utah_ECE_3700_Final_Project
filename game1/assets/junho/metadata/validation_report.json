@@ -1,0 +1,42 @@
+{
+  "png_frame_validation": "PASS",
+  "animation_groups": 130,
+  "exported_frames": 338,
+  "expected_empty_frames": [
+    "skills/hydro_prison/opponent_placement/frame_000.png",
+    "skills/hydro_prison/release/drain/frame_005.png",
+    "skills/hydro_prison/release/shrink_back/frame_004.png",
+    "skills/hydro_prison/release/shrink_front/frame_004.png"
+  ],
+  "character_canvas_edge_clipping": [],
+  "fixed_idle_hold": "PASS: one immutable PNG",
+  "fixed_guard_hold": "PASS: one immutable PNG",
+  "alpha_and_geometry_measurements": {
+    "front_max_alpha_inside_mask": 72,
+    "water_max_alpha_inside_mask": 110,
+    "minimum_opponent_contrast_transmission_inside_mask": 0.4081,
+    "median_opponent_contrast_transmission_inside_mask": 0.6505,
+    "closest_fullsize_caster_bottle_gap_world_px": 15.37,
+    "bottle_world_height": 291.6,
+    "standalone_guard_standard_height_ratio": 2.018
+  },
+  "original_game_sha256": "066cf22efe471b740f3cb81f55c607a85f12540876250b80c384ddaeeafdbc59",
+  "original_game_unchanged": true,
+  "qualitative_checks": "Master/photo comparison and source atlases inspected; no headwear observed in V2 art. Uniform outfit and visible hairstyle reviewed. Contact sheets and layer composites inspected. Facial resemblance is a stylized interpretation, not an objective biometric test.",
+  "limits": "No gameplay integration test. Root registration and fixed idle/guard prevent export-induced jitter; motion timing/interpolation and collision must be verified by the integrating game.",
+  "inventory": {
+    "exported_png_frames": 338,
+    "animation_groups": 130,
+    "all_image_files": 362,
+    "exported_frame_status_counts": {
+      "generated": 181,
+      "adapted": 108,
+      "reused": 49
+    },
+    "byte_identical_reused_frames_verified": 49
+  },
+  "manifest_every_image": "PASS",
+  "source_reference_paths": "PASS",
+  "reused_png_hash_comparison": "PASS",
+  "all_png_jpeg_decode": "PASS"
+}

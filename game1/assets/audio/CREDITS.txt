@@ -1,0 +1,24 @@
+ECE SHOWDOWN audio credits
+==========================
+
+Original (procedural synthesis made for this project, no samples):
+  bgm/*.wav, combat/*.wav, announcer/fight.wav, announcer/ko.wav
+  Rebuild with: python game1/generate_global_audio.py
+               python -m game1.tools.generate_cinematic_audio
+
+Announcer voices (draw, player_one, player_two, ready, special_ready, time_up):
+  generated with Microsoft Windows System.Speech (Microsoft Zira Desktop voice).
+
+Character effects: trimmed and faded from Pixabay sound effects (Pixabay Content License):
+  characters/benoit_laser.wav    LegoLunatic / freesound_community  https://pixabay.com/sound-effects/film-special-effects-charged-laser-7125/
+  characters/benoit_blast.wav    kalsstockmedia                     https://pixabay.com/sound-effects/film-special-effects-a-big-bang-explosion-sound-scifi-410624/
+  characters/habtamu_tear.wav    freesound_community                https://pixabay.com/sound-effects/film-special-effects-ripping-shirt-28105/
+  characters/bellows_ratchet.wav Fronbondi_Skegs                    https://pixabay.com/sound-effects/household-foley-ratcheted-socket-wrench-on-a-bolt-sound-effect-9904/
+  characters/fatemeh_zap.wav     DRAGON-STUDIO                      https://pixabay.com/sound-effects/film-special-effects-electric-discharge-386160/
+  characters/fatemeh_blast.wav   DRAGON-STUDIO                      https://pixabay.com/sound-effects/technology-elemental-spell-impact-electric-448567/
+  characters/deokho_wrong.wav    Universfield                       https://pixabay.com/sound-effects/film-special-effects-wrong-answer-126515/
+  characters/junho_bubbles.wav   floraphonic                        https://pixabay.com/sound-effects/film-special-effects-big-bubbles-1-169077/
+  characters/junho_blast.wav     Alex_Jauk                          https://pixabay.com/sound-effects/film-special-effects-loud-explosion-in-water-321247/
+
+Street Fighter II music, announcer clips and third-party hit sounds used during
+development are NOT included in this repository (rights not held).

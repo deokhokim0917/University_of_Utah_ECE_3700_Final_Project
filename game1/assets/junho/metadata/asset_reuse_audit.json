@@ -1,0 +1,1277 @@
+[
+  {
+    "original_group": "character/idle",
+    "original_files": [
+      "character/idle/frame_000.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "character/idle",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "character/idle_expression",
+    "original_files": [
+      "character/idle_expression/frame_000.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "character/idle",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "character/walk_forward",
+    "original_files": [
+      "character/walk_forward/frame_000.png",
+      "character/walk_forward/frame_001.png",
+      "character/walk_forward/frame_002.png",
+      "character/walk_forward/frame_003.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "character/walk_forward",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "character/walk_backward",
+    "original_files": [
+      "character/walk_backward/frame_000.png",
+      "character/walk_backward/frame_001.png",
+      "character/walk_backward/frame_002.png",
+      "character/walk_backward/frame_003.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "character/walk_backward",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "character/jump_start",
+    "original_files": [
+      "character/jump_start/frame_000.png",
+      "character/jump_start/frame_001.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "character/jump/startup",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "character/jump_rise",
+    "original_files": [
+      "character/jump_rise/frame_000.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "character/jump/rising",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "character/fall",
+    "original_files": [
+      "character/fall/frame_000.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "character/fall",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "character/landing",
+    "original_files": [
+      "character/landing/frame_000.png",
+      "character/landing/frame_001.png",
+      "character/landing/frame_002.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "character/landing",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "character/crouch",
+    "original_files": [
+      "character/crouch/frame_000.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "character/crouch",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "character/basic_attack_1_horizontal",
+    "original_files": [
+      "character/basic_attack_1_horizontal/frame_000.png",
+      "character/basic_attack_1_horizontal/frame_001.png",
+      "character/basic_attack_1_horizontal/frame_002.png",
+      "character/basic_attack_1_horizontal/frame_003.png",
+      "character/basic_attack_1_horizontal/frame_004.png",
+      "character/basic_attack_1_horizontal/frame_005.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "character/basic_attack_1_horizontal",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "character/basic_attack_2_reverse",
+    "original_files": [
+      "character/basic_attack_2_reverse/frame_000.png",
+      "character/basic_attack_2_reverse/frame_001.png",
+      "character/basic_attack_2_reverse/frame_002.png",
+      "character/basic_attack_2_reverse/frame_003.png",
+      "character/basic_attack_2_reverse/frame_004.png",
+      "character/basic_attack_2_reverse/frame_005.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "character/basic_attack_2_head_smash",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "character/basic_attack_3_overhead",
+    "original_files": [
+      "character/basic_attack_3_overhead/frame_000.png",
+      "character/basic_attack_3_overhead/frame_001.png",
+      "character/basic_attack_3_overhead/frame_002.png",
+      "character/basic_attack_3_overhead/frame_003.png",
+      "character/basic_attack_3_overhead/frame_004.png",
+      "character/basic_attack_3_overhead/frame_005.png",
+      "character/basic_attack_3_overhead/frame_006.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "character/basic_attack_3_uppercut",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "character/hydro_guard_start",
+    "original_files": [
+      "character/hydro_guard_start/frame_000.png",
+      "character/hydro_guard_start/frame_001.png",
+      "character/hydro_guard_start/frame_002.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "character/hydro_guard/deployment",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "character/hydro_guard_hold",
+    "original_files": [
+      "character/hydro_guard_hold/frame_000.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "character/hydro_guard/hold",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "character/hydro_guard_impact",
+    "original_files": [
+      "character/hydro_guard_impact/frame_000.png",
+      "character/hydro_guard_impact/frame_001.png",
+      "character/hydro_guard_impact/frame_002.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "character/hydro_guard/impact",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "character/hydro_guard_recovery",
+    "original_files": [
+      "character/hydro_guard_recovery/frame_000.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "character/hydro_guard/compression",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "character/hydro_guard_release",
+    "original_files": [
+      "character/hydro_guard_release/frame_000.png",
+      "character/hydro_guard_release/frame_001.png",
+      "character/hydro_guard_release/frame_002.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "character/hydro_guard/release",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "skills/hydro_cyclone/startup",
+    "original_files": [
+      "skills/hydro_cyclone/startup/frame_000.png",
+      "skills/hydro_cyclone/startup/frame_001.png",
+      "skills/hydro_cyclone/startup/frame_002.png",
+      "skills/hydro_cyclone/startup/frame_003.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "skills/hydro_cyclone/startup",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "skills/hydro_cyclone/spin",
+    "original_files": [
+      "skills/hydro_cyclone/spin/frame_000.png",
+      "skills/hydro_cyclone/spin/frame_001.png",
+      "skills/hydro_cyclone/spin/frame_002.png",
+      "skills/hydro_cyclone/spin/frame_003.png",
+      "skills/hydro_cyclone/spin/frame_004.png",
+      "skills/hydro_cyclone/spin/frame_005.png",
+      "skills/hydro_cyclone/spin/frame_006.png",
+      "skills/hydro_cyclone/spin/frame_007.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "skills/hydro_cyclone/spinning_loop",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "skills/hydro_cyclone/multi_hit",
+    "original_files": [
+      "skills/hydro_cyclone/multi_hit/frame_000.png",
+      "skills/hydro_cyclone/multi_hit/frame_001.png",
+      "skills/hydro_cyclone/multi_hit/frame_002.png",
+      "skills/hydro_cyclone/multi_hit/frame_003.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "skills/hydro_cyclone/multi_hit",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "skills/hydro_cyclone/final_strike",
+    "original_files": [
+      "skills/hydro_cyclone/final_strike/frame_000.png",
+      "skills/hydro_cyclone/final_strike/frame_001.png",
+      "skills/hydro_cyclone/final_strike/frame_002.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "skills/hydro_cyclone/final_strike",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "skills/hydro_cyclone/recovery",
+    "original_files": [
+      "skills/hydro_cyclone/recovery/frame_000.png",
+      "skills/hydro_cyclone/recovery/frame_001.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "skills/hydro_cyclone/recovery",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "character/hit_light",
+    "original_files": [
+      "character/hit_light/frame_000.png",
+      "character/hit_light/frame_001.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "character/hit_light",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "character/hit_head",
+    "original_files": [
+      "character/hit_head/frame_000.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "character/hit_heavy",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "character/hit_body",
+    "original_files": [
+      "character/hit_body/frame_000.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "character/hit_heavy",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "character/hit_heavy",
+    "original_files": [
+      "character/hit_heavy/frame_000.png",
+      "character/hit_heavy/frame_001.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "character/hit_heavy",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "character/knockback",
+    "original_files": [
+      "character/knockback/frame_000.png",
+      "character/knockback/frame_001.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "character/knockback",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "character/knockdown",
+    "original_files": [
+      "character/knockdown/frame_000.png",
+      "character/knockdown/frame_001.png",
+      "character/knockdown/frame_002.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "character/knockdown",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "character/grounded",
+    "original_files": [
+      "character/grounded/frame_000.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "character/grounded",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "character/getup",
+    "original_files": [
+      "character/getup/frame_000.png",
+      "character/getup/frame_001.png",
+      "character/getup/frame_002.png",
+      "character/getup/frame_003.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "character/getup",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "character/victory",
+    "original_files": [
+      "character/victory/frame_000.png",
+      "character/victory/frame_001.png",
+      "character/victory/frame_002.png",
+      "character/victory/frame_003.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "character/victory",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "character/defeat",
+    "original_files": [
+      "character/defeat/frame_000.png",
+      "character/defeat/frame_001.png",
+      "character/defeat/frame_002.png",
+      "character/defeat/frame_003.png",
+      "character/defeat/frame_004.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "character/defeat",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "character/defeated_idle",
+    "original_files": [
+      "character/defeated_idle/frame_000.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old capped character identity is incompatible with the photograph.",
+    "destination": "character/defeated_idle",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "skills/maximum_hydro_overdrive/drinking",
+    "original_files": [
+      "skills/maximum_hydro_overdrive/drinking/frame_000.png",
+      "skills/maximum_hydro_overdrive/drinking/frame_001.png",
+      "skills/maximum_hydro_overdrive/drinking/frame_002.png",
+      "skills/maximum_hydro_overdrive/drinking/frame_003.png",
+      "skills/maximum_hydro_overdrive/drinking/frame_004.png",
+      "skills/maximum_hydro_overdrive/drinking/frame_005.png",
+      "skills/maximum_hydro_overdrive/drinking/frame_006.png",
+      "skills/maximum_hydro_overdrive/drinking/frame_007.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "skills/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "skills/maximum_hydro_overdrive/bottle_place",
+    "original_files": [
+      "skills/maximum_hydro_overdrive/bottle_place/frame_000.png",
+      "skills/maximum_hydro_overdrive/bottle_place/frame_001.png",
+      "skills/maximum_hydro_overdrive/bottle_place/frame_002.png",
+      "skills/maximum_hydro_overdrive/bottle_place/frame_003.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "skills/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "skills/maximum_hydro_overdrive/cap_reversal",
+    "original_files": [
+      "skills/maximum_hydro_overdrive/cap_reversal/frame_000.png",
+      "skills/maximum_hydro_overdrive/cap_reversal/frame_001.png",
+      "skills/maximum_hydro_overdrive/cap_reversal/frame_002.png",
+      "skills/maximum_hydro_overdrive/cap_reversal/frame_003.png",
+      "skills/maximum_hydro_overdrive/cap_reversal/frame_004.png",
+      "skills/maximum_hydro_overdrive/cap_reversal/frame_005.png",
+      "skills/maximum_hydro_overdrive/cap_reversal/frame_006.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "skills/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "skills/maximum_hydro_overdrive/cap_restore",
+    "original_files": [
+      "skills/maximum_hydro_overdrive/cap_restore/frame_000.png",
+      "skills/maximum_hydro_overdrive/cap_restore/frame_001.png",
+      "skills/maximum_hydro_overdrive/cap_restore/frame_002.png",
+      "skills/maximum_hydro_overdrive/cap_restore/frame_003.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "skills/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "skills/maximum_hydro_overdrive/transformation",
+    "original_files": [
+      "skills/maximum_hydro_overdrive/transformation/frame_000.png",
+      "skills/maximum_hydro_overdrive/transformation/frame_001.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "skills/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "skills/maximum_hydro_overdrive/warning",
+    "original_files": [
+      "skills/maximum_hydro_overdrive/warning/frame_000.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "skills/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "skills/maximum_hydro_overdrive/rush_startup",
+    "original_files": [
+      "skills/maximum_hydro_overdrive/rush_startup/frame_000.png",
+      "skills/maximum_hydro_overdrive/rush_startup/frame_001.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "skills/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "skills/maximum_hydro_overdrive/hypersonic_rush",
+    "original_files": [
+      "skills/maximum_hydro_overdrive/hypersonic_rush/frame_000.png",
+      "skills/maximum_hydro_overdrive/hypersonic_rush/frame_001.png",
+      "skills/maximum_hydro_overdrive/hypersonic_rush/frame_002.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "skills/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "skills/maximum_hydro_overdrive/directional_transitions",
+    "original_files": [
+      "skills/maximum_hydro_overdrive/directional_transitions/frame_000.png",
+      "skills/maximum_hydro_overdrive/directional_transitions/frame_001.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "skills/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "skills/maximum_hydro_overdrive/rapid_ground",
+    "original_files": [
+      "skills/maximum_hydro_overdrive/rapid_ground/frame_000.png",
+      "skills/maximum_hydro_overdrive/rapid_ground/frame_001.png",
+      "skills/maximum_hydro_overdrive/rapid_ground/frame_002.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "skills/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "skills/maximum_hydro_overdrive/uppercut",
+    "original_files": [
+      "skills/maximum_hydro_overdrive/uppercut/frame_000.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "skills/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "skills/maximum_hydro_overdrive/rapid_air",
+    "original_files": [
+      "skills/maximum_hydro_overdrive/rapid_air/frame_000.png",
+      "skills/maximum_hydro_overdrive/rapid_air/frame_001.png",
+      "skills/maximum_hydro_overdrive/rapid_air/frame_002.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "skills/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "skills/maximum_hydro_overdrive/finisher_preparation",
+    "original_files": [
+      "skills/maximum_hydro_overdrive/finisher_preparation/frame_000.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "skills/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "skills/maximum_hydro_overdrive/final_kick",
+    "original_files": [
+      "skills/maximum_hydro_overdrive/final_kick/frame_000.png",
+      "skills/maximum_hydro_overdrive/final_kick/frame_001.png",
+      "skills/maximum_hydro_overdrive/final_kick/frame_002.png",
+      "skills/maximum_hydro_overdrive/final_kick/frame_003.png",
+      "skills/maximum_hydro_overdrive/final_kick/frame_004.png",
+      "skills/maximum_hydro_overdrive/final_kick/frame_005.png",
+      "skills/maximum_hydro_overdrive/final_kick/frame_006.png",
+      "skills/maximum_hydro_overdrive/final_kick/frame_007.png",
+      "skills/maximum_hydro_overdrive/final_kick/frame_008.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "skills/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "skills/maximum_hydro_overdrive/recovery",
+    "original_files": [
+      "skills/maximum_hydro_overdrive/recovery/frame_000.png",
+      "skills/maximum_hydro_overdrive/recovery/frame_001.png",
+      "skills/maximum_hydro_overdrive/recovery/frame_002.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "skills/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "skills/maximum_hydro_overdrive/miss_recovery",
+    "original_files": [
+      "skills/maximum_hydro_overdrive/miss_recovery/frame_000.png",
+      "skills/maximum_hydro_overdrive/miss_recovery/frame_001.png",
+      "skills/maximum_hydro_overdrive/miss_recovery/frame_002.png",
+      "skills/maximum_hydro_overdrive/miss_recovery/frame_003.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "skills/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "skills/maximum_hydro_overdrive/bottle_retrieval",
+    "original_files": [
+      "skills/maximum_hydro_overdrive/bottle_retrieval/frame_000.png",
+      "skills/maximum_hydro_overdrive/bottle_retrieval/frame_001.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "skills/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "skills/maximum_hydro_overdrive/empty_bottle_joke",
+    "original_files": [
+      "skills/maximum_hydro_overdrive/empty_bottle_joke/frame_000.png",
+      "skills/maximum_hydro_overdrive/empty_bottle_joke/frame_001.png",
+      "skills/maximum_hydro_overdrive/empty_bottle_joke/frame_002.png",
+      "skills/maximum_hydro_overdrive/empty_bottle_joke/frame_003.png",
+      "skills/maximum_hydro_overdrive/empty_bottle_joke/frame_004.png",
+      "skills/maximum_hydro_overdrive/empty_bottle_joke/frame_005.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "skills/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "vfx/basic_attacks/horizontal_trail",
+    "original_files": [
+      "vfx/basic_attacks/horizontal_trail/frame_000.png",
+      "vfx/basic_attacks/horizontal_trail/frame_001.png",
+      "vfx/basic_attacks/horizontal_trail/frame_002.png",
+      "vfx/basic_attacks/horizontal_trail/frame_003.png"
+    ],
+    "decision": "ADAPT",
+    "reason": "Old basic water is too elaborate for new combo; suitable for dramatic prison impact/release.",
+    "destination": "vfx/hydro_prison/reused_horizontal_trail",
+    "modifications": "PNG unchanged; reassigned to ultimate effects only."
+  },
+  {
+    "original_group": "vfx/basic_attacks/reverse_trail",
+    "original_files": [
+      "vfx/basic_attacks/reverse_trail/frame_000.png",
+      "vfx/basic_attacks/reverse_trail/frame_001.png",
+      "vfx/basic_attacks/reverse_trail/frame_002.png",
+      "vfx/basic_attacks/reverse_trail/frame_003.png"
+    ],
+    "decision": "ADAPT",
+    "reason": "Old basic water is too elaborate for new combo; suitable for dramatic prison impact/release.",
+    "destination": "vfx/hydro_prison/reused_reverse_trail",
+    "modifications": "PNG unchanged; reassigned to ultimate effects only."
+  },
+  {
+    "original_group": "vfx/basic_attacks/overhead_impact",
+    "original_files": [
+      "vfx/basic_attacks/overhead_impact/frame_000.png",
+      "vfx/basic_attacks/overhead_impact/frame_001.png",
+      "vfx/basic_attacks/overhead_impact/frame_002.png",
+      "vfx/basic_attacks/overhead_impact/frame_003.png"
+    ],
+    "decision": "ADAPT",
+    "reason": "Old basic water is too elaborate for new combo; suitable for dramatic prison impact/release.",
+    "destination": "vfx/hydro_prison/reused_overhead_impact",
+    "modifications": "PNG unchanged; reassigned to ultimate effects only."
+  },
+  {
+    "original_group": "vfx/basic_attacks/water_splash",
+    "original_files": [
+      "vfx/basic_attacks/water_splash/frame_000.png",
+      "vfx/basic_attacks/water_splash/frame_001.png",
+      "vfx/basic_attacks/water_splash/frame_002.png",
+      "vfx/basic_attacks/water_splash/frame_003.png"
+    ],
+    "decision": "ADAPT",
+    "reason": "Old basic water is too elaborate for new combo; suitable for dramatic prison impact/release.",
+    "destination": "vfx/hydro_prison/reused_water_splash",
+    "modifications": "PNG unchanged; reassigned to ultimate effects only."
+  },
+  {
+    "original_group": "vfx/basic_attacks/knockdown_impact",
+    "original_files": [
+      "vfx/basic_attacks/knockdown_impact/frame_000.png",
+      "vfx/basic_attacks/knockdown_impact/frame_001.png",
+      "vfx/basic_attacks/knockdown_impact/frame_002.png",
+      "vfx/basic_attacks/knockdown_impact/frame_003.png"
+    ],
+    "decision": "ADAPT",
+    "reason": "Old basic water is too elaborate for new combo; suitable for dramatic prison impact/release.",
+    "destination": "vfx/hydro_prison/reused_knockdown_impact",
+    "modifications": "PNG unchanged; reassigned to ultimate effects only."
+  },
+  {
+    "original_group": "vfx/hydro_cyclone/circular_trail",
+    "original_files": [
+      "vfx/hydro_cyclone/circular_trail/frame_000.png",
+      "vfx/hydro_cyclone/circular_trail/frame_001.png",
+      "vfx/hydro_cyclone/circular_trail/frame_002.png",
+      "vfx/hydro_cyclone/circular_trail/frame_003.png"
+    ],
+    "decision": "REUSE AS-IS",
+    "reason": "Isolated cyan water effects contain no outdated body or headwear.",
+    "destination": "vfx/hydro_cyclone/circular_trail",
+    "modifications": "Byte-identical PNG copy; conservative compositing opacity documented."
+  },
+  {
+    "original_group": "vfx/hydro_cyclone/small_contact",
+    "original_files": [
+      "vfx/hydro_cyclone/small_contact/frame_000.png",
+      "vfx/hydro_cyclone/small_contact/frame_001.png",
+      "vfx/hydro_cyclone/small_contact/frame_002.png",
+      "vfx/hydro_cyclone/small_contact/frame_003.png"
+    ],
+    "decision": "REUSE AS-IS",
+    "reason": "Isolated cyan water effects contain no outdated body or headwear.",
+    "destination": "vfx/hydro_cyclone/small_contact",
+    "modifications": "Byte-identical PNG copy; conservative compositing opacity documented."
+  },
+  {
+    "original_group": "vfx/hydro_cyclone/medium_contact",
+    "original_files": [
+      "vfx/hydro_cyclone/medium_contact/frame_000.png",
+      "vfx/hydro_cyclone/medium_contact/frame_001.png",
+      "vfx/hydro_cyclone/medium_contact/frame_002.png",
+      "vfx/hydro_cyclone/medium_contact/frame_003.png"
+    ],
+    "decision": "REUSE AS-IS",
+    "reason": "Isolated cyan water effects contain no outdated body or headwear.",
+    "destination": "vfx/hydro_cyclone/medium_contact",
+    "modifications": "Byte-identical PNG copy; conservative compositing opacity documented."
+  },
+  {
+    "original_group": "vfx/hydro_cyclone/final_strike",
+    "original_files": [
+      "vfx/hydro_cyclone/final_strike/frame_000.png",
+      "vfx/hydro_cyclone/final_strike/frame_001.png",
+      "vfx/hydro_cyclone/final_strike/frame_002.png",
+      "vfx/hydro_cyclone/final_strike/frame_003.png"
+    ],
+    "decision": "REUSE AS-IS",
+    "reason": "Isolated cyan water effects contain no outdated body or headwear.",
+    "destination": "vfx/hydro_cyclone/final_strike",
+    "modifications": "Byte-identical PNG copy; conservative compositing opacity documented."
+  },
+  {
+    "original_group": "vfx/hydro_guard/shield_impact",
+    "original_files": [
+      "vfx/hydro_guard/shield_impact/frame_000.png",
+      "vfx/hydro_guard/shield_impact/frame_001.png",
+      "vfx/hydro_guard/shield_impact/frame_002.png",
+      "vfx/hydro_guard/shield_impact/frame_003.png"
+    ],
+    "decision": "REUSE AS-IS",
+    "reason": "Isolated cyan water effects contain no outdated body or headwear.",
+    "destination": "vfx/hydro_guard/shield_impact",
+    "modifications": "Byte-identical PNG copy; conservative compositing opacity documented."
+  },
+  {
+    "original_group": "vfx/hydro_guard/water_slosh",
+    "original_files": [
+      "vfx/hydro_guard/water_slosh/frame_000.png",
+      "vfx/hydro_guard/water_slosh/frame_001.png",
+      "vfx/hydro_guard/water_slosh/frame_002.png",
+      "vfx/hydro_guard/water_slosh/frame_003.png"
+    ],
+    "decision": "REUSE AS-IS",
+    "reason": "Isolated cyan water effects contain no outdated body or headwear.",
+    "destination": "vfx/hydro_guard/water_slosh",
+    "modifications": "Byte-identical PNG copy; conservative compositing opacity documented."
+  },
+  {
+    "original_group": "vfx/hydro_guard/compression_recovery",
+    "original_files": [
+      "vfx/hydro_guard/compression_recovery/frame_000.png",
+      "vfx/hydro_guard/compression_recovery/frame_001.png",
+      "vfx/hydro_guard/compression_recovery/frame_002.png",
+      "vfx/hydro_guard/compression_recovery/frame_003.png"
+    ],
+    "decision": "REUSE AS-IS",
+    "reason": "Isolated cyan water effects contain no outdated body or headwear.",
+    "destination": "vfx/hydro_guard/compression_recovery",
+    "modifications": "Byte-identical PNG copy; conservative compositing opacity documented."
+  },
+  {
+    "original_group": "vfx/ultimate/electrical_sparks",
+    "original_files": [
+      "vfx/ultimate/electrical_sparks/frame_000.png",
+      "vfx/ultimate/electrical_sparks/frame_001.png",
+      "vfx/ultimate/electrical_sparks/frame_002.png",
+      "vfx/ultimate/electrical_sparks/frame_003.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "vfx/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "vfx/ultimate/aura",
+    "original_files": [
+      "vfx/ultimate/aura/frame_000.png",
+      "vfx/ultimate/aura/frame_001.png",
+      "vfx/ultimate/aura/frame_002.png",
+      "vfx/ultimate/aura/frame_003.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "vfx/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "vfx/ultimate/wind",
+    "original_files": [
+      "vfx/ultimate/wind/frame_000.png",
+      "vfx/ultimate/wind/frame_001.png",
+      "vfx/ultimate/wind/frame_002.png",
+      "vfx/ultimate/wind/frame_003.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "vfx/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "vfx/ultimate/activation_ring",
+    "original_files": [
+      "vfx/ultimate/activation_ring/frame_000.png",
+      "vfx/ultimate/activation_ring/frame_001.png",
+      "vfx/ultimate/activation_ring/frame_002.png",
+      "vfx/ultimate/activation_ring/frame_003.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "vfx/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "vfx/ultimate/target_warning",
+    "original_files": [
+      "vfx/ultimate/target_warning/frame_000.png",
+      "vfx/ultimate/target_warning/frame_001.png",
+      "vfx/ultimate/target_warning/frame_002.png",
+      "vfx/ultimate/target_warning/frame_003.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "vfx/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "vfx/ultimate/speed_trail",
+    "original_files": [
+      "vfx/ultimate/speed_trail/frame_000.png",
+      "vfx/ultimate/speed_trail/frame_001.png",
+      "vfx/ultimate/speed_trail/frame_002.png",
+      "vfx/ultimate/speed_trail/frame_003.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "vfx/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "vfx/ultimate/rapid_contact",
+    "original_files": [
+      "vfx/ultimate/rapid_contact/frame_000.png",
+      "vfx/ultimate/rapid_contact/frame_001.png",
+      "vfx/ultimate/rapid_contact/frame_002.png",
+      "vfx/ultimate/rapid_contact/frame_003.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "vfx/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "vfx/ultimate/downward_trail",
+    "original_files": [
+      "vfx/ultimate/downward_trail/frame_000.png",
+      "vfx/ultimate/downward_trail/frame_001.png",
+      "vfx/ultimate/downward_trail/frame_002.png",
+      "vfx/ultimate/downward_trail/frame_003.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "vfx/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "vfx/ultimate/ground_electrical_impact",
+    "original_files": [
+      "vfx/ultimate/ground_electrical_impact/frame_000.png",
+      "vfx/ultimate/ground_electrical_impact/frame_001.png",
+      "vfx/ultimate/ground_electrical_impact/frame_002.png",
+      "vfx/ultimate/ground_electrical_impact/frame_003.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "vfx/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "vfx/ultimate/giant_shockwave",
+    "original_files": [
+      "vfx/ultimate/giant_shockwave/frame_000.png",
+      "vfx/ultimate/giant_shockwave/frame_001.png",
+      "vfx/ultimate/giant_shockwave/frame_002.png",
+      "vfx/ultimate/giant_shockwave/frame_003.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "vfx/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "vfx/ultimate/dust_debris",
+    "original_files": [
+      "vfx/ultimate/dust_debris/frame_000.png",
+      "vfx/ultimate/dust_debris/frame_001.png",
+      "vfx/ultimate/dust_debris/frame_002.png",
+      "vfx/ultimate/dust_debris/frame_003.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "vfx/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "vfx/ultimate/dissipation",
+    "original_files": [
+      "vfx/ultimate/dissipation/frame_000.png",
+      "vfx/ultimate/dissipation/frame_001.png",
+      "vfx/ultimate/dissipation/frame_002.png",
+      "vfx/ultimate/dissipation/frame_003.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "vfx/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "vfx/ultimate/glowing_eyes",
+    "original_files": [
+      "vfx/ultimate/glowing_eyes/frame_000.png",
+      "vfx/ultimate/glowing_eyes/frame_001.png",
+      "vfx/ultimate/glowing_eyes/frame_002.png",
+      "vfx/ultimate/glowing_eyes/frame_003.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "vfx/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "vfx/ultimate/afterimages",
+    "original_files": [
+      "vfx/ultimate/afterimages/frame_000.png",
+      "vfx/ultimate/afterimages/frame_001.png",
+      "vfx/ultimate/afterimages/frame_002.png",
+      "vfx/ultimate/afterimages/frame_003.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "vfx/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "vfx/ultimate/speedline_explosion",
+    "original_files": [
+      "vfx/ultimate/speedline_explosion/frame_000.png",
+      "vfx/ultimate/speedline_explosion/frame_001.png",
+      "vfx/ultimate/speedline_explosion/frame_002.png",
+      "vfx/ultimate/speedline_explosion/frame_003.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "vfx/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "vfx/hydro_cyclone/startup",
+    "original_files": [
+      "vfx/hydro_cyclone/startup/frame_000.png",
+      "vfx/hydro_cyclone/startup/frame_001.png"
+    ],
+    "decision": "REUSE AS-IS",
+    "reason": "Isolated cyan water effects contain no outdated body or headwear.",
+    "destination": "vfx/hydro_cyclone/startup",
+    "modifications": "Byte-identical PNG copy; conservative compositing opacity documented."
+  },
+  {
+    "original_group": "vfx/hydro_cyclone/recovery_splash",
+    "original_files": [
+      "vfx/hydro_cyclone/recovery_splash/frame_000.png",
+      "vfx/hydro_cyclone/recovery_splash/frame_001.png"
+    ],
+    "decision": "REUSE AS-IS",
+    "reason": "Isolated cyan water effects contain no outdated body or headwear.",
+    "destination": "vfx/hydro_cyclone/recovery_splash",
+    "modifications": "Byte-identical PNG copy; conservative compositing opacity documented."
+  },
+  {
+    "original_group": "vfx/hydro_cyclone/circular_splash",
+    "original_files": [
+      "vfx/hydro_cyclone/circular_splash/frame_000.png",
+      "vfx/hydro_cyclone/circular_splash/frame_001.png",
+      "vfx/hydro_cyclone/circular_splash/frame_002.png"
+    ],
+    "decision": "REUSE AS-IS",
+    "reason": "Isolated cyan water effects contain no outdated body or headwear.",
+    "destination": "vfx/hydro_cyclone/circular_splash",
+    "modifications": "Byte-identical PNG copy; conservative compositing opacity documented."
+  },
+  {
+    "original_group": "vfx/hydro_guard/recovery",
+    "original_files": [
+      "vfx/hydro_guard/recovery/frame_000.png",
+      "vfx/hydro_guard/recovery/frame_001.png"
+    ],
+    "decision": "REUSE AS-IS",
+    "reason": "Isolated cyan water effects contain no outdated body or headwear.",
+    "destination": "vfx/hydro_guard/recovery",
+    "modifications": "Byte-identical PNG copy; conservative compositing opacity documented."
+  },
+  {
+    "original_group": "vfx/ultimate/hydration_activation",
+    "original_files": [
+      "vfx/ultimate/hydration_activation/frame_000.png",
+      "vfx/ultimate/hydration_activation/frame_001.png",
+      "vfx/ultimate/hydration_activation/frame_002.png",
+      "vfx/ultimate/hydration_activation/frame_003.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "vfx/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "vfx/ultimate/ground_warning",
+    "original_files": [
+      "vfx/ultimate/ground_warning/frame_000.png",
+      "vfx/ultimate/ground_warning/frame_001.png",
+      "vfx/ultimate/ground_warning/frame_002.png",
+      "vfx/ultimate/ground_warning/frame_003.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "vfx/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "vfx/ultimate/ground_particles",
+    "original_files": [
+      "vfx/ultimate/ground_particles/frame_000.png",
+      "vfx/ultimate/ground_particles/frame_001.png",
+      "vfx/ultimate/ground_particles/frame_002.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "vfx/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "vfx/ultimate/residual_energy",
+    "original_files": [
+      "vfx/ultimate/residual_energy/frame_000.png",
+      "vfx/ultimate/residual_energy/frame_001.png",
+      "vfx/ultimate/residual_energy/frame_002.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "vfx/hydro_prison",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "props/water_bottle/standard",
+    "original_files": [
+      "props/water_bottle/standard/frame_000.png"
+    ],
+    "decision": "REUSE AS-IS",
+    "reason": "Matching signature jug, clean alpha and sufficient resolution for standard-size use.",
+    "destination": "props/water_bottle/standard",
+    "modifications": "Byte-identical PNG copy."
+  },
+  {
+    "original_group": "props/water_bottle/vertical",
+    "original_files": [
+      "props/water_bottle/vertical/frame_000.png"
+    ],
+    "decision": "REUSE AS-IS",
+    "reason": "Matching signature jug, clean alpha and sufficient resolution for standard-size use.",
+    "destination": "props/water_bottle/vertical",
+    "modifications": "Byte-identical PNG copy."
+  },
+  {
+    "original_group": "props/water_bottle/horizontal",
+    "original_files": [
+      "props/water_bottle/horizontal/frame_000.png"
+    ],
+    "decision": "REUSE AS-IS",
+    "reason": "Matching signature jug, clean alpha and sufficient resolution for standard-size use.",
+    "destination": "props/water_bottle/horizontal",
+    "modifications": "Byte-identical PNG copy."
+  },
+  {
+    "original_group": "props/water_bottle/overhead",
+    "original_files": [
+      "props/water_bottle/overhead/frame_000.png"
+    ],
+    "decision": "REUSE AS-IS",
+    "reason": "Matching signature jug, clean alpha and sufficient resolution for standard-size use.",
+    "destination": "props/water_bottle/overhead",
+    "modifications": "Byte-identical PNG copy."
+  },
+  {
+    "original_group": "props/water_bottle/spinning",
+    "original_files": [
+      "props/water_bottle/spinning/frame_000.png"
+    ],
+    "decision": "REUSE AS-IS",
+    "reason": "Matching signature jug, clean alpha and sufficient resolution for standard-size use.",
+    "destination": "props/water_bottle/spinning",
+    "modifications": "Byte-identical PNG copy."
+  },
+  {
+    "original_group": "props/water_bottle/guard",
+    "original_files": [
+      "props/water_bottle/guard/frame_000.png"
+    ],
+    "decision": "REUSE AS-IS",
+    "reason": "Matching signature jug, clean alpha and sufficient resolution for standard-size use.",
+    "destination": "props/water_bottle/guard",
+    "modifications": "Byte-identical PNG copy."
+  },
+  {
+    "original_group": "props/water_bottle/compression",
+    "original_files": [
+      "props/water_bottle/compression/frame_000.png"
+    ],
+    "decision": "REUSE AS-IS",
+    "reason": "Matching signature jug, clean alpha and sufficient resolution for standard-size use.",
+    "destination": "props/water_bottle/compression",
+    "modifications": "Byte-identical PNG copy."
+  },
+  {
+    "original_group": "props/water_bottle/guard_recovery",
+    "original_files": [
+      "props/water_bottle/guard_recovery/frame_000.png"
+    ],
+    "decision": "REUSE AS-IS",
+    "reason": "Matching signature jug, clean alpha and sufficient resolution for standard-size use.",
+    "destination": "props/water_bottle/guard_recovery",
+    "modifications": "Byte-identical PNG copy."
+  },
+  {
+    "original_group": "props/water_bottle/drinking",
+    "original_files": [
+      "props/water_bottle/drinking/frame_000.png"
+    ],
+    "decision": "REUSE AS-IS",
+    "reason": "Matching signature jug, clean alpha and sufficient resolution for standard-size use.",
+    "destination": "props/water_bottle/drinking",
+    "modifications": "Byte-identical PNG copy."
+  },
+  {
+    "original_group": "props/water_bottle/empty_upright",
+    "original_files": [
+      "props/water_bottle/empty_upright/frame_000.png"
+    ],
+    "decision": "REUSE AS-IS",
+    "reason": "Matching signature jug, clean alpha and sufficient resolution for standard-size use.",
+    "destination": "props/water_bottle/empty_upright",
+    "modifications": "Byte-identical PNG copy."
+  },
+  {
+    "original_group": "props/water_bottle/dropped_empty",
+    "original_files": [
+      "props/water_bottle/dropped_empty/frame_000.png"
+    ],
+    "decision": "REUSE AS-IS",
+    "reason": "Matching signature jug, clean alpha and sufficient resolution for standard-size use.",
+    "destination": "props/water_bottle/dropped_empty",
+    "modifications": "Byte-identical PNG copy."
+  },
+  {
+    "original_group": "props/water_bottle/calm",
+    "original_files": [
+      "props/water_bottle/calm/frame_000.png"
+    ],
+    "decision": "REUSE AS-IS",
+    "reason": "Matching signature jug, clean alpha and sufficient resolution for standard-size use.",
+    "destination": "props/water_bottle/calm",
+    "modifications": "Byte-identical PNG copy."
+  },
+  {
+    "original_group": "portraits/selection",
+    "original_files": [
+      "portraits/selection/frame_000.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old face/headwear incompatible with primary portrait.",
+    "destination": "portraits/selection",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "portraits/hud",
+    "original_files": [
+      "portraits/hud/frame_000.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old face/headwear incompatible with primary portrait.",
+    "destination": "portraits/hud",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "portraits/ultimate_forward",
+    "original_files": [
+      "portraits/ultimate_forward/frame_000.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old face/headwear incompatible with primary portrait.",
+    "destination": "portraits/ultimate_activation",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "portraits/ultimate_backward",
+    "original_files": [
+      "portraits/ultimate_backward/frame_000.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old face/headwear incompatible with primary portrait.",
+    "destination": "portraits/ultimate_activation",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "portraits/victory",
+    "original_files": [
+      "portraits/victory/frame_000.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old face/headwear incompatible with primary portrait.",
+    "destination": "portraits/victory",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "portraits/defeat",
+    "original_files": [
+      "portraits/defeat/frame_000.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old face/headwear incompatible with primary portrait.",
+    "destination": "portraits/defeat",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "portraits/selection_thumbnail",
+    "original_files": [
+      "portraits/selection_thumbnail/frame_000.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Old face/headwear incompatible with primary portrait.",
+    "destination": "portraits/selection_thumbnail",
+    "modifications": "Replaced with new no-hat artwork."
+  },
+  {
+    "original_group": "ui/hydration_level_100",
+    "original_files": [
+      "ui/hydration_level_100/frame_000.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "ui/nameplate",
+    "modifications": "No old green/cap imagery copied."
+  },
+  {
+    "original_group": "ui/overdrive_activated",
+    "original_files": [
+      "ui/overdrive_activated/frame_000.png"
+    ],
+    "decision": "REGENERATE",
+    "reason": "Discontinued green Overdrive/cap/rush design replaced completely by Hydro Prison.",
+    "destination": "ui/nameplate",
+    "modifications": "No old green/cap imagery copied."
+  }
+]

@@ -1,0 +1,157 @@
+{
+  "canvas": [
+    1088,
+    1536
+  ],
+  "ground_anchor": [
+    515,
+    1470
+  ],
+  "visible_height_source": 1416,
+  "preferred_reference": "Bellows giant speaker at 1.8\u00d7fighter height (game/bellows_visuals.py COMBAT_HEIGHT=162)",
+  "recommended_world_height": 291.6,
+  "world_scale": 0.20593220338983054,
+  "placement": {
+    "unit": "world pixels at fighter height 162; visual guidance only, gameplay owns range",
+    "medium_center_offset": [
+      185,
+      0
+    ],
+    "close_center_offset": [
+      118,
+      0
+    ],
+    "allowed_visual_center_offset_interval": [
+      118,
+      185
+    ],
+    "facing_rule": "bottle_root=(caster_x+facing*chosen_forward_offset, caster_floor_y); mirror all bottle layers about (515,1470)",
+    "caster_must_remain_outside": true,
+    "do_not_translate_opponent_to_force_hit": true,
+    "miss_rule": "If opponent is outside actual capture bounds, play empty expansion/hold/shrink; no teleport.",
+    "expansion_offset_track_medium": [
+      [
+        40,
+        0
+      ],
+      [
+        100,
+        0
+      ],
+      [
+        150,
+        0
+      ],
+      [
+        185,
+        0
+      ]
+    ],
+    "expansion_offset_track_close": [
+      [
+        40,
+        0
+      ],
+      [
+        75,
+        0
+      ],
+      [
+        100,
+        0
+      ],
+      [
+        118,
+        0
+      ]
+    ],
+    "handoff": "The small floor jug appears by the front foot at contact. On release of the hands, replace it with initial expansion at +40 world pixels, then grow and advance using the chosen offset track. The deliberate forward prop movement keeps the expanding prison outside the caster. These are art placement guides, not capture range or gameplay logic.",
+    "release_offset_track": "Hold final forward offset while shrinking; no second slam or return flight."
+  },
+  "interior_polygon": [
+    [
+      350,
+      315
+    ],
+    [
+      680,
+      315
+    ],
+    [
+      770,
+      370
+    ],
+    [
+      801,
+      425
+    ],
+    [
+      801,
+      1320
+    ],
+    [
+      775,
+      1380
+    ],
+    [
+      700,
+      1412
+    ],
+    [
+      330,
+      1412
+    ],
+    [
+      245,
+      1380
+    ],
+    [
+      222,
+      1320
+    ],
+    [
+      222,
+      425
+    ],
+    [
+      250,
+      370
+    ]
+  ],
+  "interior_mask": "skills/hydro_prison/interior_mask/frame_000.png",
+  "layer_order": [
+    "giant_bottle_back",
+    "existing opponent clipped by interior_mask",
+    "interior_water: choose fill OR current_loop, not both",
+    "transparent giant_bottle_front",
+    "foreground bubbles/highlights"
+  ],
+  "opponent_anchor_recommendation": [
+    515,
+    1375
+  ],
+  "opponent_scale": "Keep same world scale as other fighters. Clip to interior polygon. Reuse existing hit/fall/knockback poses; no dedicated trapped art.",
+  "sequences": {
+    "hit": [
+      "activation",
+      "two_hand_slam",
+      "bottle_expansion/back+front",
+      "caster_hold",
+      "interior_water/fill",
+      "interior_water/current_loop with optional bubbles/turbulence/damage pulses",
+      "release/drain",
+      "release/shrink_back+shrink_front",
+      "release/floor_water",
+      "recovery"
+    ],
+    "miss": [
+      "activation",
+      "two_hand_slam",
+      "bottle_expansion/back+front",
+      "miss/empty_back+empty_front brief hold",
+      "release/shrink_back+shrink_front",
+      "miss/recovery"
+    ]
+  },
+  "presentation_only": "No collision, range, damage, capture, release or motion logic is implemented."
+}

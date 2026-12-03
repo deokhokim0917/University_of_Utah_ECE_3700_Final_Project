@@ -1,0 +1,311 @@
+{
+ "_doc": "Per-frame horizontal draw corrections in source canvas px (see game1/tools/build_stabilization.py). Positive = draw further toward facing.",
+ "animations": {
+  "character/idle": {
+   "mode": "heel",
+   "dx": [
+    0.0,
+    -1.0,
+    0.0,
+    -1.0
+   ]
+  },
+  "character/walk_forward": {
+   "mode": "torso",
+   "dx": [
+    19.0,
+    3.0,
+    6.0,
+    11.0
+   ]
+  },
+  "character/walk_backward": {
+   "mode": "torso",
+   "dx": [
+    -2.0,
+    15.0,
+    8.0,
+    35.0
+   ]
+  },
+  "character/fall": {
+   "mode": "torso",
+   "dx": [
+    2.0,
+    1.0,
+    -4.0,
+    -5.0
+   ]
+  },
+  "character/landing": {
+   "mode": "torso",
+   "dx": [
+    -2.0,
+    6.0,
+    -3.0,
+    -4.0
+   ]
+  },
+  "character/jump_start": {
+   "mode": "torso",
+   "dx": [
+    -2.0,
+    38.0,
+    -11.0
+   ]
+  },
+  "character/jump_rise": {
+   "mode": "torso",
+   "dx": [
+    11.0,
+    2.0
+   ]
+  },
+  "character/attack_1_left_punch": {
+   "mode": "heel",
+   "dx": [
+    11.44,
+    31.0,
+    67.0,
+    52.0,
+    41.0
+   ]
+  },
+  "character/attack_2_right_punch": {
+   "mode": "heel",
+   "dx": [
+    11.0,
+    45.0,
+    71.0,
+    82.0,
+    51.0
+   ]
+  },
+  "character/attack_3_kick": {
+   "mode": "heel",
+   "dx": [
+    10.0,
+    24.0,
+    49.0,
+    65.0,
+    10.0,
+    11.0
+   ]
+  },
+  "character/block": {
+   "mode": "heel",
+   "dx": [
+    27.0,
+    29.0,
+    32.0,
+    32.0
+   ]
+  },
+  "character/block_impact": {
+   "mode": "heel",
+   "dx": [
+    29.0,
+    32.0,
+    33.0,
+    32.0
+   ]
+  },
+  "character/hit_light": {
+   "mode": "torso",
+   "dx": [
+    4.0,
+    -7.0,
+    -1.0,
+    8.0
+   ]
+  },
+  "character/hit_heavy": {
+   "mode": "torso",
+   "dx": [
+    5.0,
+    -13.0,
+    2.0,
+    10.0
+   ]
+  },
+  "character/knockback": {
+   "mode": "torso",
+   "dx": [
+    0.0,
+    14.0,
+    46.0,
+    2.0
+   ]
+  },
+  "character/knockdown": {
+   "mode": "torso",
+   "dx": [
+    44.0,
+    -6.0,
+    33.0,
+    1.0
+   ]
+  },
+  "character/grounded": {
+   "mode": "torso",
+   "dx": [
+    -1.0,
+    -1.0,
+    0.0,
+    -2.0
+   ]
+  },
+  "character/getup": {
+   "mode": "torso",
+   "dx": [
+    45.0,
+    -16.0,
+    6.0,
+    3.0
+   ]
+  },
+  "character/skill_syntax_error": {
+   "mode": "heel",
+   "dx": [
+    -1.0,
+    26.0,
+    25.0,
+    25.0,
+    0.0,
+    27.0,
+    25.0,
+    25.0,
+    1.0,
+    27.0,
+    26.0,
+    25.0
+   ]
+  },
+  "character/ultimate_activation": {
+   "mode": "heel",
+   "dx": [
+    19.0,
+    26.0,
+    30.0,
+    31.11
+   ]
+  },
+  "character/ultimate_recovery": {
+   "mode": "heel",
+   "dx": [
+    29.0,
+    29.0,
+    31.0,
+    35.0
+   ]
+  },
+  "character/victory": {
+   "mode": "heel",
+   "dx": [
+    34.0,
+    32.0,
+    31.0,
+    30.0
+   ]
+  },
+  "character/defeat": {
+   "mode": "torso",
+   "dx": [
+    9.0,
+    -15.0,
+    27.0,
+    -14.0
+   ]
+  },
+  "character/recovery_to_idle": {
+   "mode": "heel",
+   "dx": [
+    29.0,
+    31.0,
+    35.0,
+    0.0
+   ]
+  },
+  "clones/idle": {
+   "mode": "heel",
+   "dx": [
+    -13.0,
+    -14.59,
+    -15.0,
+    -14.0
+   ]
+  },
+  "clones/run": {
+   "mode": "torso",
+   "dx": [
+    1.0,
+    1.0,
+    8.0,
+    1.0
+   ]
+  },
+  "clones/attack_startup": {
+   "mode": "heel",
+   "dx": [
+    24.0,
+    32.0,
+    48.0,
+    61.0
+   ]
+  },
+  "clones/attack": {
+   "mode": "heel",
+   "dx": [
+    -12.0,
+    -11.0,
+    -5.0,
+    1.0
+   ]
+  },
+  "clones/attack_recovery": {
+   "mode": "heel",
+   "dx": [
+    1.06,
+    -3.0,
+    -6.0,
+    -7.0
+   ]
+  },
+  "clones/disappear": {
+   "mode": "heel",
+   "dx": [
+    -8.0,
+    -7.0,
+    -8.0,
+    4.0
+   ]
+  },
+  "clones/summon": {
+   "mode": "heel",
+   "dx": [
+    4.0,
+    -8.0,
+    -7.0,
+    -8.0
+   ]
+  }
+ },
+ "reference": {
+  "body": {
+   "idle": "character/idle",
+   "heel_target": 297.0,
+   "anchor": [
+    384,
+    600
+   ]
+  },
+  "clones": {
+   "idle": "clones/idle",
+   "heel_target": 262.0,
+   "anchor": [
+    384,
+    600
+   ]
+  }
+ }
+}

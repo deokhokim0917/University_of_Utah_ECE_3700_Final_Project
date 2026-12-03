@@ -1,0 +1,76 @@
+Asset name,Animation name,Relative file path,Actual frame count,Frame width,Frame height,Suggested playback FPS,Completion status
+character,idle,character/idle/frame_*.png,4,768,640,6,Complete - authored frames; game integration pending
+character,walk_forward,character/walk_forward/frame_*.png,4,768,640,10,Complete - authored frames; game integration pending
+character,walk_backward,character/walk_backward/frame_*.png,4,768,640,10,Complete - authored frames; game integration pending
+character,jump_start,character/jump_start/frame_*.png,4,768,640,10,Complete - authored frames; game integration pending
+character,jump_rise,character/jump_rise/frame_*.png,4,768,640,10,Complete - authored frames; game integration pending
+character,fall,character/fall/frame_*.png,4,768,640,10,Complete - authored frames; game integration pending
+character,landing,character/landing/frame_*.png,4,768,640,10,Complete - authored frames; game integration pending
+character,return_to_idle,character/return_to_idle/frame_*.png,4,768,640,10,Complete - authored frames; game integration pending
+character,attack_1_left_punch,character/attack_1_left_punch/frame_*.png,4,768,640,12,Complete - authored frames; game integration pending
+character,attack_2_right_punch,character/attack_2_right_punch/frame_*.png,4,768,640,12,Complete - authored frames; game integration pending
+character,attack_3_kick,character/attack_3_kick/frame_*.png,5,768,640,12,Complete - authored frames; game integration pending
+character,block,character/block/frame_*.png,4,768,640,12,Complete - authored frames; game integration pending
+character,block_impact,character/block_impact/frame_*.png,4,768,640,12,Complete - authored frames; game integration pending
+character,hit_light,character/hit_light/frame_*.png,4,768,640,12,Complete - authored frames; game integration pending
+character,hit_heavy,character/hit_heavy/frame_*.png,4,768,640,12,Complete - authored frames; game integration pending
+character,knockback,character/knockback/frame_*.png,4,768,640,10,Complete - authored frames; game integration pending
+character,knockdown,character/knockdown/frame_*.png,4,768,640,10,Complete - authored frames; game integration pending
+character,grounded,character/grounded/frame_*.png,4,768,640,6,Complete - authored frames; game integration pending
+character,getup,character/getup/frame_*.png,4,768,640,10,Complete - authored frames; game integration pending
+character,foam_shield_activation,character/foam_shield_activation/frame_*.png,4,768,640,10,Complete - authored frames; game integration pending
+character,foam_shield_hold,character/foam_shield_hold/frame_*.png,4,768,640,10,Complete - authored frames; game integration pending
+character,foam_shield_impact,character/foam_shield_impact/frame_*.png,4,768,640,10,Complete - authored frames; game integration pending
+character,foam_shield_recovery,character/foam_shield_recovery/frame_*.png,4,768,640,10,Complete - authored frames; game integration pending
+character,turret_deployment,character/turret_deployment/frame_*.png,4,768,640,25,Complete - authored frames; game integration pending
+character,ultimate_activation,character/ultimate_activation/frame_*.png,4,768,640,10,Complete - authored frames; game integration pending
+character,victory,character/victory/frame_*.png,4,768,640,7,Complete - authored frames; game integration pending
+character,defeat,character/defeat/frame_*.png,4,768,640,7,Complete - authored frames; game integration pending
+character,hammer_draw,character/hammer_draw/frame_*.png,4,768,640,12,Complete - authored frames; game integration pending
+character,hammer_swing,character/hammer_swing/frame_*.png,4,768,640,12,Complete - authored frames; game integration pending
+character,wrench_draw,character/wrench_draw/frame_*.png,4,768,640,12,Complete - authored frames; game integration pending
+character,wrench_tightening,character/wrench_tightening/frame_*.png,4,768,640,12,Complete - authored frames; game integration pending
+character,hammer_impact,character/hammer_impact/frame_*.png,4,768,640,12,Complete - authored frames; game integration pending
+character,construction_completion,character/construction_completion/frame_*.png,4,768,640,12,Complete - authored frames; game integration pending
+character,stepping_backward,character/stepping_backward/frame_*.png,4,768,640,12,Complete - authored frames; game integration pending
+character,sonic_blast_reaction,character/sonic_blast_reaction/frame_*.png,4,768,640,12,Complete - authored frames; game integration pending
+character,ultimate_construction,character/ultimate_construction/frame_*.png,24,768,640,13.333333333333334,Complete - authored frames; game integration pending
+character,ultimate_recovery,character/ultimate_recovery/frame_*.png,4,768,640,10,Complete - authored frames; game integration pending
+equipment,foam_wedge,equipment/foam_wedge/frame_*.png,4,512,512,16,Complete - authored frames; game integration pending
+equipment/logic_gate_turret,deploy,equipment/logic_gate_turret/deploy/frame_*.png,2,512,384,16,Complete - authored frames; game integration pending
+equipment/logic_gate_turret,idle,equipment/logic_gate_turret/idle/frame_*.png,2,512,384,6,Complete - authored frames; game integration pending
+equipment/logic_gate_turret,charge,equipment/logic_gate_turret/charge/frame_*.png,2,512,384,12,Complete - authored frames; game integration pending
+equipment/logic_gate_turret,fire,equipment/logic_gate_turret/fire/frame_*.png,3,512,384,30,Complete - authored frames; game integration pending
+equipment/logic_gate_turret,cooldown,equipment/logic_gate_turret/cooldown/frame_*.png,3,512,384,20,Complete - authored frames; game integration pending
+equipment/giant_speaker,assembly,equipment/giant_speaker/assembly/frame_*.png,6,640,768,8,Complete - authored frames; game integration pending
+equipment/giant_speaker,partial,equipment/giant_speaker/partial/frame_*.png,3,640,768,10,Complete - authored frames; game integration pending
+equipment/giant_speaker,final_assembly,equipment/giant_speaker/final_assembly/frame_*.png,3,640,768,10,Complete - authored frames; game integration pending
+equipment/giant_speaker,complete,equipment/giant_speaker/complete/frame_*.png,1,640,768,0,Complete - static reusable part
+equipment/giant_speaker,charge,equipment/giant_speaker/charge/frame_*.png,2,640,768,14,Complete - authored frames; game integration pending
+equipment/giant_speaker,vibrate,equipment/giant_speaker/vibrate/frame_*.png,4,640,768,24,Complete - authored frames; game integration pending
+equipment/giant_speaker,fire,equipment/giant_speaker/fire/frame_*.png,5,640,768,24,Complete - authored frames; game integration pending
+equipment/logic_gate_turret,disappear,equipment/logic_gate_turret/disappear/frame_*.png,4,512,384,16,Complete - authored frames; game integration pending
+equipment/giant_speaker,disappear,equipment/giant_speaker/disappear/frame_*.png,4,640,768,16,Complete - authored frames; game integration pending
+equipment,hammer,equipment/hammer/frame_*.png,4,512,512,12,Complete - authored frames; game integration pending
+equipment,wrench,equipment/wrench/frame_*.png,4,512,512,12,Complete - authored frames; game integration pending
+equipment/giant_speaker,bolts,equipment/giant_speaker/bolts/frame_*.png,4,384,384,12,Complete - authored frames; game integration pending
+equipment/giant_speaker/components,panel,equipment/giant_speaker/components/panel/frame_*.png,1,640,640,0,Complete - static reusable part
+equipment/giant_speaker/components,cone,equipment/giant_speaker/components/cone/frame_*.png,1,640,640,0,Complete - static reusable part
+equipment/giant_speaker,frame,equipment/giant_speaker/frame/frame_*.png,1,640,768,0,Complete - static reusable part
+equipment/giant_speaker/components,cable,equipment/giant_speaker/components/cable/frame_*.png,1,640,640,0,Complete - static reusable part
+vfx,turret_projectile,vfx/turret_projectile/frame_*.png,4,512,512,20,Complete - authored frames; game integration pending
+vfx,turret_muzzle,vfx/turret_muzzle/frame_*.png,4,512,512,16,Complete - authored frames; game integration pending
+vfx,construction_sparks,vfx/construction_sparks/frame_*.png,4,512,512,16,Complete - authored frames; game integration pending
+vfx,turret_impact,vfx/turret_impact/frame_*.png,4,512,512,16,Complete - authored frames; game integration pending
+vfx,sonic_impact,vfx/sonic_impact/frame_*.png,4,512,512,16,Complete - authored frames; game integration pending
+vfx,floor_dust,vfx/floor_dust/frame_*.png,4,512,512,16,Complete - authored frames; game integration pending
+vfx,sonic_wave,vfx/sonic_wave/frame_*.png,3,832,448,15,Complete - authored frames; game integration pending
+vfx,sonic_blast,vfx/sonic_blast/frame_*.png,6,832,448,15,Complete - authored frames; game integration pending
+vfx,foam_shield_impact,vfx/foam_shield_impact/frame_*.png,4,512,512,16,Complete - authored frames; game integration pending
+vfx,turret_deployment,vfx/turret_deployment/frame_*.png,4,512,512,16,Complete - authored frames; game integration pending
+vfx,turret_charge,vfx/turret_charge/frame_*.png,4,512,512,16,Complete - authored frames; game integration pending
+vfx,turret_projectile_trail,vfx/turret_projectile_trail/frame_*.png,4,512,512,16,Complete - authored frames; game integration pending
+vfx,hammer_impact,vfx/hammer_impact/frame_*.png,4,512,512,16,Complete - authored frames; game integration pending
+vfx,screen_distortion,vfx/screen_distortion/frame_*.png,4,512,512,16,Complete - authored frames; game integration pending
+vfx,sonic_dissipation,vfx/sonic_dissipation/frame_*.png,4,512,512,16,Complete - authored frames; game integration pending
+vfx,speaker_charge,vfx/speaker_charge/frame_*.png,4,512,512,16,Complete - authored frames; game integration pending

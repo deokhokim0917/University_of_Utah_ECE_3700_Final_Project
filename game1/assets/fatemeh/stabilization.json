@@ -1,0 +1,369 @@
+{
+ "_doc": "Per-frame horizontal draw corrections in source canvas px (see game1/tools/build_stabilization.py). Positive = draw further toward facing.",
+ "animations": {
+  "character/idle": {
+   "mode": "heel",
+   "dx": [
+    -44.0,
+    -10.0,
+    2.0,
+    51.0
+   ]
+  },
+  "character/walk_forward": {
+   "mode": "torso",
+   "dx": [
+    -42.0,
+    -6.0,
+    21.0,
+    37.0
+   ]
+  },
+  "character/walk_backward": {
+   "mode": "torso",
+   "dx": [
+    -8.0,
+    21.0,
+    41.0,
+    70.0
+   ]
+  },
+  "character/jump_start": {
+   "mode": "torso",
+   "dx": [
+    -42.0,
+    11.0,
+    42.0,
+    47.0
+   ]
+  },
+  "character/jump_rise": {
+   "mode": "torso",
+   "dx": [
+    -37.0,
+    -7.0,
+    30.0,
+    61.0
+   ]
+  },
+  "character/fall": {
+   "mode": "torso",
+   "dx": [
+    -50.0,
+    -6.0,
+    27.0,
+    58.0
+   ]
+  },
+  "character/landing": {
+   "mode": "torso",
+   "dx": [
+    -6.0,
+    22.0,
+    40.0,
+    68.0
+   ]
+  },
+  "character/return_to_idle": {
+   "mode": "heel",
+   "dx": [
+    -56.0,
+    -23.0,
+    5.0,
+    42.0
+   ]
+  },
+  "character/attack_1_left_punch": {
+   "mode": "heel",
+   "dx": [
+    -65.97,
+    -18.0,
+    30.0,
+    78.0,
+    101.0
+   ]
+  },
+  "character/attack_2_right_punch": {
+   "mode": "heel",
+   "dx": [
+    -67.0,
+    9.0,
+    61.0,
+    109.0,
+    114.0
+   ]
+  },
+  "character/attack_3_kick": {
+   "mode": "heel",
+   "dx": [
+    -68.0,
+    -42.0,
+    13.0,
+    59.0,
+    56.52
+   ]
+  },
+  "character/hit_light": {
+   "mode": "torso",
+   "dx": [
+    23.0,
+    46.0,
+    67.0,
+    67.0
+   ]
+  },
+  "character/hit_heavy": {
+   "mode": "torso",
+   "dx": [
+    12.0,
+    20.0,
+    85.0,
+    62.0
+   ]
+  },
+  "character/knockback": {
+   "mode": "torso",
+   "dx": [
+    22.0,
+    73.0,
+    147.0,
+    160.0
+   ]
+  },
+  "character/knockdown": {
+   "mode": "torso",
+   "dx": [
+    33.0,
+    123.0,
+    166.0,
+    72.0
+   ]
+  },
+  "character/grounded": {
+   "mode": "torso",
+   "dx": [
+    21.0,
+    14.0,
+    23.0,
+    38.0
+   ]
+  },
+  "character/getup": {
+   "mode": "torso",
+   "dx": [
+    102.0,
+    77.0,
+    3.0,
+    20.0
+   ]
+  },
+  "character/victory": {
+   "mode": "heel",
+   "dx": [
+    -10.0,
+    5.0,
+    18.23,
+    17.0
+   ]
+  },
+  "character/defeat": {
+   "mode": "torso",
+   "dx": [
+    -4.0,
+    28.0,
+    53.0,
+    40.0
+   ]
+  },
+  "character/red_wire_startup": {
+   "mode": "heel",
+   "dx": [
+    -42.0,
+    -10.0,
+    20.0,
+    56.0
+   ]
+  },
+  "character/red_wire_extension": {
+   "mode": "heel",
+   "dx": [
+    0.0,
+    4.0,
+    28.0,
+    106.0
+   ]
+  },
+  "character/red_wire_attack": {
+   "mode": "heel",
+   "dx": [
+    21.0,
+    63.0,
+    39.0,
+    75.0
+   ]
+  },
+  "character/red_wire_retraction": {
+   "mode": "heel",
+   "dx": [
+    -27.0,
+    14.0,
+    36.0,
+    46.7
+   ]
+  },
+  "character/breadboard_block_activation": {
+   "mode": "heel",
+   "dx": [
+    -32.0,
+    -5.0,
+    15.0,
+    44.0
+   ]
+  },
+  "character/breadboard_block_hold": {
+   "mode": "heel",
+   "dx": [
+    -28.0,
+    -12.0,
+    8.0,
+    73.0
+   ]
+  },
+  "character/breadboard_block_impact": {
+   "mode": "heel",
+   "dx": [
+    3.0,
+    -5.0,
+    -21.0,
+    28.0
+   ]
+  },
+  "character/breadboard_block_recovery": {
+   "mode": "heel",
+   "dx": [
+    -41.0,
+    -3.0,
+    30.0,
+    50.0
+   ]
+  },
+  "character/electric_bow_summon": {
+   "mode": "heel",
+   "dx": [
+    19.0,
+    45.0,
+    69.0,
+    90.0
+   ]
+  },
+  "character/electric_bow_aim": {
+   "mode": "heel",
+   "dx": [
+    34.0,
+    66.0,
+    93.0,
+    118.0
+   ]
+  },
+  "character/electric_bow_draw": {
+   "mode": "heel",
+   "dx": [
+    52.0,
+    73.0,
+    97.0,
+    127.0
+   ]
+  },
+  "character/thunder_arrow_charge": {
+   "mode": "heel",
+   "dx": [
+    62.0,
+    82.0,
+    105.0,
+    130.0
+   ]
+  },
+  "character/thunder_arrow_release": {
+   "mode": "heel",
+   "dx": [
+    38.0,
+    49.0,
+    55.0,
+    65.05
+   ]
+  },
+  "character/thunder_arrow_recovery": {
+   "mode": "heel",
+   "dx": [
+    48.0,
+    60.0,
+    70.0,
+    73.0
+   ]
+  },
+  "character/red_wire_recovery": {
+   "mode": "heel",
+   "dx": [
+    59.0,
+    63.0,
+    65.0,
+    61.0
+   ]
+  },
+  "character/ultimate_recovery": {
+   "mode": "heel",
+   "dx": [
+    52.0,
+    62.0,
+    77.0,
+    71.0
+   ]
+  },
+  "character/ultimate_activation": {
+   "mode": "heel",
+   "dx": [
+    -37.03,
+    3.0,
+    37.0,
+    73.14
+   ]
+  },
+  "character/ultimate_circuit_control": {
+   "mode": "mixed",
+   "dx": [
+    -23.5,
+    1.0,
+    24.0,
+    81.96
+   ]
+  },
+  "character/ultimate_final_charge": {
+   "mode": "mixed",
+   "dx": [
+    -28.5,
+    9.5,
+    15.5,
+    51.5
+   ]
+  },
+  "character/ultimate_shockwave_release": {
+   "mode": "heel",
+   "dx": [
+    -28.0,
+    34.0,
+    66.0,
+    49.0
+   ]
+  }
+ },
+ "reference": {
+  "body": {
+   "idle": "character/idle",
+   "heel_target": 278.0,
+   "anchor": [
+    384,
+    720
+   ]
+  }
+ }
+}

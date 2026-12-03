@@ -1,0 +1,5391 @@
+{
+  "format_version": 1,
+  "facing": "right",
+  "character_canvas": [
+    768,
+    640
+  ],
+  "character_ground_anchor": [
+    384,
+    600
+  ],
+  "nominal_standing_height": 550,
+  "animations": {
+    "character/idle": {
+      "frame_count": 4,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 6,
+      "loop": true,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Batch A artwork reused without rescaling; supplied anchor translated to common canvas.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "bhutta_idle_2x2.png",
+          "source_frame": 0,
+          "rect": [
+            0,
+            0,
+            627,
+            627
+          ],
+          "grounded": true,
+          "source_anchor": [
+            313,
+            593
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            272,
+            52,
+            497,
+            601
+          ],
+          "file": "character/idle/frame_000.png"
+        },
+        {
+          "source": "bhutta_idle_2x2.png",
+          "source_frame": 1,
+          "rect": [
+            627,
+            0,
+            1254,
+            627
+          ],
+          "grounded": true,
+          "source_anchor": [
+            313,
+            593
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            281,
+            42,
+            499,
+            601
+          ],
+          "file": "character/idle/frame_001.png"
+        },
+        {
+          "source": "bhutta_idle_2x2.png",
+          "source_frame": 2,
+          "rect": [
+            0,
+            627,
+            627,
+            1254
+          ],
+          "grounded": true,
+          "source_anchor": [
+            313,
+            593
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            279,
+            39,
+            501,
+            601
+          ],
+          "file": "character/idle/frame_002.png"
+        },
+        {
+          "source": "bhutta_idle_2x2.png",
+          "source_frame": 3,
+          "rect": [
+            627,
+            627,
+            1254,
+            1254
+          ],
+          "grounded": true,
+          "source_anchor": [
+            313,
+            593
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            272,
+            51,
+            497,
+            601
+          ],
+          "file": "character/idle/frame_003.png"
+        }
+      ]
+    },
+    "character/walk_forward": {
+      "frame_count": 4,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 10,
+      "loop": true,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Batch A artwork reused without rescaling; supplied anchor translated to common canvas.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "bhutta_walk_forward_2x2.png",
+          "source_frame": 0,
+          "rect": [
+            0,
+            0,
+            627,
+            627
+          ],
+          "grounded": true,
+          "source_anchor": [
+            313,
+            588
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            262,
+            58,
+            522,
+            601
+          ],
+          "file": "character/walk_forward/frame_000.png"
+        },
+        {
+          "source": "bhutta_walk_forward_2x2.png",
+          "source_frame": 1,
+          "rect": [
+            627,
+            0,
+            1254,
+            627
+          ],
+          "grounded": true,
+          "source_anchor": [
+            313,
+            588
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            288,
+            58,
+            478,
+            601
+          ],
+          "file": "character/walk_forward/frame_001.png"
+        },
+        {
+          "source": "bhutta_walk_forward_2x2.png",
+          "source_frame": 2,
+          "rect": [
+            0,
+            627,
+            627,
+            1254
+          ],
+          "grounded": true,
+          "source_anchor": [
+            313,
+            583
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            240,
+            63,
+            559,
+            600
+          ],
+          "file": "character/walk_forward/frame_002.png"
+        },
+        {
+          "source": "bhutta_walk_forward_2x2.png",
+          "source_frame": 3,
+          "rect": [
+            627,
+            627,
+            1254,
+            1254
+          ],
+          "grounded": true,
+          "source_anchor": [
+            313,
+            586
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            260,
+            61,
+            504,
+            601
+          ],
+          "file": "character/walk_forward/frame_003.png"
+        }
+      ]
+    },
+    "character/walk_backward": {
+      "frame_count": 4,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 10,
+      "loop": true,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Batch A artwork reused without rescaling; supplied anchor translated to common canvas.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "bhutta_walk_backward_2x2.png",
+          "source_frame": 0,
+          "rect": [
+            0,
+            0,
+            627,
+            627
+          ],
+          "grounded": true,
+          "source_anchor": [
+            313,
+            588
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            219,
+            68,
+            512,
+            600
+          ],
+          "file": "character/walk_backward/frame_000.png"
+        },
+        {
+          "source": "bhutta_walk_backward_2x2.png",
+          "source_frame": 1,
+          "rect": [
+            627,
+            0,
+            1254,
+            627
+          ],
+          "grounded": true,
+          "source_anchor": [
+            313,
+            591
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            230,
+            65,
+            488,
+            600
+          ],
+          "file": "character/walk_backward/frame_001.png"
+        },
+        {
+          "source": "bhutta_walk_backward_2x2.png",
+          "source_frame": 2,
+          "rect": [
+            0,
+            627,
+            627,
+            1254
+          ],
+          "grounded": true,
+          "source_anchor": [
+            313,
+            586
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            218,
+            70,
+            525,
+            601
+          ],
+          "file": "character/walk_backward/frame_002.png"
+        },
+        {
+          "source": "bhutta_walk_backward_2x2.png",
+          "source_frame": 3,
+          "rect": [
+            627,
+            627,
+            1254,
+            1254
+          ],
+          "grounded": true,
+          "source_anchor": [
+            313,
+            585
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            242,
+            72,
+            479,
+            601
+          ],
+          "file": "character/walk_backward/frame_003.png"
+        }
+      ]
+    },
+    "character/fall": {
+      "frame_count": 4,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 10,
+      "loop": false,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Batch A artwork reused without rescaling; supplied anchor translated to common canvas.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "bhutta_fall_2x2.png",
+          "source_frame": 0,
+          "rect": [
+            0,
+            0,
+            627,
+            627
+          ],
+          "grounded": false,
+          "source_anchor": [
+            313,
+            593
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            277,
+            49,
+            498,
+            541
+          ],
+          "file": "character/fall/frame_000.png"
+        },
+        {
+          "source": "bhutta_fall_2x2.png",
+          "source_frame": 1,
+          "rect": [
+            627,
+            0,
+            1254,
+            627
+          ],
+          "grounded": false,
+          "source_anchor": [
+            313,
+            593
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            276,
+            52,
+            498,
+            571
+          ],
+          "file": "character/fall/frame_001.png"
+        },
+        {
+          "source": "bhutta_fall_2x2.png",
+          "source_frame": 2,
+          "rect": [
+            0,
+            627,
+            627,
+            1254
+          ],
+          "grounded": false,
+          "source_anchor": [
+            313,
+            593
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            260,
+            53,
+            530,
+            570
+          ],
+          "file": "character/fall/frame_002.png"
+        },
+        {
+          "source": "bhutta_fall_2x2.png",
+          "source_frame": 3,
+          "rect": [
+            627,
+            627,
+            1254,
+            1254
+          ],
+          "grounded": false,
+          "source_anchor": [
+            313,
+            593
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            258,
+            65,
+            539,
+            586
+          ],
+          "file": "character/fall/frame_003.png"
+        }
+      ]
+    },
+    "character/landing": {
+      "frame_count": 4,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 10,
+      "loop": false,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Batch A artwork reused without rescaling; supplied anchor translated to common canvas.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "bhutta_landing_2x2.png",
+          "source_frame": 0,
+          "rect": [
+            0,
+            0,
+            627,
+            627
+          ],
+          "grounded": true,
+          "source_anchor": [
+            313,
+            593
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            274,
+            65,
+            505,
+            601
+          ],
+          "file": "character/landing/frame_000.png"
+        },
+        {
+          "source": "bhutta_landing_2x2.png",
+          "source_frame": 1,
+          "rect": [
+            627,
+            0,
+            1254,
+            627
+          ],
+          "grounded": true,
+          "source_anchor": [
+            313,
+            593
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            263,
+            145,
+            520,
+            600
+          ],
+          "file": "character/landing/frame_001.png"
+        },
+        {
+          "source": "bhutta_landing_2x2.png",
+          "source_frame": 2,
+          "rect": [
+            0,
+            627,
+            627,
+            1254
+          ],
+          "grounded": true,
+          "source_anchor": [
+            313,
+            593
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            278,
+            96,
+            517,
+            601
+          ],
+          "file": "character/landing/frame_002.png"
+        },
+        {
+          "source": "bhutta_landing_2x2.png",
+          "source_frame": 3,
+          "rect": [
+            627,
+            627,
+            1254,
+            1254
+          ],
+          "grounded": true,
+          "source_anchor": [
+            313,
+            593
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            274,
+            60,
+            500,
+            601
+          ],
+          "file": "character/landing/frame_003.png"
+        }
+      ]
+    },
+    "character/jump_start": {
+      "frame_count": 3,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 12,
+      "loop": false,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Batch A anticipation, crouch and push-off; switch to airborne physics after frame 2.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "bhutta_jump_2x2.png",
+          "source_frame": 0,
+          "rect": [
+            0,
+            0,
+            627,
+            627
+          ],
+          "grounded": true,
+          "source_anchor": [
+            313,
+            580
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            279,
+            72,
+            501,
+            601
+          ],
+          "file": "character/jump_start/frame_000.png"
+        },
+        {
+          "source": "bhutta_jump_2x2.png",
+          "source_frame": 1,
+          "rect": [
+            627,
+            0,
+            1254,
+            627
+          ],
+          "grounded": true,
+          "source_anchor": [
+            313,
+            580
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            228,
+            129,
+            485,
+            601
+          ],
+          "file": "character/jump_start/frame_001.png"
+        },
+        {
+          "source": "bhutta_jump_2x2.png",
+          "source_frame": 2,
+          "rect": [
+            0,
+            627,
+            627,
+            1254
+          ],
+          "grounded": true,
+          "source_anchor": [
+            313,
+            578
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            295,
+            58,
+            520,
+            601
+          ],
+          "file": "character/jump_start/frame_002.png"
+        }
+      ]
+    },
+    "character/jump_rise": {
+      "frame_count": 2,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 8,
+      "loop": false,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Two airborne poses reused from Batch A jump frame 3 and fall frame 0; hold last pose until vertical velocity changes sign. World physics supplies jump height.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "bhutta_jump_2x2.png",
+          "source_frame": 3,
+          "rect": [
+            627,
+            627,
+            1254,
+            1254
+          ],
+          "grounded": false,
+          "source_anchor": [
+            313,
+            593
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            276,
+            23,
+            495,
+            504
+          ],
+          "file": "character/jump_rise/frame_000.png"
+        },
+        {
+          "source": "bhutta_fall_2x2.png",
+          "source_frame": 0,
+          "rect": [
+            0,
+            0,
+            627,
+            627
+          ],
+          "grounded": false,
+          "source_anchor": [
+            313,
+            593
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            277,
+            49,
+            498,
+            541
+          ],
+          "file": "character/jump_rise/frame_001.png"
+        }
+      ]
+    },
+    "character/attack_1_left_punch": {
+      "frame_count": 5,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 14,
+      "loop": false,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Anatomical left jab; wind-up, extension, impact, recovery.",
+      "phases": {
+        "windup": [
+          0,
+          1
+        ],
+        "extension": [
+          2,
+          2
+        ],
+        "impact": [
+          3,
+          3
+        ],
+        "recovery": [
+          4,
+          4
+        ]
+      },
+      "frames": [
+        {
+          "source": "exec-c03fdcc1-ec13-4013-89dc-8ccd268866e5.png",
+          "rect": [
+            0,
+            0,
+            362,
+            362
+          ],
+          "source_anchor": [
+            181.0,
+            347
+          ],
+          "scale": 1.6566265060240963,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            279,
+            50,
+            502,
+            601
+          ],
+          "file": "character/attack_1_left_punch/frame_000.png"
+        },
+        {
+          "source": "exec-c03fdcc1-ec13-4013-89dc-8ccd268866e5.png",
+          "rect": [
+            362,
+            0,
+            724,
+            362
+          ],
+          "source_anchor": [
+            181.0,
+            347
+          ],
+          "scale": 1.6566265060240963,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            252,
+            53,
+            504,
+            600
+          ],
+          "file": "character/attack_1_left_punch/frame_001.png"
+        },
+        {
+          "source": "exec-1cf57cdb-0a35-4ae2-9595-60a5d2839d36.png",
+          "rect": [
+            0,
+            0,
+            627,
+            627
+          ],
+          "source_anchor": [
+            313.5,
+            591
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            223,
+            54,
+            567,
+            600
+          ],
+          "file": "character/attack_1_left_punch/frame_002.png"
+        },
+        {
+          "source": "exec-c03fdcc1-ec13-4013-89dc-8ccd268866e5.png",
+          "rect": [
+            724,
+            0,
+            1086,
+            362
+          ],
+          "source_anchor": [
+            181.0,
+            347
+          ],
+          "scale": 1.6566265060240963,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            238,
+            53,
+            632,
+            600
+          ],
+          "file": "character/attack_1_left_punch/frame_003.png"
+        },
+        {
+          "source": "exec-c03fdcc1-ec13-4013-89dc-8ccd268866e5.png",
+          "rect": [
+            1086,
+            0,
+            1448,
+            362
+          ],
+          "source_anchor": [
+            181.0,
+            347
+          ],
+          "scale": 1.6566265060240963,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            249,
+            52,
+            503,
+            600
+          ],
+          "file": "character/attack_1_left_punch/frame_004.png"
+        }
+      ]
+    },
+    "character/attack_2_right_punch": {
+      "frame_count": 5,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 14,
+      "loop": false,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Anatomical rear/right cross with torso rotation.",
+      "phases": {
+        "windup": [
+          0,
+          1
+        ],
+        "extension": [
+          2,
+          2
+        ],
+        "impact": [
+          3,
+          3
+        ],
+        "recovery": [
+          4,
+          4
+        ]
+      },
+      "frames": [
+        {
+          "source": "exec-c03fdcc1-ec13-4013-89dc-8ccd268866e5.png",
+          "rect": [
+            0,
+            362,
+            362,
+            724
+          ],
+          "source_anchor": [
+            181.0,
+            347
+          ],
+          "scale": 1.6566265060240963,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            279,
+            50,
+            502,
+            599
+          ],
+          "file": "character/attack_2_right_punch/frame_000.png"
+        },
+        {
+          "source": "exec-c03fdcc1-ec13-4013-89dc-8ccd268866e5.png",
+          "rect": [
+            362,
+            362,
+            724,
+            724
+          ],
+          "source_anchor": [
+            181.0,
+            347
+          ],
+          "scale": 1.6566265060240963,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            236,
+            54,
+            504,
+            599
+          ],
+          "file": "character/attack_2_right_punch/frame_001.png"
+        },
+        {
+          "source": "exec-1cf57cdb-0a35-4ae2-9595-60a5d2839d36.png",
+          "rect": [
+            627,
+            0,
+            1254,
+            627
+          ],
+          "source_anchor": [
+            313.5,
+            592
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            206,
+            49,
+            513,
+            600
+          ],
+          "file": "character/attack_2_right_punch/frame_002.png"
+        },
+        {
+          "source": "exec-c03fdcc1-ec13-4013-89dc-8ccd268866e5.png",
+          "rect": [
+            724,
+            362,
+            1086,
+            724
+          ],
+          "source_anchor": [
+            181.0,
+            347
+          ],
+          "scale": 1.6566265060240963,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            207,
+            55,
+            623,
+            601
+          ],
+          "file": "character/attack_2_right_punch/frame_003.png"
+        },
+        {
+          "source": "exec-c03fdcc1-ec13-4013-89dc-8ccd268866e5.png",
+          "rect": [
+            1086,
+            362,
+            1448,
+            724
+          ],
+          "source_anchor": [
+            181.0,
+            347
+          ],
+          "scale": 1.6566265060240963,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            239,
+            53,
+            507,
+            599
+          ],
+          "file": "character/attack_2_right_punch/frame_004.png"
+        }
+      ]
+    },
+    "character/attack_3_kick": {
+      "frame_count": 6,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 12,
+      "loop": false,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Knee chamber, extending leg, full extension, impact follow-through, retraction, guard.",
+      "phases": {
+        "windup": [
+          0,
+          0
+        ],
+        "extension": [
+          1,
+          2
+        ],
+        "impact": [
+          3,
+          3
+        ],
+        "recovery": [
+          4,
+          5
+        ]
+      },
+      "frames": [
+        {
+          "source": "exec-c03fdcc1-ec13-4013-89dc-8ccd268866e5.png",
+          "rect": [
+            362,
+            724,
+            724,
+            1086
+          ],
+          "source_anchor": [
+            181.0,
+            347
+          ],
+          "scale": 1.6566265060240963,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            241,
+            56,
+            504,
+            601
+          ],
+          "file": "character/attack_3_kick/frame_000.png"
+        },
+        {
+          "source": "exec-1cf57cdb-0a35-4ae2-9595-60a5d2839d36.png",
+          "rect": [
+            0,
+            627,
+            627,
+            1254
+          ],
+          "source_anchor": [
+            313.5,
+            594
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            216,
+            40,
+            588,
+            600
+          ],
+          "file": "character/attack_3_kick/frame_001.png"
+        },
+        {
+          "source": "exec-c03fdcc1-ec13-4013-89dc-8ccd268866e5.png",
+          "rect": [
+            724,
+            724,
+            1086,
+            1086
+          ],
+          "source_anchor": [
+            181.0,
+            347
+          ],
+          "scale": 1.6566265060240963,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            163,
+            57,
+            634,
+            600
+          ],
+          "file": "character/attack_3_kick/frame_002.png"
+        },
+        {
+          "source": "exec-1cf57cdb-0a35-4ae2-9595-60a5d2839d36.png",
+          "rect": [
+            627,
+            627,
+            1254,
+            1254
+          ],
+          "source_anchor": [
+            313.5,
+            594
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            142,
+            44,
+            640,
+            600
+          ],
+          "file": "character/attack_3_kick/frame_003.png"
+        },
+        {
+          "source": "exec-c03fdcc1-ec13-4013-89dc-8ccd268866e5.png",
+          "rect": [
+            1086,
+            724,
+            1448,
+            1086
+          ],
+          "source_anchor": [
+            181.0,
+            347
+          ],
+          "scale": 1.6566265060240963,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            250,
+            52,
+            486,
+            600
+          ],
+          "file": "character/attack_3_kick/frame_004.png"
+        },
+        {
+          "source": "exec-c03fdcc1-ec13-4013-89dc-8ccd268866e5.png",
+          "rect": [
+            0,
+            724,
+            362,
+            1086
+          ],
+          "source_anchor": [
+            181.0,
+            347
+          ],
+          "scale": 1.6566265060240963,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            279,
+            50,
+            502,
+            601
+          ],
+          "file": "character/attack_3_kick/frame_005.png"
+        }
+      ]
+    },
+    "character/block": {
+      "frame_count": 4,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 12,
+      "loop": false,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Standing animation. Block: play entry once and hold final frame while guard input remains active. No knockdown for ordinary hits.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-b8b1ff6e-2ff9-4c76-8d6c-a19950d2220e.png",
+          "rect": [
+            0,
+            0,
+            314,
+            314
+          ],
+          "source_anchor": [
+            177.5,
+            304
+          ],
+          "scale": 1.8771331058020477,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            253,
+            49,
+            507,
+            600
+          ],
+          "file": "character/block/frame_000.png"
+        },
+        {
+          "source": "exec-b8b1ff6e-2ff9-4c76-8d6c-a19950d2220e.png",
+          "rect": [
+            314,
+            0,
+            627,
+            314
+          ],
+          "source_anchor": [
+            162.5,
+            304
+          ],
+          "scale": 1.8771331058020477,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            261,
+            50,
+            516,
+            601
+          ],
+          "file": "character/block/frame_001.png"
+        },
+        {
+          "source": "exec-b8b1ff6e-2ff9-4c76-8d6c-a19950d2220e.png",
+          "rect": [
+            627,
+            0,
+            940,
+            314
+          ],
+          "source_anchor": [
+            151.0,
+            304
+          ],
+          "scale": 1.8771331058020477,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            258,
+            57,
+            510,
+            601
+          ],
+          "file": "character/block/frame_002.png"
+        },
+        {
+          "source": "exec-b8b1ff6e-2ff9-4c76-8d6c-a19950d2220e.png",
+          "rect": [
+            940,
+            0,
+            1254,
+            314
+          ],
+          "source_anchor": [
+            137.5,
+            304
+          ],
+          "scale": 1.8771331058020477,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            258,
+            52,
+            510,
+            601
+          ],
+          "file": "character/block/frame_003.png"
+        }
+      ]
+    },
+    "character/block_impact": {
+      "frame_count": 4,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 12,
+      "loop": false,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Grounded standing reaction; each frame uses measured foot pivot.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-b8b1ff6e-2ff9-4c76-8d6c-a19950d2220e.png",
+          "rect": [
+            0,
+            314,
+            314,
+            627
+          ],
+          "source_anchor": [
+            179.0,
+            303
+          ],
+          "scale": 1.8771331058020477,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            260,
+            54,
+            506,
+            601
+          ],
+          "file": "character/block_impact/frame_000.png"
+        },
+        {
+          "source": "exec-b8b1ff6e-2ff9-4c76-8d6c-a19950d2220e.png",
+          "rect": [
+            314,
+            314,
+            627,
+            627
+          ],
+          "source_anchor": [
+            164.0,
+            304
+          ],
+          "scale": 1.8771331058020477,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            257,
+            71,
+            513,
+            599
+          ],
+          "file": "character/block_impact/frame_001.png"
+        },
+        {
+          "source": "exec-b8b1ff6e-2ff9-4c76-8d6c-a19950d2220e.png",
+          "rect": [
+            627,
+            314,
+            940,
+            627
+          ],
+          "source_anchor": [
+            154.0,
+            303
+          ],
+          "scale": 1.8771331058020477,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            246,
+            102,
+            515,
+            601
+          ],
+          "file": "character/block_impact/frame_002.png"
+        },
+        {
+          "source": "exec-b8b1ff6e-2ff9-4c76-8d6c-a19950d2220e.png",
+          "rect": [
+            940,
+            314,
+            1254,
+            627
+          ],
+          "source_anchor": [
+            139.0,
+            304
+          ],
+          "scale": 1.8771331058020477,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            257,
+            53,
+            512,
+            599
+          ],
+          "file": "character/block_impact/frame_003.png"
+        }
+      ]
+    },
+    "character/hit_light": {
+      "frame_count": 4,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 12,
+      "loop": false,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Grounded standing reaction; each frame uses measured foot pivot.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-b8b1ff6e-2ff9-4c76-8d6c-a19950d2220e.png",
+          "rect": [
+            0,
+            627,
+            314,
+            940
+          ],
+          "source_anchor": [
+            177.5,
+            304
+          ],
+          "scale": 1.8771331058020477,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            253,
+            50,
+            507,
+            600
+          ],
+          "file": "character/hit_light/frame_000.png"
+        },
+        {
+          "source": "exec-b8b1ff6e-2ff9-4c76-8d6c-a19950d2220e.png",
+          "rect": [
+            314,
+            627,
+            627,
+            940
+          ],
+          "source_anchor": [
+            164.5,
+            304
+          ],
+          "scale": 1.8771331058020477,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            250,
+            48,
+            521,
+            600
+          ],
+          "file": "character/hit_light/frame_001.png"
+        },
+        {
+          "source": "exec-b8b1ff6e-2ff9-4c76-8d6c-a19950d2220e.png",
+          "rect": [
+            627,
+            627,
+            940,
+            940
+          ],
+          "source_anchor": [
+            152.5,
+            304
+          ],
+          "scale": 1.8771331058020477,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            255,
+            53,
+            519,
+            600
+          ],
+          "file": "character/hit_light/frame_002.png"
+        },
+        {
+          "source": "exec-b8b1ff6e-2ff9-4c76-8d6c-a19950d2220e.png",
+          "rect": [
+            940,
+            627,
+            1254,
+            940
+          ],
+          "source_anchor": [
+            139.5,
+            304
+          ],
+          "scale": 1.8771331058020477,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            246,
+            53,
+            513,
+            600
+          ],
+          "file": "character/hit_light/frame_003.png"
+        }
+      ]
+    },
+    "character/hit_heavy": {
+      "frame_count": 4,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 12,
+      "loop": false,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Grounded standing reaction; each frame uses measured foot pivot.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-b8b1ff6e-2ff9-4c76-8d6c-a19950d2220e.png",
+          "rect": [
+            0,
+            940,
+            314,
+            1254
+          ],
+          "source_anchor": [
+            178.0,
+            304
+          ],
+          "scale": 1.8771331058020477,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            252,
+            51,
+            506,
+            601
+          ],
+          "file": "character/hit_heavy/frame_000.png"
+        },
+        {
+          "source": "exec-b8b1ff6e-2ff9-4c76-8d6c-a19950d2220e.png",
+          "rect": [
+            314,
+            940,
+            627,
+            1254
+          ],
+          "source_anchor": [
+            163.5,
+            304
+          ],
+          "scale": 1.8771331058020477,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            221,
+            61,
+            556,
+            601
+          ],
+          "file": "character/hit_heavy/frame_001.png"
+        },
+        {
+          "source": "exec-b8b1ff6e-2ff9-4c76-8d6c-a19950d2220e.png",
+          "rect": [
+            627,
+            940,
+            940,
+            1254
+          ],
+          "source_anchor": [
+            144.5,
+            304
+          ],
+          "scale": 1.8771331058020477,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            248,
+            120,
+            535,
+            601
+          ],
+          "file": "character/hit_heavy/frame_002.png"
+        },
+        {
+          "source": "exec-b8b1ff6e-2ff9-4c76-8d6c-a19950d2220e.png",
+          "rect": [
+            940,
+            940,
+            1254,
+            1254
+          ],
+          "source_anchor": [
+            137.0,
+            304
+          ],
+          "scale": 1.8771331058020477,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            245,
+            79,
+            516,
+            600
+          ],
+          "file": "character/hit_heavy/frame_003.png"
+        }
+      ]
+    },
+    "character/knockback": {
+      "frame_count": 4,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 10,
+      "loop": false,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Custom extraction rectangles avoid atlas row/column drift. Prone figures retain uniform anatomical scale. Knockback/early knockdown preserve clearance above ground.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-27638a3d-c784-4b39-a49d-8ee9daf722de.png",
+          "rect": [
+            0,
+            0,
+            314,
+            390
+          ],
+          "source_anchor": [
+            156.0,
+            358
+          ],
+          "scale": 1.687116564417178,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            259,
+            50,
+            510,
+            601
+          ],
+          "file": "character/knockback/frame_000.png"
+        },
+        {
+          "source": "exec-27638a3d-c784-4b39-a49d-8ee9daf722de.png",
+          "rect": [
+            314,
+            0,
+            627,
+            390
+          ],
+          "source_anchor": [
+            154.5,
+            357
+          ],
+          "scale": 1.687116564417178,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            229,
+            67,
+            538,
+            600
+          ],
+          "file": "character/knockback/frame_001.png"
+        },
+        {
+          "source": "exec-27638a3d-c784-4b39-a49d-8ee9daf722de.png",
+          "rect": [
+            627,
+            0,
+            940,
+            390
+          ],
+          "source_anchor": [
+            150.0,
+            358
+          ],
+          "scale": 1.687116564417178,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            179,
+            75,
+            590,
+            508
+          ],
+          "file": "character/knockback/frame_002.png"
+        },
+        {
+          "source": "exec-27638a3d-c784-4b39-a49d-8ee9daf722de.png",
+          "rect": [
+            940,
+            0,
+            1254,
+            390
+          ],
+          "source_anchor": [
+            148.5,
+            358
+          ],
+          "scale": 1.687116564417178,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            147,
+            192,
+            622,
+            495
+          ],
+          "file": "character/knockback/frame_003.png"
+        }
+      ]
+    },
+    "character/knockdown": {
+      "frame_count": 4,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 10,
+      "loop": false,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Custom extraction rectangles avoid atlas row/column drift. Prone figures retain uniform anatomical scale. Knockback/early knockdown preserve clearance above ground.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-27638a3d-c784-4b39-a49d-8ee9daf722de.png",
+          "rect": [
+            0,
+            390,
+            310,
+            710
+          ],
+          "source_anchor": [
+            159.0,
+            257
+          ],
+          "scale": 1.687116564417178,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            167,
+            226,
+            603,
+            534
+          ],
+          "file": "character/knockdown/frame_000.png"
+        },
+        {
+          "source": "exec-27638a3d-c784-4b39-a49d-8ee9daf722de.png",
+          "rect": [
+            310,
+            390,
+            610,
+            710
+          ],
+          "source_anchor": [
+            150.5,
+            257
+          ],
+          "scale": 1.687116564417178,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            154,
+            342,
+            612,
+            596
+          ],
+          "file": "character/knockdown/frame_001.png"
+        },
+        {
+          "source": "exec-27638a3d-c784-4b39-a49d-8ee9daf722de.png",
+          "rect": [
+            610,
+            390,
+            920,
+            710
+          ],
+          "source_anchor": [
+            156.0,
+            257
+          ],
+          "scale": 1.687116564417178,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            150,
+            412,
+            619,
+            601
+          ],
+          "file": "character/knockdown/frame_002.png"
+        },
+        {
+          "source": "exec-27638a3d-c784-4b39-a49d-8ee9daf722de.png",
+          "rect": [
+            920,
+            390,
+            1254,
+            710
+          ],
+          "source_anchor": [
+            163.5,
+            257
+          ],
+          "scale": 1.687116564417178,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            123,
+            483,
+            645,
+            601
+          ],
+          "file": "character/knockdown/frame_003.png"
+        }
+      ]
+    },
+    "character/grounded": {
+      "frame_count": 4,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 6,
+      "loop": true,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Custom extraction rectangles avoid atlas row/column drift. Prone figures retain uniform anatomical scale. Knockback/early knockdown preserve clearance above ground.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-27638a3d-c784-4b39-a49d-8ee9daf722de.png",
+          "rect": [
+            0,
+            710,
+            314,
+            880
+          ],
+          "source_anchor": [
+            155.5,
+            144
+          ],
+          "scale": 1.687116564417178,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            142,
+            483,
+            627,
+            602
+          ],
+          "file": "character/grounded/frame_000.png"
+        },
+        {
+          "source": "exec-27638a3d-c784-4b39-a49d-8ee9daf722de.png",
+          "rect": [
+            314,
+            710,
+            627,
+            880
+          ],
+          "source_anchor": [
+            155.0,
+            144
+          ],
+          "scale": 1.687116564417178,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            142,
+            482,
+            628,
+            600
+          ],
+          "file": "character/grounded/frame_001.png"
+        },
+        {
+          "source": "exec-27638a3d-c784-4b39-a49d-8ee9daf722de.png",
+          "rect": [
+            627,
+            710,
+            940,
+            880
+          ],
+          "source_anchor": [
+            155.5,
+            144
+          ],
+          "scale": 1.687116564417178,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            140,
+            483,
+            627,
+            602
+          ],
+          "file": "character/grounded/frame_002.png"
+        },
+        {
+          "source": "exec-27638a3d-c784-4b39-a49d-8ee9daf722de.png",
+          "rect": [
+            940,
+            710,
+            1254,
+            880
+          ],
+          "source_anchor": [
+            156.0,
+            144
+          ],
+          "scale": 1.687116564417178,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            142,
+            483,
+            628,
+            600
+          ],
+          "file": "character/grounded/frame_003.png"
+        }
+      ]
+    },
+    "character/getup": {
+      "frame_count": 4,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 10,
+      "loop": false,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Custom extraction rectangles avoid atlas row/column drift. Prone figures retain uniform anatomical scale. Knockback/early knockdown preserve clearance above ground.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-27638a3d-c784-4b39-a49d-8ee9daf722de.png",
+          "rect": [
+            0,
+            880,
+            314,
+            1254
+          ],
+          "source_anchor": [
+            161.0,
+            343
+          ],
+          "scale": 1.687116564417178,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            152,
+            341,
+            616,
+            600
+          ],
+          "file": "character/getup/frame_000.png"
+        },
+        {
+          "source": "exec-27638a3d-c784-4b39-a49d-8ee9daf722de.png",
+          "rect": [
+            314,
+            880,
+            627,
+            1254
+          ],
+          "source_anchor": [
+            154.5,
+            342
+          ],
+          "scale": 1.687116564417178,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            227,
+            221,
+            542,
+            600
+          ],
+          "file": "character/getup/frame_001.png"
+        },
+        {
+          "source": "exec-27638a3d-c784-4b39-a49d-8ee9daf722de.png",
+          "rect": [
+            627,
+            880,
+            940,
+            1254
+          ],
+          "source_anchor": [
+            148.0,
+            342
+          ],
+          "scale": 1.687116564417178,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            239,
+            164,
+            530,
+            601
+          ],
+          "file": "character/getup/frame_002.png"
+        },
+        {
+          "source": "exec-27638a3d-c784-4b39-a49d-8ee9daf722de.png",
+          "rect": [
+            940,
+            880,
+            1254,
+            1254
+          ],
+          "source_anchor": [
+            150.5,
+            346
+          ],
+          "scale": 1.687116564417178,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            257,
+            60,
+            512,
+            599
+          ],
+          "file": "character/getup/frame_003.png"
+        }
+      ]
+    },
+    "character/skill_syntax_error": {
+      "frame_count": 12,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 12,
+      "loop": false,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Character only. Terminal, code, warning, glitch and blast are independent overlays.",
+      "phases": {
+        "startup": [
+          0,
+          3
+        ],
+        "typing": [
+          4,
+          7
+        ],
+        "activation": [
+          8,
+          9
+        ],
+        "recovery": [
+          10,
+          11
+        ]
+      },
+      "frames": [
+        {
+          "source": "exec-06d8c427-611e-479b-b405-ec7d4d3bfbaf.png",
+          "rect": [
+            0,
+            0,
+            362,
+            362
+          ],
+          "source_anchor": [
+            195,
+            349
+          ],
+          "scale": 1.6272189349112427,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            283,
+            49,
+            500,
+            599
+          ],
+          "file": "character/skill_syntax_error/frame_000.png"
+        },
+        {
+          "source": "exec-06d8c427-611e-479b-b405-ec7d4d3bfbaf.png",
+          "rect": [
+            362,
+            0,
+            724,
+            362
+          ],
+          "source_anchor": [
+            181,
+            349
+          ],
+          "scale": 1.6272189349112427,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            262,
+            51,
+            502,
+            600
+          ],
+          "file": "character/skill_syntax_error/frame_001.png"
+        },
+        {
+          "source": "exec-06d8c427-611e-479b-b405-ec7d4d3bfbaf.png",
+          "rect": [
+            724,
+            0,
+            1086,
+            362
+          ],
+          "source_anchor": [
+            181,
+            349
+          ],
+          "scale": 1.6272189349112427,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            266,
+            52,
+            527,
+            599
+          ],
+          "file": "character/skill_syntax_error/frame_002.png"
+        },
+        {
+          "source": "exec-06d8c427-611e-479b-b405-ec7d4d3bfbaf.png",
+          "rect": [
+            1086,
+            0,
+            1448,
+            362
+          ],
+          "source_anchor": [
+            181,
+            349
+          ],
+          "scale": 1.6272189349112427,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            266,
+            52,
+            558,
+            599
+          ],
+          "file": "character/skill_syntax_error/frame_003.png"
+        },
+        {
+          "source": "exec-06d8c427-611e-479b-b405-ec7d4d3bfbaf.png",
+          "rect": [
+            0,
+            362,
+            362,
+            724
+          ],
+          "source_anchor": [
+            195,
+            349
+          ],
+          "scale": 1.6272189349112427,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            281,
+            51,
+            528,
+            601
+          ],
+          "file": "character/skill_syntax_error/frame_004.png"
+        },
+        {
+          "source": "exec-06d8c427-611e-479b-b405-ec7d4d3bfbaf.png",
+          "rect": [
+            362,
+            362,
+            724,
+            724
+          ],
+          "source_anchor": [
+            181,
+            349
+          ],
+          "scale": 1.6272189349112427,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            264,
+            51,
+            516,
+            601
+          ],
+          "file": "character/skill_syntax_error/frame_005.png"
+        },
+        {
+          "source": "exec-06d8c427-611e-479b-b405-ec7d4d3bfbaf.png",
+          "rect": [
+            724,
+            362,
+            1086,
+            724
+          ],
+          "source_anchor": [
+            181,
+            349
+          ],
+          "scale": 1.6272189349112427,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            265,
+            51,
+            523,
+            601
+          ],
+          "file": "character/skill_syntax_error/frame_006.png"
+        },
+        {
+          "source": "exec-06d8c427-611e-479b-b405-ec7d4d3bfbaf.png",
+          "rect": [
+            1086,
+            362,
+            1448,
+            724
+          ],
+          "source_anchor": [
+            181,
+            349
+          ],
+          "scale": 1.6272189349112427,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            265,
+            51,
+            550,
+            601
+          ],
+          "file": "character/skill_syntax_error/frame_007.png"
+        },
+        {
+          "source": "exec-06d8c427-611e-479b-b405-ec7d4d3bfbaf.png",
+          "rect": [
+            0,
+            724,
+            362,
+            1086
+          ],
+          "source_anchor": [
+            195,
+            349
+          ],
+          "scale": 1.6272189349112427,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            277,
+            51,
+            529,
+            599
+          ],
+          "file": "character/skill_syntax_error/frame_008.png"
+        },
+        {
+          "source": "exec-06d8c427-611e-479b-b405-ec7d4d3bfbaf.png",
+          "rect": [
+            362,
+            724,
+            724,
+            1086
+          ],
+          "source_anchor": [
+            181,
+            349
+          ],
+          "scale": 1.6272189349112427,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            264,
+            53,
+            568,
+            599
+          ],
+          "file": "character/skill_syntax_error/frame_009.png"
+        },
+        {
+          "source": "exec-06d8c427-611e-479b-b405-ec7d4d3bfbaf.png",
+          "rect": [
+            724,
+            724,
+            1086,
+            1086
+          ],
+          "source_anchor": [
+            181,
+            349
+          ],
+          "scale": 1.6272189349112427,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            265,
+            53,
+            510,
+            599
+          ],
+          "file": "character/skill_syntax_error/frame_010.png"
+        },
+        {
+          "source": "exec-06d8c427-611e-479b-b405-ec7d4d3bfbaf.png",
+          "rect": [
+            1086,
+            724,
+            1448,
+            1086
+          ],
+          "source_anchor": [
+            181,
+            349
+          ],
+          "scale": 1.6272189349112427,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            264,
+            51,
+            484,
+            599
+          ],
+          "file": "character/skill_syntax_error/frame_011.png"
+        }
+      ]
+    },
+    "character/ultimate_activation": {
+      "frame_count": 4,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 10,
+      "loop": false,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Use separate dark-energy overlay during ultimate. Defeat settles into kneeling hold; grounded knockout is a separate state.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-dd21fec8-a451-4863-a318-1f5e5bc4f74c.png",
+          "rect": [
+            0,
+            0,
+            314,
+            314
+          ],
+          "source_anchor": [
+            167.5,
+            304
+          ],
+          "scale": 1.9298245614035088,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            263,
+            50,
+            516,
+            601
+          ],
+          "file": "character/ultimate_activation/frame_000.png"
+        },
+        {
+          "source": "exec-dd21fec8-a451-4863-a318-1f5e5bc4f74c.png",
+          "rect": [
+            314,
+            0,
+            627,
+            314
+          ],
+          "source_anchor": [
+            160.0,
+            304
+          ],
+          "scale": 1.9298245614035088,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            210,
+            47,
+            559,
+            601
+          ],
+          "file": "character/ultimate_activation/frame_001.png"
+        },
+        {
+          "source": "exec-dd21fec8-a451-4863-a318-1f5e5bc4f74c.png",
+          "rect": [
+            627,
+            0,
+            940,
+            314
+          ],
+          "source_anchor": [
+            156.5,
+            304
+          ],
+          "scale": 1.9298245614035088,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            149,
+            45,
+            624,
+            600
+          ],
+          "file": "character/ultimate_activation/frame_002.png"
+        },
+        {
+          "source": "exec-dd21fec8-a451-4863-a318-1f5e5bc4f74c.png",
+          "rect": [
+            940,
+            0,
+            1254,
+            314
+          ],
+          "source_anchor": [
+            156.5,
+            305
+          ],
+          "scale": 1.9298245614035088,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            188,
+            44,
+            581,
+            599
+          ],
+          "file": "character/ultimate_activation/frame_003.png"
+        }
+      ]
+    },
+    "character/ultimate_recovery": {
+      "frame_count": 4,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 10,
+      "loop": false,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Use separate dark-energy overlay during ultimate. Defeat settles into kneeling hold; grounded knockout is a separate state.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-dd21fec8-a451-4863-a318-1f5e5bc4f74c.png",
+          "rect": [
+            0,
+            314,
+            314,
+            622
+          ],
+          "source_anchor": [
+            166.5,
+            304
+          ],
+          "scale": 1.9298245614035088,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            153,
+            40,
+            604,
+            601
+          ],
+          "file": "character/ultimate_recovery/frame_000.png"
+        },
+        {
+          "source": "exec-dd21fec8-a451-4863-a318-1f5e5bc4f74c.png",
+          "rect": [
+            314,
+            314,
+            627,
+            622
+          ],
+          "source_anchor": [
+            163.0,
+            304
+          ],
+          "scale": 1.9298245614035088,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            218,
+            41,
+            551,
+            600
+          ],
+          "file": "character/ultimate_recovery/frame_001.png"
+        },
+        {
+          "source": "exec-dd21fec8-a451-4863-a318-1f5e5bc4f74c.png",
+          "rect": [
+            627,
+            314,
+            940,
+            622
+          ],
+          "source_anchor": [
+            159.5,
+            304
+          ],
+          "scale": 1.9298245614035088,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            256,
+            42,
+            523,
+            600
+          ],
+          "file": "character/ultimate_recovery/frame_002.png"
+        },
+        {
+          "source": "exec-dd21fec8-a451-4863-a318-1f5e5bc4f74c.png",
+          "rect": [
+            940,
+            314,
+            1254,
+            622
+          ],
+          "source_anchor": [
+            158.5,
+            304
+          ],
+          "scale": 1.9298245614035088,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            251,
+            43,
+            512,
+            600
+          ],
+          "file": "character/ultimate_recovery/frame_003.png"
+        }
+      ]
+    },
+    "character/victory": {
+      "frame_count": 4,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 7,
+      "loop": false,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Use separate dark-energy overlay during ultimate. Defeat settles into kneeling hold; grounded knockout is a separate state.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-dd21fec8-a451-4863-a318-1f5e5bc4f74c.png",
+          "rect": [
+            0,
+            622,
+            314,
+            940
+          ],
+          "source_anchor": [
+            165.5,
+            311
+          ],
+          "scale": 1.9298245614035088,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            252,
+            40,
+            513,
+            598
+          ],
+          "file": "character/victory/frame_000.png"
+        },
+        {
+          "source": "exec-dd21fec8-a451-4863-a318-1f5e5bc4f74c.png",
+          "rect": [
+            314,
+            622,
+            627,
+            940
+          ],
+          "source_anchor": [
+            164.5,
+            310
+          ],
+          "scale": 1.9298245614035088,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            238,
+            42,
+            515,
+            600
+          ],
+          "file": "character/victory/frame_001.png"
+        },
+        {
+          "source": "exec-dd21fec8-a451-4863-a318-1f5e5bc4f74c.png",
+          "rect": [
+            627,
+            622,
+            940,
+            940
+          ],
+          "source_anchor": [
+            161.5,
+            311
+          ],
+          "scale": 1.9298245614035088,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            258,
+            7,
+            517,
+            599
+          ],
+          "file": "character/victory/frame_002.png"
+        },
+        {
+          "source": "exec-dd21fec8-a451-4863-a318-1f5e5bc4f74c.png",
+          "rect": [
+            940,
+            622,
+            1254,
+            940
+          ],
+          "source_anchor": [
+            161.0,
+            311
+          ],
+          "scale": 1.9298245614035088,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            256,
+            40,
+            509,
+            598
+          ],
+          "file": "character/victory/frame_003.png"
+        }
+      ]
+    },
+    "character/defeat": {
+      "frame_count": 4,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 7,
+      "loop": false,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Use separate dark-energy overlay during ultimate. Defeat settles into kneeling hold; grounded knockout is a separate state.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-dd21fec8-a451-4863-a318-1f5e5bc4f74c.png",
+          "rect": [
+            0,
+            940,
+            314,
+            1254
+          ],
+          "source_anchor": [
+            166.5,
+            305
+          ],
+          "scale": 1.9298245614035088,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            267,
+            40,
+            492,
+            600
+          ],
+          "file": "character/defeat/frame_000.png"
+        },
+        {
+          "source": "exec-dd21fec8-a451-4863-a318-1f5e5bc4f74c.png",
+          "rect": [
+            314,
+            940,
+            627,
+            1254
+          ],
+          "source_anchor": [
+            137.5,
+            302
+          ],
+          "scale": 1.9298245614035088,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            270,
+            116,
+            546,
+            599
+          ],
+          "file": "character/defeat/frame_001.png"
+        },
+        {
+          "source": "exec-dd21fec8-a451-4863-a318-1f5e5bc4f74c.png",
+          "rect": [
+            627,
+            940,
+            940,
+            1254
+          ],
+          "source_anchor": [
+            154.5,
+            301
+          ],
+          "scale": 1.9298245614035088,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            216,
+            209,
+            549,
+            600
+          ],
+          "file": "character/defeat/frame_002.png"
+        },
+        {
+          "source": "exec-dd21fec8-a451-4863-a318-1f5e5bc4f74c.png",
+          "rect": [
+            940,
+            940,
+            1254,
+            1254
+          ],
+          "source_anchor": [
+            139.5,
+            303
+          ],
+          "scale": 1.9298245614035088,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            247,
+            269,
+            547,
+            600
+          ],
+          "file": "character/defeat/frame_003.png"
+        }
+      ]
+    },
+    "character/recovery_to_idle": {
+      "frame_count": 4,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 10,
+      "loop": false,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Shared authored recovery poses followed by Batch A idle. May also transition straight to idle after an action-specific recovery.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-dd21fec8-a451-4863-a318-1f5e5bc4f74c.png",
+          "rect": [
+            314,
+            314,
+            627,
+            622
+          ],
+          "source_anchor": [
+            163.0,
+            304
+          ],
+          "scale": 1.9298245614035088,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            218,
+            41,
+            551,
+            600
+          ],
+          "file": "character/recovery_to_idle/frame_000.png"
+        },
+        {
+          "source": "exec-dd21fec8-a451-4863-a318-1f5e5bc4f74c.png",
+          "rect": [
+            627,
+            314,
+            940,
+            622
+          ],
+          "source_anchor": [
+            159.5,
+            304
+          ],
+          "scale": 1.9298245614035088,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            256,
+            42,
+            523,
+            600
+          ],
+          "file": "character/recovery_to_idle/frame_001.png"
+        },
+        {
+          "source": "exec-dd21fec8-a451-4863-a318-1f5e5bc4f74c.png",
+          "rect": [
+            940,
+            314,
+            1254,
+            622
+          ],
+          "source_anchor": [
+            158.5,
+            304
+          ],
+          "scale": 1.9298245614035088,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            251,
+            43,
+            512,
+            600
+          ],
+          "file": "character/recovery_to_idle/frame_002.png"
+        },
+        {
+          "source": "bhutta_idle_2x2.png",
+          "source_frame": 0,
+          "rect": [
+            0,
+            0,
+            627,
+            627
+          ],
+          "grounded": true,
+          "source_anchor": [
+            313,
+            593
+          ],
+          "scale": 1,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            272,
+            52,
+            497,
+            601
+          ],
+          "file": "character/recovery_to_idle/frame_003.png"
+        }
+      ]
+    },
+    "clones/idle": {
+      "frame_count": 4,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 8,
+      "loop": true,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Independent dark-violet Bhutta entity. Run is in place; engine supplies world motion.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-e36d44bd-3cbb-4ae3-8260-daa576fff1f1.png",
+          "rect": [
+            0,
+            0,
+            362,
+            362
+          ],
+          "source_anchor": [
+            181.0,
+            343
+          ],
+          "scale": 1.6975308641975309,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            268,
+            49,
+            528,
+            599
+          ],
+          "file": "clones/idle/frame_000.png"
+        },
+        {
+          "source": "exec-e36d44bd-3cbb-4ae3-8260-daa576fff1f1.png",
+          "rect": [
+            362,
+            0,
+            724,
+            362
+          ],
+          "source_anchor": [
+            181.0,
+            343
+          ],
+          "scale": 1.6975308641975309,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            265,
+            47,
+            535,
+            599
+          ],
+          "file": "clones/idle/frame_001.png"
+        },
+        {
+          "source": "exec-e36d44bd-3cbb-4ae3-8260-daa576fff1f1.png",
+          "rect": [
+            724,
+            0,
+            1086,
+            362
+          ],
+          "source_anchor": [
+            181.0,
+            343
+          ],
+          "scale": 1.6975308641975309,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            265,
+            40,
+            536,
+            599
+          ],
+          "file": "clones/idle/frame_002.png"
+        },
+        {
+          "source": "exec-e36d44bd-3cbb-4ae3-8260-daa576fff1f1.png",
+          "rect": [
+            1086,
+            0,
+            1448,
+            362
+          ],
+          "source_anchor": [
+            181.0,
+            343
+          ],
+          "scale": 1.6975308641975309,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            265,
+            58,
+            530,
+            599
+          ],
+          "file": "clones/idle/frame_003.png"
+        }
+      ]
+    },
+    "clones/run": {
+      "frame_count": 4,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 14,
+      "loop": true,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Independent dark-violet Bhutta entity. Run is in place; engine supplies world motion.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-e36d44bd-3cbb-4ae3-8260-daa576fff1f1.png",
+          "rect": [
+            0,
+            362,
+            362,
+            724
+          ],
+          "source_anchor": [
+            181.0,
+            343
+          ],
+          "scale": 1.6975308641975309,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            189,
+            77,
+            563,
+            601
+          ],
+          "file": "clones/run/frame_000.png"
+        },
+        {
+          "source": "exec-e36d44bd-3cbb-4ae3-8260-daa576fff1f1.png",
+          "rect": [
+            362,
+            362,
+            724,
+            724
+          ],
+          "source_anchor": [
+            181.0,
+            343
+          ],
+          "scale": 1.6975308641975309,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            262,
+            66,
+            527,
+            601
+          ],
+          "file": "clones/run/frame_001.png"
+        },
+        {
+          "source": "exec-e36d44bd-3cbb-4ae3-8260-daa576fff1f1.png",
+          "rect": [
+            724,
+            362,
+            1086,
+            724
+          ],
+          "source_anchor": [
+            181.0,
+            343
+          ],
+          "scale": 1.6975308641975309,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            196,
+            75,
+            562,
+            600
+          ],
+          "file": "clones/run/frame_002.png"
+        },
+        {
+          "source": "exec-e36d44bd-3cbb-4ae3-8260-daa576fff1f1.png",
+          "rect": [
+            1086,
+            362,
+            1448,
+            724
+          ],
+          "source_anchor": [
+            181.0,
+            343
+          ],
+          "scale": 1.6975308641975309,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            282,
+            67,
+            507,
+            602
+          ],
+          "file": "clones/run/frame_003.png"
+        }
+      ]
+    },
+    "clones/attack_startup": {
+      "frame_count": 4,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 14,
+      "loop": false,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Independent dark-violet Bhutta entity. Run is in place; engine supplies world motion.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-e36d44bd-3cbb-4ae3-8260-daa576fff1f1.png",
+          "rect": [
+            0,
+            724,
+            362,
+            1086
+          ],
+          "source_anchor": [
+            181.0,
+            343
+          ],
+          "scale": 1.6975308641975309,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            212,
+            69,
+            539,
+            599
+          ],
+          "file": "clones/attack_startup/frame_000.png"
+        },
+        {
+          "source": "exec-e36d44bd-3cbb-4ae3-8260-daa576fff1f1.png",
+          "rect": [
+            362,
+            724,
+            724,
+            1086
+          ],
+          "source_anchor": [
+            181.0,
+            343
+          ],
+          "scale": 1.6975308641975309,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            224,
+            78,
+            529,
+            601
+          ],
+          "file": "clones/attack_startup/frame_001.png"
+        },
+        {
+          "source": "exec-e36d44bd-3cbb-4ae3-8260-daa576fff1f1.png",
+          "rect": [
+            724,
+            724,
+            1086,
+            1086
+          ],
+          "source_anchor": [
+            181.0,
+            343
+          ],
+          "scale": 1.6975308641975309,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            207,
+            83,
+            543,
+            601
+          ],
+          "file": "clones/attack_startup/frame_002.png"
+        },
+        {
+          "source": "exec-e36d44bd-3cbb-4ae3-8260-daa576fff1f1.png",
+          "rect": [
+            1086,
+            724,
+            1448,
+            1086
+          ],
+          "source_anchor": [
+            181.0,
+            343
+          ],
+          "scale": 1.6975308641975309,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            193,
+            99,
+            553,
+            600
+          ],
+          "file": "clones/attack_startup/frame_003.png"
+        }
+      ]
+    },
+    "clones/attack": {
+      "frame_count": 4,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 14,
+      "loop": false,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Fixed anchor retained even when body dissolves. No original Bhutta or other clones baked into frames.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-2cef177f-6ab4-4810-b403-58a2d60d252d.png",
+          "rect": [
+            0,
+            0,
+            362,
+            362
+          ],
+          "source_anchor": [
+            181.0,
+            343
+          ],
+          "scale": 1.6975308641975309,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            266,
+            49,
+            524,
+            598
+          ],
+          "file": "clones/attack/frame_000.png"
+        },
+        {
+          "source": "exec-2cef177f-6ab4-4810-b403-58a2d60d252d.png",
+          "rect": [
+            362,
+            0,
+            724,
+            362
+          ],
+          "source_anchor": [
+            181.0,
+            343
+          ],
+          "scale": 1.6975308641975309,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            255,
+            51,
+            561,
+            599
+          ],
+          "file": "clones/attack/frame_001.png"
+        },
+        {
+          "source": "exec-2cef177f-6ab4-4810-b403-58a2d60d252d.png",
+          "rect": [
+            724,
+            0,
+            1086,
+            362
+          ],
+          "source_anchor": [
+            181.0,
+            343
+          ],
+          "scale": 1.6975308641975309,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            253,
+            53,
+            639,
+            598
+          ],
+          "file": "clones/attack/frame_002.png"
+        },
+        {
+          "source": "exec-2cef177f-6ab4-4810-b403-58a2d60d252d.png",
+          "rect": [
+            1086,
+            0,
+            1448,
+            362
+          ],
+          "source_anchor": [
+            181.0,
+            343
+          ],
+          "scale": 1.6975308641975309,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            252,
+            60,
+            597,
+            598
+          ],
+          "file": "clones/attack/frame_003.png"
+        }
+      ]
+    },
+    "clones/attack_recovery": {
+      "frame_count": 4,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 14,
+      "loop": false,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Fixed anchor retained even when body dissolves. No original Bhutta or other clones baked into frames.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-2cef177f-6ab4-4810-b403-58a2d60d252d.png",
+          "rect": [
+            0,
+            362,
+            362,
+            724
+          ],
+          "source_anchor": [
+            181.0,
+            343
+          ],
+          "scale": 1.6975308641975309,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            251,
+            59,
+            571,
+            599
+          ],
+          "file": "clones/attack_recovery/frame_000.png"
+        },
+        {
+          "source": "exec-2cef177f-6ab4-4810-b403-58a2d60d252d.png",
+          "rect": [
+            362,
+            362,
+            724,
+            724
+          ],
+          "source_anchor": [
+            181.0,
+            343
+          ],
+          "scale": 1.6975308641975309,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            255,
+            58,
+            538,
+            599
+          ],
+          "file": "clones/attack_recovery/frame_001.png"
+        },
+        {
+          "source": "exec-2cef177f-6ab4-4810-b403-58a2d60d252d.png",
+          "rect": [
+            724,
+            362,
+            1086,
+            724
+          ],
+          "source_anchor": [
+            181.0,
+            343
+          ],
+          "scale": 1.6975308641975309,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            261,
+            52,
+            520,
+            599
+          ],
+          "file": "clones/attack_recovery/frame_002.png"
+        },
+        {
+          "source": "exec-2cef177f-6ab4-4810-b403-58a2d60d252d.png",
+          "rect": [
+            1086,
+            362,
+            1448,
+            724
+          ],
+          "source_anchor": [
+            181.0,
+            343
+          ],
+          "scale": 1.6975308641975309,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            262,
+            52,
+            520,
+            599
+          ],
+          "file": "clones/attack_recovery/frame_003.png"
+        }
+      ]
+    },
+    "clones/disappear": {
+      "frame_count": 4,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 12,
+      "loop": false,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Fixed anchor retained even when body dissolves. No original Bhutta or other clones baked into frames.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-2cef177f-6ab4-4810-b403-58a2d60d252d.png",
+          "rect": [
+            0,
+            724,
+            362,
+            1086
+          ],
+          "source_anchor": [
+            181.0,
+            343
+          ],
+          "scale": 1.6975308641975309,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            262,
+            54,
+            519,
+            600
+          ],
+          "file": "clones/disappear/frame_000.png"
+        },
+        {
+          "source": "exec-2cef177f-6ab4-4810-b403-58a2d60d252d.png",
+          "rect": [
+            362,
+            724,
+            724,
+            1086
+          ],
+          "source_anchor": [
+            181.0,
+            343
+          ],
+          "scale": 1.6975308641975309,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            262,
+            54,
+            519,
+            600
+          ],
+          "file": "clones/disappear/frame_001.png"
+        },
+        {
+          "source": "exec-2cef177f-6ab4-4810-b403-58a2d60d252d.png",
+          "rect": [
+            724,
+            724,
+            1086,
+            1086
+          ],
+          "source_anchor": [
+            181.0,
+            343
+          ],
+          "scale": 1.6975308641975309,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            263,
+            56,
+            519,
+            601
+          ],
+          "file": "clones/disappear/frame_002.png"
+        },
+        {
+          "source": "exec-2cef177f-6ab4-4810-b403-58a2d60d252d.png",
+          "rect": [
+            1086,
+            724,
+            1448,
+            1086
+          ],
+          "source_anchor": [
+            181.0,
+            343
+          ],
+          "scale": 1.6975308641975309,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            278,
+            124,
+            466,
+            382
+          ],
+          "file": "clones/disappear/frame_003.png"
+        }
+      ]
+    },
+    "clones/summon": {
+      "frame_count": 4,
+      "size": [
+        768,
+        640
+      ],
+      "fps": 12,
+      "loop": false,
+      "anchor": [
+        384,
+        600
+      ],
+      "notes": "Materialization reuses the four authored dissolution poses in reverse; pair with independent clone_spawn VFX.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-2cef177f-6ab4-4810-b403-58a2d60d252d.png",
+          "rect": [
+            1086,
+            724,
+            1448,
+            1086
+          ],
+          "source_anchor": [
+            181.0,
+            343
+          ],
+          "scale": 1.6975308641975309,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            278,
+            124,
+            466,
+            382
+          ],
+          "file": "clones/summon/frame_000.png"
+        },
+        {
+          "source": "exec-2cef177f-6ab4-4810-b403-58a2d60d252d.png",
+          "rect": [
+            724,
+            724,
+            1086,
+            1086
+          ],
+          "source_anchor": [
+            181.0,
+            343
+          ],
+          "scale": 1.6975308641975309,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            263,
+            56,
+            519,
+            601
+          ],
+          "file": "clones/summon/frame_001.png"
+        },
+        {
+          "source": "exec-2cef177f-6ab4-4810-b403-58a2d60d252d.png",
+          "rect": [
+            362,
+            724,
+            724,
+            1086
+          ],
+          "source_anchor": [
+            181.0,
+            343
+          ],
+          "scale": 1.6975308641975309,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            262,
+            54,
+            519,
+            600
+          ],
+          "file": "clones/summon/frame_002.png"
+        },
+        {
+          "source": "exec-2cef177f-6ab4-4810-b403-58a2d60d252d.png",
+          "rect": [
+            0,
+            724,
+            362,
+            1086
+          ],
+          "source_anchor": [
+            181.0,
+            343
+          ],
+          "scale": 1.6975308641975309,
+          "output_anchor": [
+            384,
+            600
+          ],
+          "opaque_bounds": [
+            262,
+            54,
+            519,
+            600
+          ],
+          "file": "clones/summon/frame_003.png"
+        }
+      ]
+    },
+    "vfx/holographic_terminal": {
+      "frame_count": 4,
+      "size": [
+        512,
+        512
+      ],
+      "fps": 10,
+      "loop": false,
+      "anchor": [
+        256,
+        256
+      ],
+      "notes": "Generated independent RGBA overlay; straight alpha. Glitch is a visual overlay, not a shader that displaces target pixels. Terminal includes small UI bars; code layer is optional over that region.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-e39a1b24-9f19-4b13-a969-32e4dd418cd7.png",
+          "rect": [
+            0,
+            0,
+            314,
+            314
+          ],
+          "source_anchor": [
+            157.0,
+            157.0
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            126,
+            330,
+            387,
+            387
+          ],
+          "file": "vfx/holographic_terminal/frame_000.png"
+        },
+        {
+          "source": "exec-e39a1b24-9f19-4b13-a969-32e4dd418cd7.png",
+          "rect": [
+            314,
+            0,
+            627,
+            314
+          ],
+          "source_anchor": [
+            156.5,
+            157.0
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            125,
+            193,
+            386,
+            387
+          ],
+          "file": "vfx/holographic_terminal/frame_001.png"
+        },
+        {
+          "source": "exec-e39a1b24-9f19-4b13-a969-32e4dd418cd7.png",
+          "rect": [
+            627,
+            0,
+            940,
+            314
+          ],
+          "source_anchor": [
+            156.5,
+            157.0
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            127,
+            171,
+            388,
+            387
+          ],
+          "file": "vfx/holographic_terminal/frame_002.png"
+        },
+        {
+          "source": "exec-e39a1b24-9f19-4b13-a969-32e4dd418cd7.png",
+          "rect": [
+            940,
+            0,
+            1254,
+            314
+          ],
+          "source_anchor": [
+            157.0,
+            157.0
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            127,
+            171,
+            389,
+            388
+          ],
+          "file": "vfx/holographic_terminal/frame_003.png"
+        }
+      ]
+    },
+    "vfx/programming_code": {
+      "frame_count": 4,
+      "size": [
+        512,
+        512
+      ],
+      "fps": 10,
+      "loop": true,
+      "anchor": [
+        256,
+        256
+      ],
+      "notes": "Generated independent RGBA overlay; straight alpha. Glitch is a visual overlay, not a shader that displaces target pixels. Terminal includes small UI bars; code layer is optional over that region.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-e39a1b24-9f19-4b13-a969-32e4dd418cd7.png",
+          "rect": [
+            0,
+            314,
+            314,
+            627
+          ],
+          "source_anchor": [
+            157.0,
+            156.5
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            148,
+            240,
+            363,
+            278
+          ],
+          "file": "vfx/programming_code/frame_000.png"
+        },
+        {
+          "source": "exec-e39a1b24-9f19-4b13-a969-32e4dd418cd7.png",
+          "rect": [
+            314,
+            314,
+            627,
+            627
+          ],
+          "source_anchor": [
+            156.5,
+            156.5
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            135,
+            220,
+            379,
+            296
+          ],
+          "file": "vfx/programming_code/frame_001.png"
+        },
+        {
+          "source": "exec-e39a1b24-9f19-4b13-a969-32e4dd418cd7.png",
+          "rect": [
+            627,
+            314,
+            940,
+            627
+          ],
+          "source_anchor": [
+            156.5,
+            156.5
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            132,
+            201,
+            379,
+            322
+          ],
+          "file": "vfx/programming_code/frame_002.png"
+        },
+        {
+          "source": "exec-e39a1b24-9f19-4b13-a969-32e4dd418cd7.png",
+          "rect": [
+            940,
+            314,
+            1254,
+            627
+          ],
+          "source_anchor": [
+            157.0,
+            156.5
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            133,
+            177,
+            382,
+            346
+          ],
+          "file": "vfx/programming_code/frame_003.png"
+        }
+      ]
+    },
+    "vfx/syntax_error_warning": {
+      "frame_count": 4,
+      "size": [
+        512,
+        512
+      ],
+      "fps": 10,
+      "loop": true,
+      "anchor": [
+        256,
+        256
+      ],
+      "notes": "Generated independent RGBA overlay; straight alpha. Glitch is a visual overlay, not a shader that displaces target pixels. Terminal includes small UI bars; code layer is optional over that region.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-e39a1b24-9f19-4b13-a969-32e4dd418cd7.png",
+          "rect": [
+            0,
+            627,
+            314,
+            940
+          ],
+          "source_anchor": [
+            157.0,
+            156.5
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            137,
+            198,
+            376,
+            309
+          ],
+          "file": "vfx/syntax_error_warning/frame_000.png"
+        },
+        {
+          "source": "exec-e39a1b24-9f19-4b13-a969-32e4dd418cd7.png",
+          "rect": [
+            314,
+            627,
+            627,
+            940
+          ],
+          "source_anchor": [
+            156.5,
+            156.5
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            135,
+            195,
+            378,
+            312
+          ],
+          "file": "vfx/syntax_error_warning/frame_001.png"
+        },
+        {
+          "source": "exec-e39a1b24-9f19-4b13-a969-32e4dd418cd7.png",
+          "rect": [
+            627,
+            627,
+            940,
+            940
+          ],
+          "source_anchor": [
+            156.5,
+            156.5
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            134,
+            194,
+            379,
+            315
+          ],
+          "file": "vfx/syntax_error_warning/frame_002.png"
+        },
+        {
+          "source": "exec-e39a1b24-9f19-4b13-a969-32e4dd418cd7.png",
+          "rect": [
+            940,
+            627,
+            1254,
+            940
+          ],
+          "source_anchor": [
+            157.0,
+            156.5
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            137,
+            197,
+            377,
+            309
+          ],
+          "file": "vfx/syntax_error_warning/frame_003.png"
+        }
+      ]
+    },
+    "vfx/digital_glitch": {
+      "frame_count": 4,
+      "size": [
+        512,
+        512
+      ],
+      "fps": 16,
+      "loop": false,
+      "anchor": [
+        256,
+        256
+      ],
+      "notes": "Generated independent RGBA overlay; straight alpha. Glitch is a visual overlay, not a shader that displaces target pixels. Terminal includes small UI bars; code layer is optional over that region.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-e39a1b24-9f19-4b13-a969-32e4dd418cd7.png",
+          "rect": [
+            0,
+            940,
+            314,
+            1254
+          ],
+          "source_anchor": [
+            157.0,
+            157.0
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            176,
+            230,
+            338,
+            285
+          ],
+          "file": "vfx/digital_glitch/frame_000.png"
+        },
+        {
+          "source": "exec-e39a1b24-9f19-4b13-a969-32e4dd418cd7.png",
+          "rect": [
+            314,
+            940,
+            627,
+            1254
+          ],
+          "source_anchor": [
+            156.5,
+            157.0
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            141,
+            213,
+            367,
+            302
+          ],
+          "file": "vfx/digital_glitch/frame_001.png"
+        },
+        {
+          "source": "exec-e39a1b24-9f19-4b13-a969-32e4dd418cd7.png",
+          "rect": [
+            627,
+            940,
+            940,
+            1254
+          ],
+          "source_anchor": [
+            156.5,
+            157.0
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            112,
+            181,
+            404,
+            345
+          ],
+          "file": "vfx/digital_glitch/frame_002.png"
+        },
+        {
+          "source": "exec-e39a1b24-9f19-4b13-a969-32e4dd418cd7.png",
+          "rect": [
+            940,
+            940,
+            1254,
+            1254
+          ],
+          "source_anchor": [
+            157.0,
+            157.0
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            156,
+            209,
+            333,
+            298
+          ],
+          "file": "vfx/digital_glitch/frame_003.png"
+        }
+      ]
+    },
+    "vfx/digital_explosion": {
+      "frame_count": 4,
+      "size": [
+        512,
+        512
+      ],
+      "fps": 16,
+      "loop": false,
+      "anchor": [
+        256,
+        256
+      ],
+      "notes": "Generated independent RGBA overlay; straight alpha. Glitch is a visual overlay, not a shader that displaces target pixels. Terminal includes small UI bars; code layer is optional over that region.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-07c6353c-78bd-45a2-bab8-f813f3e90be5.png",
+          "rect": [
+            0,
+            0,
+            314,
+            314
+          ],
+          "source_anchor": [
+            157.0,
+            157.0
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            209,
+            209,
+            326,
+            336
+          ],
+          "file": "vfx/digital_explosion/frame_000.png"
+        },
+        {
+          "source": "exec-07c6353c-78bd-45a2-bab8-f813f3e90be5.png",
+          "rect": [
+            314,
+            0,
+            627,
+            314
+          ],
+          "source_anchor": [
+            156.5,
+            157.0
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            139,
+            152,
+            380,
+            380
+          ],
+          "file": "vfx/digital_explosion/frame_001.png"
+        },
+        {
+          "source": "exec-07c6353c-78bd-45a2-bab8-f813f3e90be5.png",
+          "rect": [
+            627,
+            0,
+            940,
+            314
+          ],
+          "source_anchor": [
+            156.5,
+            157.0
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            85,
+            120,
+            414,
+            408
+          ],
+          "file": "vfx/digital_explosion/frame_002.png"
+        },
+        {
+          "source": "exec-07c6353c-78bd-45a2-bab8-f813f3e90be5.png",
+          "rect": [
+            940,
+            0,
+            1254,
+            314
+          ],
+          "source_anchor": [
+            157.0,
+            157.0
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            103,
+            126,
+            401,
+            406
+          ],
+          "file": "vfx/digital_explosion/frame_003.png"
+        }
+      ]
+    },
+    "vfx/digital_particles": {
+      "frame_count": 4,
+      "size": [
+        512,
+        512
+      ],
+      "fps": 16,
+      "loop": false,
+      "anchor": [
+        256,
+        256
+      ],
+      "notes": "Generated independent RGBA overlay; straight alpha. Glitch is a visual overlay, not a shader that displaces target pixels. Terminal includes small UI bars; code layer is optional over that region.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-07c6353c-78bd-45a2-bab8-f813f3e90be5.png",
+          "rect": [
+            0,
+            314,
+            314,
+            627
+          ],
+          "source_anchor": [
+            157.0,
+            156.5
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            184,
+            176,
+            356,
+            334
+          ],
+          "file": "vfx/digital_particles/frame_000.png"
+        },
+        {
+          "source": "exec-07c6353c-78bd-45a2-bab8-f813f3e90be5.png",
+          "rect": [
+            314,
+            314,
+            627,
+            627
+          ],
+          "source_anchor": [
+            156.5,
+            156.5
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            116,
+            136,
+            405,
+            365
+          ],
+          "file": "vfx/digital_particles/frame_001.png"
+        },
+        {
+          "source": "exec-07c6353c-78bd-45a2-bab8-f813f3e90be5.png",
+          "rect": [
+            627,
+            314,
+            940,
+            627
+          ],
+          "source_anchor": [
+            156.5,
+            156.5
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            84,
+            127,
+            402,
+            373
+          ],
+          "file": "vfx/digital_particles/frame_002.png"
+        },
+        {
+          "source": "exec-07c6353c-78bd-45a2-bab8-f813f3e90be5.png",
+          "rect": [
+            940,
+            314,
+            1254,
+            627
+          ],
+          "source_anchor": [
+            157.0,
+            156.5
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            125,
+            160,
+            382,
+            349
+          ],
+          "file": "vfx/digital_particles/frame_003.png"
+        }
+      ]
+    },
+    "vfx/residual_digital_fragments": {
+      "frame_count": 4,
+      "size": [
+        512,
+        512
+      ],
+      "fps": 16,
+      "loop": false,
+      "anchor": [
+        256,
+        256
+      ],
+      "notes": "Generated independent RGBA overlay; straight alpha. Glitch is a visual overlay, not a shader that displaces target pixels. Terminal includes small UI bars; code layer is optional over that region.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-07c6353c-78bd-45a2-bab8-f813f3e90be5.png",
+          "rect": [
+            0,
+            627,
+            314,
+            940
+          ],
+          "source_anchor": [
+            157.0,
+            156.5
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            179,
+            155,
+            363,
+            365
+          ],
+          "file": "vfx/residual_digital_fragments/frame_000.png"
+        },
+        {
+          "source": "exec-07c6353c-78bd-45a2-bab8-f813f3e90be5.png",
+          "rect": [
+            314,
+            627,
+            627,
+            940
+          ],
+          "source_anchor": [
+            156.5,
+            156.5
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            169,
+            179,
+            350,
+            380
+          ],
+          "file": "vfx/residual_digital_fragments/frame_001.png"
+        },
+        {
+          "source": "exec-07c6353c-78bd-45a2-bab8-f813f3e90be5.png",
+          "rect": [
+            627,
+            627,
+            940,
+            940
+          ],
+          "source_anchor": [
+            156.5,
+            156.5
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            174,
+            231,
+            335,
+            354
+          ],
+          "file": "vfx/residual_digital_fragments/frame_002.png"
+        },
+        {
+          "source": "exec-07c6353c-78bd-45a2-bab8-f813f3e90be5.png",
+          "rect": [
+            940,
+            627,
+            1254,
+            940
+          ],
+          "source_anchor": [
+            157.0,
+            156.5
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            199,
+            289,
+            307,
+            357
+          ],
+          "file": "vfx/residual_digital_fragments/frame_003.png"
+        }
+      ]
+    },
+    "vfx/clone_attack_impact": {
+      "frame_count": 4,
+      "size": [
+        512,
+        512
+      ],
+      "fps": 16,
+      "loop": false,
+      "anchor": [
+        256,
+        256
+      ],
+      "notes": "Generated independent RGBA overlay; straight alpha. Glitch is a visual overlay, not a shader that displaces target pixels. Terminal includes small UI bars; code layer is optional over that region.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-07c6353c-78bd-45a2-bab8-f813f3e90be5.png",
+          "rect": [
+            0,
+            940,
+            314,
+            1254
+          ],
+          "source_anchor": [
+            157.0,
+            157.0
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            202,
+            200,
+            327,
+            316
+          ],
+          "file": "vfx/clone_attack_impact/frame_000.png"
+        },
+        {
+          "source": "exec-07c6353c-78bd-45a2-bab8-f813f3e90be5.png",
+          "rect": [
+            314,
+            940,
+            627,
+            1254
+          ],
+          "source_anchor": [
+            156.5,
+            157.0
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            133,
+            128,
+            377,
+            359
+          ],
+          "file": "vfx/clone_attack_impact/frame_001.png"
+        },
+        {
+          "source": "exec-07c6353c-78bd-45a2-bab8-f813f3e90be5.png",
+          "rect": [
+            627,
+            940,
+            940,
+            1254
+          ],
+          "source_anchor": [
+            156.5,
+            157.0
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            91,
+            111,
+            422,
+            396
+          ],
+          "file": "vfx/clone_attack_impact/frame_002.png"
+        },
+        {
+          "source": "exec-07c6353c-78bd-45a2-bab8-f813f3e90be5.png",
+          "rect": [
+            940,
+            940,
+            1254,
+            1254
+          ],
+          "source_anchor": [
+            157.0,
+            157.0
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            109,
+            138,
+            392,
+            370
+          ],
+          "file": "vfx/clone_attack_impact/frame_003.png"
+        }
+      ]
+    },
+    "vfx/ultimate_dark_energy": {
+      "frame_count": 4,
+      "size": [
+        512,
+        512
+      ],
+      "fps": 10,
+      "loop": true,
+      "anchor": [
+        256,
+        448
+      ],
+      "notes": "Generated independent RGBA overlay; straight alpha. Glitch is a visual overlay, not a shader that displaces target pixels. Terminal includes small UI bars; code layer is optional over that region.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-0576f3c6-1463-4686-9232-95e9348aa11c.png",
+          "rect": [
+            0,
+            0,
+            314,
+            314
+          ],
+          "source_anchor": [
+            157.0,
+            277
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            448
+          ],
+          "opaque_bounds": [
+            106,
+            342,
+            407,
+            442
+          ],
+          "file": "vfx/ultimate_dark_energy/frame_000.png"
+        },
+        {
+          "source": "exec-0576f3c6-1463-4686-9232-95e9348aa11c.png",
+          "rect": [
+            314,
+            0,
+            627,
+            314
+          ],
+          "source_anchor": [
+            156.5,
+            277
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            448
+          ],
+          "opaque_bounds": [
+            95,
+            221,
+            419,
+            445
+          ],
+          "file": "vfx/ultimate_dark_energy/frame_001.png"
+        },
+        {
+          "source": "exec-0576f3c6-1463-4686-9232-95e9348aa11c.png",
+          "rect": [
+            627,
+            0,
+            940,
+            314
+          ],
+          "source_anchor": [
+            156.5,
+            277
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            448
+          ],
+          "opaque_bounds": [
+            90,
+            109,
+            431,
+            447
+          ],
+          "file": "vfx/ultimate_dark_energy/frame_002.png"
+        },
+        {
+          "source": "exec-0576f3c6-1463-4686-9232-95e9348aa11c.png",
+          "rect": [
+            940,
+            0,
+            1254,
+            314
+          ],
+          "source_anchor": [
+            157.0,
+            277
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            448
+          ],
+          "opaque_bounds": [
+            84,
+            184,
+            419,
+            443
+          ],
+          "file": "vfx/ultimate_dark_energy/frame_003.png"
+        }
+      ]
+    },
+    "vfx/clone_spawn": {
+      "frame_count": 4,
+      "size": [
+        512,
+        512
+      ],
+      "fps": 16,
+      "loop": false,
+      "anchor": [
+        256,
+        448
+      ],
+      "notes": "Generated independent RGBA overlay; straight alpha. Glitch is a visual overlay, not a shader that displaces target pixels. Terminal includes small UI bars; code layer is optional over that region.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-0576f3c6-1463-4686-9232-95e9348aa11c.png",
+          "rect": [
+            0,
+            314,
+            314,
+            627
+          ],
+          "source_anchor": [
+            157.0,
+            293
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            448
+          ],
+          "opaque_bounds": [
+            151,
+            241,
+            368,
+            338
+          ],
+          "file": "vfx/clone_spawn/frame_000.png"
+        },
+        {
+          "source": "exec-0576f3c6-1463-4686-9232-95e9348aa11c.png",
+          "rect": [
+            314,
+            314,
+            627,
+            627
+          ],
+          "source_anchor": [
+            156.5,
+            293
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            448
+          ],
+          "opaque_bounds": [
+            144,
+            129,
+            372,
+            423
+          ],
+          "file": "vfx/clone_spawn/frame_001.png"
+        },
+        {
+          "source": "exec-0576f3c6-1463-4686-9232-95e9348aa11c.png",
+          "rect": [
+            627,
+            314,
+            940,
+            627
+          ],
+          "source_anchor": [
+            156.5,
+            293
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            448
+          ],
+          "opaque_bounds": [
+            131,
+            88,
+            394,
+            448
+          ],
+          "file": "vfx/clone_spawn/frame_002.png"
+        },
+        {
+          "source": "exec-0576f3c6-1463-4686-9232-95e9348aa11c.png",
+          "rect": [
+            940,
+            314,
+            1254,
+            627
+          ],
+          "source_anchor": [
+            157.0,
+            293
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            448
+          ],
+          "opaque_bounds": [
+            122,
+            119,
+            382,
+            410
+          ],
+          "file": "vfx/clone_spawn/frame_003.png"
+        }
+      ]
+    },
+    "vfx/clone_shadow_trail": {
+      "frame_count": 4,
+      "size": [
+        512,
+        512
+      ],
+      "fps": 16,
+      "loop": false,
+      "anchor": [
+        256,
+        256
+      ],
+      "notes": "Generated independent RGBA overlay; straight alpha. Glitch is a visual overlay, not a shader that displaces target pixels. Terminal includes small UI bars; code layer is optional over that region.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-0576f3c6-1463-4686-9232-95e9348aa11c.png",
+          "rect": [
+            0,
+            627,
+            314,
+            940
+          ],
+          "source_anchor": [
+            157.0,
+            156.5
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            141,
+            223,
+            367,
+            296
+          ],
+          "file": "vfx/clone_shadow_trail/frame_000.png"
+        },
+        {
+          "source": "exec-0576f3c6-1463-4686-9232-95e9348aa11c.png",
+          "rect": [
+            314,
+            627,
+            627,
+            940
+          ],
+          "source_anchor": [
+            156.5,
+            156.5
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            77,
+            200,
+            433,
+            308
+          ],
+          "file": "vfx/clone_shadow_trail/frame_001.png"
+        },
+        {
+          "source": "exec-0576f3c6-1463-4686-9232-95e9348aa11c.png",
+          "rect": [
+            627,
+            627,
+            940,
+            940
+          ],
+          "source_anchor": [
+            156.5,
+            156.5
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            74,
+            198,
+            440,
+            316
+          ],
+          "file": "vfx/clone_shadow_trail/frame_002.png"
+        },
+        {
+          "source": "exec-0576f3c6-1463-4686-9232-95e9348aa11c.png",
+          "rect": [
+            940,
+            627,
+            1254,
+            940
+          ],
+          "source_anchor": [
+            157.0,
+            156.5
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            107,
+            230,
+            380,
+            286
+          ],
+          "file": "vfx/clone_shadow_trail/frame_003.png"
+        }
+      ]
+    },
+    "vfx/clone_disappearance": {
+      "frame_count": 4,
+      "size": [
+        512,
+        512
+      ],
+      "fps": 16,
+      "loop": false,
+      "anchor": [
+        256,
+        256
+      ],
+      "notes": "Generated independent RGBA overlay; straight alpha. Glitch is a visual overlay, not a shader that displaces target pixels. Terminal includes small UI bars; code layer is optional over that region.",
+      "phases": {},
+      "frames": [
+        {
+          "source": "exec-0576f3c6-1463-4686-9232-95e9348aa11c.png",
+          "rect": [
+            0,
+            940,
+            314,
+            1254
+          ],
+          "source_anchor": [
+            157.0,
+            157.0
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            185,
+            186,
+            346,
+            341
+          ],
+          "file": "vfx/clone_disappearance/frame_000.png"
+        },
+        {
+          "source": "exec-0576f3c6-1463-4686-9232-95e9348aa11c.png",
+          "rect": [
+            314,
+            940,
+            627,
+            1254
+          ],
+          "source_anchor": [
+            156.5,
+            157.0
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            111,
+            120,
+            391,
+            399
+          ],
+          "file": "vfx/clone_disappearance/frame_001.png"
+        },
+        {
+          "source": "exec-0576f3c6-1463-4686-9232-95e9348aa11c.png",
+          "rect": [
+            627,
+            940,
+            940,
+            1254
+          ],
+          "source_anchor": [
+            156.5,
+            157.0
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            170,
+            155,
+            345,
+            388
+          ],
+          "file": "vfx/clone_disappearance/frame_002.png"
+        },
+        {
+          "source": "exec-0576f3c6-1463-4686-9232-95e9348aa11c.png",
+          "rect": [
+            940,
+            940,
+            1254,
+            1254
+          ],
+          "source_anchor": [
+            157.0,
+            157.0
+          ],
+          "scale": 1.4,
+          "output_anchor": [
+            256,
+            256
+          ],
+          "opaque_bounds": [
+            188,
+            217,
+            321,
+            330
+          ],
+          "file": "vfx/clone_disappearance/frame_003.png"
+        }
+      ]
+    }
+  }
+}

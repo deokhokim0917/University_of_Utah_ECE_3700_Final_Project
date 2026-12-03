@@ -1,0 +1,50 @@
+{
+  "suggested_presentation_seconds": 1.8,
+  "existing_game_construction_seconds": 1.4,
+  "clock": "normalized presentation progress, independent of combat time",
+  "phases": [
+    {
+      "name": "draw_hammer",
+      "start": 0,
+      "end": 0.15,
+      "body": "character/hammer_draw",
+      "speaker": "equipment/giant_speaker/frame"
+    },
+    {
+      "name": "hammer",
+      "start": 0.15,
+      "end": 0.38,
+      "body": "character/hammer_swing",
+      "speaker": "equipment/giant_speaker/partial"
+    },
+    {
+      "name": "draw_wrench",
+      "start": 0.38,
+      "end": 0.5,
+      "body": "character/wrench_draw",
+      "speaker": "equipment/giant_speaker/partial"
+    },
+    {
+      "name": "tighten",
+      "start": 0.5,
+      "end": 0.74,
+      "body": "character/wrench_tightening",
+      "speaker": "equipment/giant_speaker/final_assembly"
+    },
+    {
+      "name": "complete",
+      "start": 0.74,
+      "end": 0.88,
+      "body": "character/construction_completion",
+      "speaker": "equipment/giant_speaker/complete"
+    },
+    {
+      "name": "step_back",
+      "start": 0.88,
+      "end": 1,
+      "body": "character/stepping_backward",
+      "speaker": "equipment/giant_speaker/complete"
+    }
+  ],
+  "notes": "Optional 24-frame body montage is also supplied. Do not change gameplay deadlines when changing presentation duration."
+}
