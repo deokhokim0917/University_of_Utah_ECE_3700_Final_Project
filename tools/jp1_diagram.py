@@ -1,0 +1,13 @@
+from pathlib import Path
+from html import escape
+
+pins = {1:('P1 UP','#ffe3e3'),2:('P1 DOWN','#ffe3e3'),3:('P1 LEFT','#ffe3e3'),4:('P1 RIGHT','#ffe3e3'),5:('P1 PUNCH','#ffe3e3'),6:('P1 KICK','#ffe3e3'),7:('P1 SPECIAL','#ffe3e3'),8:('MENU','#fff1d3'),9:('TX → RX','#fff1d3'),10:('RX ← TX','#fff1d3'),11:('5V — DO NOT USE','#ffd0c4'),12:('GND','#d8f4dd'),13:('P2 UP','#dceaff'),14:('P2 DOWN','#dceaff'),15:('P2 LEFT','#dceaff'),16:('P2 RIGHT','#dceaff'),17:('P2 PUNCH','#dceaff'),18:('P2 KICK','#dceaff'),19:('P2 SKILL','#dceaff'),20:('P1 SKILL','#ffe3e3'),21:('P2 SPECIAL','#dceaff'),29:('3.3V','#d8f4dd'),30:('GND','#d8f4dd')}
+out=['<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1280" viewBox="0 0 1100 1280">','<rect width="1100" height="1280" fill="#f7f9fc"/>','<text x="550" y="52" text-anchor="middle" font-family="Arial" font-size="32" font-weight="bold">DE10-Lite — JP1 GPIO HEADER</text>','<text x="550" y="86" text-anchor="middle" font-family="Arial" font-size="18">PIN 1 / 2 END  •  physical 2 × 20 header  •  SW9 OFF</text>']
+for row in range(20):
+ for col in range(2):
+  n=row*2+col+1; label,color=pins.get(n,('UNUSED','#e9edf3')); x=50+col*510; y=108+row*46
+  out.append(f'<rect x="{x}" y="{y}" width="490" height="40" rx="6" fill="{color}" stroke="#8a96a6"/>')
+  out.append(f'<rect x="{x+8}" y="{y+5}" width="48" height="30" rx="3" fill="#273443"/><text x="{x+32}" y="{y+27}" fill="white" text-anchor="middle" font-family="Arial" font-size="19" font-weight="bold">{n}</text>')
+  out.append(f'<text x="{x+70}" y="{y+27}" fill="#18212c" font-family="Arial" font-size="19" font-weight="bold">{escape(label)}</text>')
+out += ['<text x="50" y="1070" font-family="Arial" font-size="20" font-weight="bold">RED: P1   •   BLUE: P2   •   GREEN: POWER / GND   •   YELLOW: SYSTEM / UART</text>','<text x="50" y="1110" font-family="Arial" font-size="19">Each switch: NO → assigned input, COM → GND (pin 12 or 30).</text>','<text x="50" y="1144" font-family="Arial" font-size="19">Optional per-input 10k pull-up → 3.3V (pin 29); internal weak pull-ups enabled.</text>','<text x="50" y="1178" font-family="Arial" font-size="19">UART: pin 9 TX → adapter RX; pin 10 RX ← 3.3V adapter TX; share GND.</text>','<text x="50" y="1212" font-family="Arial" font-size="19" fill="#b00020" font-weight="bold">PIN 11 IS 5V — NEVER CONNECT 5V TO AN FPGA INPUT.</text>','<text x="50" y="1246" font-family="Arial" font-size="17">Match pin 1 on the board before wiring; illustration is a pin map, not a board photograph.</text>','</svg>']
+Path('docs/jp1_2player_pinmap.svg').write_text('\n'.join(out),encoding='utf-8')
