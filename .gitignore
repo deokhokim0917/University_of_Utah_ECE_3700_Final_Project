@@ -1,0 +1,40 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Quartus / simulation build output (the programmed .sof and summaries are kept)
+fpga/build/
+fpga/quartus/db/
+fpga/quartus/incremental_db/
+fpga/quartus/output_files/*
+!fpga/quartus/output_files/*.sof
+!fpga/quartus/output_files/*.summary
+!fpga/quartus/output_files/*.flow.rpt
+fpga/tb/work/
+*.qws
+*.bak
+*.wlf
+*.vcd
+transcript
+
+# Generated caches and bundles
+game1/.frame_cache/
+previews/
+deliverables/
+astra_refs/
+*.zip
+
+# Local player data and music (add your own songs locally)
+tetris_premium/save_data.json
+tetris_premium/music/*.mp3
+tetris_premium/music/*.ogg
+tetris_premium/music/*.wav
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

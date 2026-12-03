@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1180" viewBox="0 0 1600 1180">
+<rect width="1600" height="1180" fill="#f5f7fb"/>
+<text x="45" y="52" font-family="Arial,sans-serif" font-size="34" fill="#17212d" font-weight="bold">DE10-LITE — 1P + 2P DIRECT FPGA WIRING</text>
+<text x="45" y="86" font-family="Arial,sans-serif" font-size="19" fill="#17212d" font-weight="normal">CONCEPTUAL BOARD VIEW — identify connectors and pin 1 on your actual board</text>
+<rect x="370" y="135" width="850" height="920" rx="20" fill="#d3ecdf" stroke="#236547" stroke-width="2"/>
+<text x="400" y="181" font-family="Arial,sans-serif" font-size="29" fill="#18583b" font-weight="bold">DE10-LITE FPGA BOARD</text>
+<rect x="430" y="270" width="175" height="280" rx="8" fill="#f9fafb" stroke="#8190a0" stroke-width="2"/>
+<text x="442" y="303" font-family="Arial,sans-serif" font-size="21" fill="#17212d" font-weight="bold">POWER</text>
+<text x="442" y="331" font-family="Arial,sans-serif" font-size="17" fill="#17212d" font-weight="bold">EXPANSION</text>
+<rect x="455" y="365" width="125" height="55" rx="8" fill="#b9e8cc" stroke="#8190a0" stroke-width="2"/>
+<text x="467" y="399" font-family="Arial,sans-serif" font-size="24" fill="#17212d" font-weight="bold">3.3V</text>
+<text x="441" y="468" font-family="Arial,sans-serif" font-size="15" fill="#17212d" font-weight="normal">Use the socket</text>
+<text x="441" y="490" font-family="Arial,sans-serif" font-size="15" fill="#17212d" font-weight="normal">marked 3.3V</text>
+<text x="441" y="515" font-family="Arial,sans-serif" font-size="15" fill="#b91c1c" font-weight="bold">not 5V / RESET</text>
+<rect x="660" y="270" width="175" height="205" rx="8" fill="#2a3544" stroke="#8190a0" stroke-width="2"/>
+<text x="681" y="351" font-family="Arial,sans-serif" font-size="26" fill="white" font-weight="bold">MAX 10</text>
+<text x="687" y="383" font-family="Arial,sans-serif" font-size="24" fill="white" font-weight="bold">FPGA</text>
+<text x="871" y="228" font-family="Arial,sans-serif" font-size="17" fill="#17212d" font-weight="bold">JP1  —  PIN 1 / 2 END</text>
+<rect x="860" y="245" width="157" height="31" rx="3" fill="#ffe3e3" stroke="#8190a0" stroke-width="2"/>
+<text x="867" y="267" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">01  P1 UP</text>
+<rect x="1025" y="245" width="157" height="31" rx="3" fill="#ffe3e3" stroke="#8190a0" stroke-width="2"/>
+<text x="1032" y="267" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">02  P1 DOWN</text>
+<rect x="860" y="282" width="157" height="31" rx="3" fill="#ffe3e3" stroke="#8190a0" stroke-width="2"/>
+<text x="867" y="304" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">03  P1 LEFT</text>
+<rect x="1025" y="282" width="157" height="31" rx="3" fill="#ffe3e3" stroke="#8190a0" stroke-width="2"/>
+<text x="1032" y="304" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">04  P1 RIGHT</text>
+<rect x="860" y="319" width="157" height="31" rx="3" fill="#ffe3e3" stroke="#8190a0" stroke-width="2"/>
+<text x="867" y="341" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">05  P1 PUNCH</text>
+<rect x="1025" y="319" width="157" height="31" rx="3" fill="#ffe3e3" stroke="#8190a0" stroke-width="2"/>
+<text x="1032" y="341" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">06  P1 KICK</text>
+<rect x="860" y="356" width="157" height="31" rx="3" fill="#ffe3e3" stroke="#8190a0" stroke-width="2"/>
+<text x="867" y="378" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">07  P1 SPECIAL</text>
+<rect x="1025" y="356" width="157" height="31" rx="3" fill="#fff1d3" stroke="#8190a0" stroke-width="2"/>
+<text x="1032" y="378" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">08  MENU</text>
+<rect x="860" y="393" width="157" height="31" rx="3" fill="#fff1d3" stroke="#8190a0" stroke-width="2"/>
+<text x="867" y="415" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">09  UART TX</text>
+<rect x="1025" y="393" width="157" height="31" rx="3" fill="#fff1d3" stroke="#8190a0" stroke-width="2"/>
+<text x="1032" y="415" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">10  UART RX</text>
+<rect x="860" y="430" width="157" height="31" rx="3" fill="#ffc4b8" stroke="#8190a0" stroke-width="2"/>
+<text x="867" y="452" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">11  5V !</text>
+<rect x="1025" y="430" width="157" height="31" rx="3" fill="#d7f4dc" stroke="#8190a0" stroke-width="2"/>
+<text x="1032" y="452" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">12  GND → 1P</text>
+<rect x="860" y="467" width="157" height="31" rx="3" fill="#dceaff" stroke="#8190a0" stroke-width="2"/>
+<text x="867" y="489" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">13  P2 UP</text>
+<rect x="1025" y="467" width="157" height="31" rx="3" fill="#dceaff" stroke="#8190a0" stroke-width="2"/>
+<text x="1032" y="489" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">14  P2 DOWN</text>
+<rect x="860" y="504" width="157" height="31" rx="3" fill="#dceaff" stroke="#8190a0" stroke-width="2"/>
+<text x="867" y="526" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">15  P2 LEFT</text>
+<rect x="1025" y="504" width="157" height="31" rx="3" fill="#dceaff" stroke="#8190a0" stroke-width="2"/>
+<text x="1032" y="526" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">16  P2 RIGHT</text>
+<rect x="860" y="541" width="157" height="31" rx="3" fill="#dceaff" stroke="#8190a0" stroke-width="2"/>
+<text x="867" y="563" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">17  P2 PUNCH</text>
+<rect x="1025" y="541" width="157" height="31" rx="3" fill="#dceaff" stroke="#8190a0" stroke-width="2"/>
+<text x="1032" y="563" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">18  P2 KICK</text>
+<rect x="860" y="578" width="157" height="31" rx="3" fill="#dceaff" stroke="#8190a0" stroke-width="2"/>
+<text x="867" y="600" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">19  P2 SKILL</text>
+<rect x="1025" y="578" width="157" height="31" rx="3" fill="#ffe3e3" stroke="#8190a0" stroke-width="2"/>
+<text x="1032" y="600" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">20  P1 SKILL</text>
+<rect x="860" y="615" width="157" height="31" rx="3" fill="#dceaff" stroke="#8190a0" stroke-width="2"/>
+<text x="867" y="637" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">21  P2 SPECIAL</text>
+<rect x="1025" y="615" width="157" height="31" rx="3" fill="#e9eef2" stroke="#8190a0" stroke-width="2"/>
+<text x="1032" y="637" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">22  —</text>
+<rect x="860" y="652" width="157" height="31" rx="3" fill="#e9eef2" stroke="#8190a0" stroke-width="2"/>
+<text x="867" y="674" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">23  —</text>
+<rect x="1025" y="652" width="157" height="31" rx="3" fill="#e9eef2" stroke="#8190a0" stroke-width="2"/>
+<text x="1032" y="674" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">24  —</text>
+<rect x="860" y="689" width="157" height="31" rx="3" fill="#e9eef2" stroke="#8190a0" stroke-width="2"/>
+<text x="867" y="711" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">25  —</text>
+<rect x="1025" y="689" width="157" height="31" rx="3" fill="#e9eef2" stroke="#8190a0" stroke-width="2"/>
+<text x="1032" y="711" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">26  —</text>
+<rect x="860" y="726" width="157" height="31" rx="3" fill="#e9eef2" stroke="#8190a0" stroke-width="2"/>
+<text x="867" y="748" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">27  —</text>
+<rect x="1025" y="726" width="157" height="31" rx="3" fill="#e9eef2" stroke="#8190a0" stroke-width="2"/>
+<text x="1032" y="748" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">28  —</text>
+<rect x="860" y="763" width="157" height="31" rx="3" fill="#d7f4dc" stroke="#8190a0" stroke-width="2"/>
+<text x="867" y="785" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">29  3.3V → 1P</text>
+<rect x="1025" y="763" width="157" height="31" rx="3" fill="#d7f4dc" stroke="#8190a0" stroke-width="2"/>
+<text x="1032" y="785" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">30  GND → 2P</text>
+<rect x="860" y="800" width="157" height="31" rx="3" fill="#e9eef2" stroke="#8190a0" stroke-width="2"/>
+<text x="867" y="822" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">31  —</text>
+<rect x="1025" y="800" width="157" height="31" rx="3" fill="#e9eef2" stroke="#8190a0" stroke-width="2"/>
+<text x="1032" y="822" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">32  —</text>
+<rect x="860" y="837" width="157" height="31" rx="3" fill="#e9eef2" stroke="#8190a0" stroke-width="2"/>
+<text x="867" y="859" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">33  —</text>
+<rect x="1025" y="837" width="157" height="31" rx="3" fill="#e9eef2" stroke="#8190a0" stroke-width="2"/>
+<text x="1032" y="859" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">34  —</text>
+<rect x="860" y="874" width="157" height="31" rx="3" fill="#e9eef2" stroke="#8190a0" stroke-width="2"/>
+<text x="867" y="896" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">35  —</text>
+<rect x="1025" y="874" width="157" height="31" rx="3" fill="#e9eef2" stroke="#8190a0" stroke-width="2"/>
+<text x="1032" y="896" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">36  —</text>
+<rect x="860" y="911" width="157" height="31" rx="3" fill="#e9eef2" stroke="#8190a0" stroke-width="2"/>
+<text x="867" y="933" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">37  —</text>
+<rect x="1025" y="911" width="157" height="31" rx="3" fill="#e9eef2" stroke="#8190a0" stroke-width="2"/>
+<text x="1032" y="933" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">38  —</text>
+<rect x="860" y="948" width="157" height="31" rx="3" fill="#e9eef2" stroke="#8190a0" stroke-width="2"/>
+<text x="867" y="970" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">39  —</text>
+<rect x="1025" y="948" width="157" height="31" rx="3" fill="#e9eef2" stroke="#8190a0" stroke-width="2"/>
+<text x="1032" y="970" font-family="Arial,sans-serif" font-size="14" fill="#17212d" font-weight="bold">40  —</text>
+<rect x="30" y="260" width="300" height="300" rx="8" fill="#fff0f0" stroke="#8190a0" stroke-width="2"/>
+<text x="55" y="303" font-family="Arial,sans-serif" font-size="23" fill="#b42332" font-weight="bold">1P BREADBOARD</text>
+<text x="55" y="345" font-family="Arial,sans-serif" font-size="19" fill="#17212d" font-weight="bold">+ ← JP1 29 (3.3V)</text>
+<text x="55" y="380" font-family="Arial,sans-serif" font-size="19" fill="#17212d" font-weight="bold">− ← JP1 12 (GND)</text>
+<text x="55" y="425" font-family="Arial,sans-serif" font-size="18" fill="#17212d" font-weight="normal">Switch COM → − rail</text>
+<text x="55" y="459" font-family="Arial,sans-serif" font-size="18" fill="#17212d" font-weight="normal">Switch NO → P1 input</text>
+<text x="55" y="508" font-family="Arial,sans-serif" font-size="18" fill="#17212d" font-weight="normal">Joystick + 4 buttons</text>
+<rect x="1255" y="260" width="315" height="300" rx="8" fill="#edf3ff" stroke="#8190a0" stroke-width="2"/>
+<text x="1280" y="303" font-family="Arial,sans-serif" font-size="23" fill="#1d4ed8" font-weight="bold">2P BREADBOARD</text>
+<text x="1280" y="345" font-family="Arial,sans-serif" font-size="18" fill="#17212d" font-weight="bold">+ ← board 3.3V socket</text>
+<text x="1280" y="380" font-family="Arial,sans-serif" font-size="19" fill="#17212d" font-weight="bold">− ← JP1 30 (GND)</text>
+<text x="1280" y="425" font-family="Arial,sans-serif" font-size="18" fill="#17212d" font-weight="normal">Switch COM → − rail</text>
+<text x="1280" y="459" font-family="Arial,sans-serif" font-size="18" fill="#17212d" font-weight="normal">Switch NO → P2 input</text>
+<text x="1280" y="508" font-family="Arial,sans-serif" font-size="18" fill="#17212d" font-weight="normal">Joystick + 4 buttons</text>
+<text x="50" y="633" font-family="Arial,sans-serif" font-size="19" fill="#b42332" font-weight="bold">1P: red JP1 cells</text>
+<text x="50" y="672" font-family="Arial,sans-serif" font-size="19" fill="#1d4ed8" font-weight="bold">2P: blue JP1 cells</text>
+<text x="50" y="711" font-family="Arial,sans-serif" font-size="20" fill="#17212d" font-weight="bold">SW9 = OFF</text>
+<text x="50" y="750" font-family="Arial,sans-serif" font-size="17" fill="#17212d" font-weight="normal">10k pull-up to 3.3V</text>
+<text x="50" y="776" font-family="Arial,sans-serif" font-size="17" fill="#17212d" font-weight="normal">per input (optional)</text>
+<text x="50" y="802" font-family="Arial,sans-serif" font-size="17" fill="#17212d" font-weight="normal">Internal pull-ups enabled</text>
+<text x="1255" y="633" font-family="Arial,sans-serif" font-size="18" fill="#17212d" font-weight="bold">UART adapter, 3.3V logic:</text>
+<text x="1255" y="670" font-family="Arial,sans-serif" font-size="18" fill="#17212d" font-weight="normal">JP1 9 TX → adapter RX</text>
+<text x="1255" y="708" font-family="Arial,sans-serif" font-size="18" fill="#17212d" font-weight="normal">JP1 10 RX ← adapter TX</text>
+<text x="1255" y="746" font-family="Arial,sans-serif" font-size="18" fill="#17212d" font-weight="normal">Adapter GND → FPGA GND</text>
+<text x="1255" y="784" font-family="Arial,sans-serif" font-size="18" fill="#17212d" font-weight="normal">Adapter VCC unconnected</text>
+<text x="42" y="1095" font-family="Arial,sans-serif" font-size="20" fill="#b91c1c" font-weight="bold">SWITCH JOYSTICK ONLY — analog VRx / VRy modules need different inputs and code.</text>
+<text x="42" y="1132" font-family="Arial,sans-serif" font-size="19" fill="#17212d" font-weight="normal">Diagram is schematic; physical header location and orientation must be confirmed on your board.</text>
+</svg>

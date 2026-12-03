@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1120" viewBox="0 0 1500 1120">
+<rect width="1500" height="1120" fill="#f5f7fb"/>
+<text x="40" y="48" font-family="Arial,sans-serif" font-size="34" font-weight="bold" fill="#1f2937">DE10-LITE • TWO PLAYER WIRING</text>
+<text x="40" y="82" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#1f2937">DIGITAL / ARCADE SWITCH JOYSTICKS ONLY  •  SW9 OFF</text>
+<rect x="460" y="110" width="580" height="840" rx="12" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+<text x="495" y="150" font-family="Arial,sans-serif" font-size="27" font-weight="bold" fill="#1f2937">FPGA — JP1 HEADER (2 × 20)</text>
+<rect x="480" y="170" width="260" height="31" rx="4" fill="#ffe3e3" stroke="#94a3b8"/><rect x="484" y="173" width="36" height="25" rx="3" fill="#263445"/>
+<text x="490" y="193" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">1</text>
+<text x="528" y="193" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">P1 UP</text>
+<rect x="755" y="170" width="260" height="31" rx="4" fill="#ffe3e3" stroke="#94a3b8"/><rect x="759" y="173" width="36" height="25" rx="3" fill="#263445"/>
+<text x="765" y="193" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">2</text>
+<text x="803" y="193" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">P1 DOWN</text>
+<rect x="480" y="207" width="260" height="31" rx="4" fill="#ffe3e3" stroke="#94a3b8"/><rect x="484" y="210" width="36" height="25" rx="3" fill="#263445"/>
+<text x="490" y="230" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">3</text>
+<text x="528" y="230" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">P1 LEFT</text>
+<rect x="755" y="207" width="260" height="31" rx="4" fill="#ffe3e3" stroke="#94a3b8"/><rect x="759" y="210" width="36" height="25" rx="3" fill="#263445"/>
+<text x="765" y="230" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">4</text>
+<text x="803" y="230" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">P1 RIGHT</text>
+<rect x="480" y="244" width="260" height="31" rx="4" fill="#ffe3e3" stroke="#94a3b8"/><rect x="484" y="247" width="36" height="25" rx="3" fill="#263445"/>
+<text x="490" y="267" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">5</text>
+<text x="528" y="267" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">P1 PUNCH</text>
+<rect x="755" y="244" width="260" height="31" rx="4" fill="#ffe3e3" stroke="#94a3b8"/><rect x="759" y="247" width="36" height="25" rx="3" fill="#263445"/>
+<text x="765" y="267" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">6</text>
+<text x="803" y="267" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">P1 KICK</text>
+<rect x="480" y="281" width="260" height="31" rx="4" fill="#ffe3e3" stroke="#94a3b8"/><rect x="484" y="284" width="36" height="25" rx="3" fill="#263445"/>
+<text x="490" y="304" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">7</text>
+<text x="528" y="304" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">P1 SPECIAL</text>
+<rect x="755" y="281" width="260" height="31" rx="4" fill="#fff1d3" stroke="#94a3b8"/><rect x="759" y="284" width="36" height="25" rx="3" fill="#263445"/>
+<text x="765" y="304" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">8</text>
+<text x="803" y="304" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">MENU</text>
+<rect x="480" y="318" width="260" height="31" rx="4" fill="#fff1d3" stroke="#94a3b8"/><rect x="484" y="321" width="36" height="25" rx="3" fill="#263445"/>
+<text x="490" y="341" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">9</text>
+<text x="528" y="341" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">UART TX</text>
+<rect x="755" y="318" width="260" height="31" rx="4" fill="#fff1d3" stroke="#94a3b8"/><rect x="759" y="321" width="36" height="25" rx="3" fill="#263445"/>
+<text x="765" y="341" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">10</text>
+<text x="803" y="341" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">UART RX</text>
+<rect x="480" y="355" width="260" height="31" rx="4" fill="#ffc4b8" stroke="#94a3b8"/><rect x="484" y="358" width="36" height="25" rx="3" fill="#263445"/>
+<text x="490" y="378" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">11</text>
+<text x="528" y="378" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">5V — NO INPUT</text>
+<rect x="755" y="355" width="260" height="31" rx="4" fill="#d7f4dc" stroke="#94a3b8"/><rect x="759" y="358" width="36" height="25" rx="3" fill="#263445"/>
+<text x="765" y="378" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">12</text>
+<text x="803" y="378" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">GND → 1P</text>
+<rect x="480" y="392" width="260" height="31" rx="4" fill="#dceaff" stroke="#94a3b8"/><rect x="484" y="395" width="36" height="25" rx="3" fill="#263445"/>
+<text x="490" y="415" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">13</text>
+<text x="528" y="415" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">P2 UP</text>
+<rect x="755" y="392" width="260" height="31" rx="4" fill="#dceaff" stroke="#94a3b8"/><rect x="759" y="395" width="36" height="25" rx="3" fill="#263445"/>
+<text x="765" y="415" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">14</text>
+<text x="803" y="415" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">P2 DOWN</text>
+<rect x="480" y="429" width="260" height="31" rx="4" fill="#dceaff" stroke="#94a3b8"/><rect x="484" y="432" width="36" height="25" rx="3" fill="#263445"/>
+<text x="490" y="452" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">15</text>
+<text x="528" y="452" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">P2 LEFT</text>
+<rect x="755" y="429" width="260" height="31" rx="4" fill="#dceaff" stroke="#94a3b8"/><rect x="759" y="432" width="36" height="25" rx="3" fill="#263445"/>
+<text x="765" y="452" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">16</text>
+<text x="803" y="452" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">P2 RIGHT</text>
+<rect x="480" y="466" width="260" height="31" rx="4" fill="#dceaff" stroke="#94a3b8"/><rect x="484" y="469" width="36" height="25" rx="3" fill="#263445"/>
+<text x="490" y="489" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">17</text>
+<text x="528" y="489" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">P2 PUNCH</text>
+<rect x="755" y="466" width="260" height="31" rx="4" fill="#dceaff" stroke="#94a3b8"/><rect x="759" y="469" width="36" height="25" rx="3" fill="#263445"/>
+<text x="765" y="489" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">18</text>
+<text x="803" y="489" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">P2 KICK</text>
+<rect x="480" y="503" width="260" height="31" rx="4" fill="#dceaff" stroke="#94a3b8"/><rect x="484" y="506" width="36" height="25" rx="3" fill="#263445"/>
+<text x="490" y="526" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">19</text>
+<text x="528" y="526" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">P2 SKILL</text>
+<rect x="755" y="503" width="260" height="31" rx="4" fill="#ffe3e3" stroke="#94a3b8"/><rect x="759" y="506" width="36" height="25" rx="3" fill="#263445"/>
+<text x="765" y="526" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">20</text>
+<text x="803" y="526" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">P1 SKILL</text>
+<rect x="480" y="540" width="260" height="31" rx="4" fill="#dceaff" stroke="#94a3b8"/><rect x="484" y="543" width="36" height="25" rx="3" fill="#263445"/>
+<text x="490" y="563" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">21</text>
+<text x="528" y="563" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">P2 SPECIAL</text>
+<rect x="755" y="540" width="260" height="31" rx="4" fill="#eef1f5" stroke="#94a3b8"/><rect x="759" y="543" width="36" height="25" rx="3" fill="#263445"/>
+<text x="765" y="563" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">22</text>
+<text x="803" y="563" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">—</text>
+<rect x="480" y="577" width="260" height="31" rx="4" fill="#eef1f5" stroke="#94a3b8"/><rect x="484" y="580" width="36" height="25" rx="3" fill="#263445"/>
+<text x="490" y="600" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">23</text>
+<text x="528" y="600" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">—</text>
+<rect x="755" y="577" width="260" height="31" rx="4" fill="#eef1f5" stroke="#94a3b8"/><rect x="759" y="580" width="36" height="25" rx="3" fill="#263445"/>
+<text x="765" y="600" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">24</text>
+<text x="803" y="600" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">—</text>
+<rect x="480" y="614" width="260" height="31" rx="4" fill="#eef1f5" stroke="#94a3b8"/><rect x="484" y="617" width="36" height="25" rx="3" fill="#263445"/>
+<text x="490" y="637" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">25</text>
+<text x="528" y="637" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">—</text>
+<rect x="755" y="614" width="260" height="31" rx="4" fill="#eef1f5" stroke="#94a3b8"/><rect x="759" y="617" width="36" height="25" rx="3" fill="#263445"/>
+<text x="765" y="637" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">26</text>
+<text x="803" y="637" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">—</text>
+<rect x="480" y="651" width="260" height="31" rx="4" fill="#eef1f5" stroke="#94a3b8"/><rect x="484" y="654" width="36" height="25" rx="3" fill="#263445"/>
+<text x="490" y="674" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">27</text>
+<text x="528" y="674" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">—</text>
+<rect x="755" y="651" width="260" height="31" rx="4" fill="#eef1f5" stroke="#94a3b8"/><rect x="759" y="654" width="36" height="25" rx="3" fill="#263445"/>
+<text x="765" y="674" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">28</text>
+<text x="803" y="674" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">—</text>
+<rect x="480" y="688" width="260" height="31" rx="4" fill="#d7f4dc" stroke="#94a3b8"/><rect x="484" y="691" width="36" height="25" rx="3" fill="#263445"/>
+<text x="490" y="711" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">29</text>
+<text x="528" y="711" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">3.3V → 1P</text>
+<rect x="755" y="688" width="260" height="31" rx="4" fill="#d7f4dc" stroke="#94a3b8"/><rect x="759" y="691" width="36" height="25" rx="3" fill="#263445"/>
+<text x="765" y="711" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">30</text>
+<text x="803" y="711" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">GND → 2P</text>
+<rect x="480" y="725" width="260" height="31" rx="4" fill="#eef1f5" stroke="#94a3b8"/><rect x="484" y="728" width="36" height="25" rx="3" fill="#263445"/>
+<text x="490" y="748" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">31</text>
+<text x="528" y="748" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">—</text>
+<rect x="755" y="725" width="260" height="31" rx="4" fill="#eef1f5" stroke="#94a3b8"/><rect x="759" y="728" width="36" height="25" rx="3" fill="#263445"/>
+<text x="765" y="748" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">32</text>
+<text x="803" y="748" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">—</text>
+<rect x="480" y="762" width="260" height="31" rx="4" fill="#eef1f5" stroke="#94a3b8"/><rect x="484" y="765" width="36" height="25" rx="3" fill="#263445"/>
+<text x="490" y="785" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">33</text>
+<text x="528" y="785" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">—</text>
+<rect x="755" y="762" width="260" height="31" rx="4" fill="#eef1f5" stroke="#94a3b8"/><rect x="759" y="765" width="36" height="25" rx="3" fill="#263445"/>
+<text x="765" y="785" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">34</text>
+<text x="803" y="785" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">—</text>
+<rect x="480" y="799" width="260" height="31" rx="4" fill="#eef1f5" stroke="#94a3b8"/><rect x="484" y="802" width="36" height="25" rx="3" fill="#263445"/>
+<text x="490" y="822" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">35</text>
+<text x="528" y="822" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">—</text>
+<rect x="755" y="799" width="260" height="31" rx="4" fill="#eef1f5" stroke="#94a3b8"/><rect x="759" y="802" width="36" height="25" rx="3" fill="#263445"/>
+<text x="765" y="822" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">36</text>
+<text x="803" y="822" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">—</text>
+<rect x="480" y="836" width="260" height="31" rx="4" fill="#eef1f5" stroke="#94a3b8"/><rect x="484" y="839" width="36" height="25" rx="3" fill="#263445"/>
+<text x="490" y="859" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">37</text>
+<text x="528" y="859" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">—</text>
+<rect x="755" y="836" width="260" height="31" rx="4" fill="#eef1f5" stroke="#94a3b8"/><rect x="759" y="839" width="36" height="25" rx="3" fill="#263445"/>
+<text x="765" y="859" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">38</text>
+<text x="803" y="859" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">—</text>
+<rect x="480" y="873" width="260" height="31" rx="4" fill="#eef1f5" stroke="#94a3b8"/><rect x="484" y="876" width="36" height="25" rx="3" fill="#263445"/>
+<text x="490" y="896" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">39</text>
+<text x="528" y="896" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">—</text>
+<rect x="755" y="873" width="260" height="31" rx="4" fill="#eef1f5" stroke="#94a3b8"/><rect x="759" y="876" width="36" height="25" rx="3" fill="#263445"/>
+<text x="765" y="896" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="white">40</text>
+<text x="803" y="896" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#1f2937">—</text>
+<rect x="25" y="190" width="410" height="335" rx="12" fill="#fff1f1" stroke="#64748b" stroke-width="2"/>
+<text x="50" y="230" font-family="Arial,sans-serif" font-size="27" font-weight="bold" fill="#af2731">1P BREADBOARD</text>
+<text x="50" y="272" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#1f2937">+ rail ← JP1 pin 29 (3.3V)</text>
+<text x="50" y="308" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#1f2937">− rail ← JP1 pin 12 (GND)</text>
+<text x="50" y="355" font-family="Arial,sans-serif" font-size="20" font-weight="normal" fill="#1f2937">Switch COM → − rail</text>
+<text x="50" y="390" font-family="Arial,sans-serif" font-size="20" font-weight="normal" fill="#1f2937">Switch NO → matching P1 pin</text>
+<text x="50" y="434" font-family="Arial,sans-serif" font-size="20" font-weight="normal" fill="#1f2937">Optional 10k: input → + rail</text>
+<text x="50" y="478" font-family="Arial,sans-serif" font-size="19" font-weight="normal" fill="#1f2937">P1 buttons + joystick switches</text>
+<rect x="1065" y="190" width="410" height="335" rx="12" fill="#edf4ff" stroke="#64748b" stroke-width="2"/>
+<text x="1090" y="230" font-family="Arial,sans-serif" font-size="27" font-weight="bold" fill="#1d4ed8">2P BREADBOARD</text>
+<text x="1090" y="272" font-family="Arial,sans-serif" font-size="19" font-weight="bold" fill="#1f2937">+ rail ← Arduino header 3.3V</text>
+<text x="1090" y="308" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#1f2937">− rail ← JP1 pin 30 (GND)</text>
+<text x="1090" y="355" font-family="Arial,sans-serif" font-size="20" font-weight="normal" fill="#1f2937">Switch COM → − rail</text>
+<text x="1090" y="390" font-family="Arial,sans-serif" font-size="20" font-weight="normal" fill="#1f2937">Switch NO → matching P2 pin</text>
+<text x="1090" y="434" font-family="Arial,sans-serif" font-size="20" font-weight="normal" fill="#1f2937">Optional 10k: input → + rail</text>
+<text x="1090" y="478" font-family="Arial,sans-serif" font-size="19" font-weight="normal" fill="#1f2937">P2 buttons + joystick switches</text>
+<rect x="25" y="570" width="410" height="290" rx="12" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+<text x="48" y="610" font-family="Arial,sans-serif" font-size="25" font-weight="bold" fill="#1f2937">EACH SWITCH</text>
+<text x="48" y="650" font-family="Arial,sans-serif" font-size="22" font-weight="normal" fill="#1f2937">NO ─── JP1 input</text>
+<text x="48" y="690" font-family="Arial,sans-serif" font-size="22" font-weight="normal" fill="#1f2937">COM ── GND rail</text>
+<text x="48" y="735" font-family="Arial,sans-serif" font-size="20" font-weight="normal" fill="#1f2937">Input ─ 10k ─ 3.3V rail</text>
+<text x="48" y="775" font-family="Arial,sans-serif" font-size="18" font-weight="normal" fill="#1f2937">Internal weak pull-ups enabled.</text>
+<text x="48" y="815" font-family="Arial,sans-serif" font-size="19" font-weight="bold" fill="#b91c1c">Do not connect 5V to input.</text>
+<rect x="1065" y="570" width="410" height="290" rx="12" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+<text x="1090" y="610" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#1f2937">USB-UART  (3.3V LOGIC)</text>
+<text x="1090" y="650" font-family="Arial,sans-serif" font-size="20" font-weight="normal" fill="#1f2937">JP1 9 TX → adapter RX</text>
+<text x="1090" y="690" font-family="Arial,sans-serif" font-size="20" font-weight="normal" fill="#1f2937">JP1 10 RX ← adapter TX</text>
+<text x="1090" y="730" font-family="Arial,sans-serif" font-size="20" font-weight="normal" fill="#1f2937">Adapter GND → FPGA GND</text>
+<text x="1090" y="775" font-family="Arial,sans-serif" font-size="19" font-weight="normal" fill="#1f2937">Adapter VCC: disconnected</text>
+<text x="40" y="994" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#1f2937">Power rails are separate wires but share the board’s 3.3V supply and common ground.</text>
+<text x="40" y="1032" font-family="Arial,sans-serif" font-size="20" font-weight="normal" fill="#1f2937">Confirm pin 1 and Arduino header 3.3V label on the board before connecting.</text>
+<text x="40" y="1070" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#b91c1c">Analog VRx / VRy modules require different inputs and code; do not wire as digital switches.</text>
+</svg>
