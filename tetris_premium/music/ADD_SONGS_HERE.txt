@@ -1,0 +1,4 @@
+Music files are not included in the repository (size + copyright).
+Drop your own MP3/OGG/WAV files in this folder before launching UAC Tetris.
+A single file loops (N restarts it); several files play as a shuffled playlist (N skips).
+M toggles all sound. Restart the game after adding files.

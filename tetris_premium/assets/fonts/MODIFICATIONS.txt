@@ -1,0 +1,8 @@
+UAC Snow Round Regular / Bold
+Derived from DejaVu Sans and DejaVu Sans Bold. Original copyrights and license
+are retained in LICENSE.txt. The modified family has been renamed UAC Snow Round.
+Modifications: rounded straight-line contour corners, reduced glyph repertoire
+for the game's English UI, removed obsolete hinting, updated family names.
+Font metrics and original curves are preserved. No font service or network access
+is required while playing. Source fonts are bundled; regeneration instructions
+and code are in ../../tools/build_round_fonts.py (requires fontTools).
