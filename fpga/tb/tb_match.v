@@ -1,4 +1,5 @@
 `timescale 1ns/1ps
+// Tests the match: start, timer, timeout, knockout, round wins and reset.
 module tb_match;
     reg clk=0; always #5 clk=~clk;
     reg reset_n=0,clear_match=0,start_pulse=0,linked=1,hit_valid=0;
@@ -21,7 +22,7 @@ module tb_match;
     endtask
     task start_round;
         begin
-            // START goes straight to FIGHT (the 3 s countdown is shown by the PC).
+            // START goes straight to FIGHT (the PC shows the countdown).
             start_pulse=1;clocks(1);start_pulse=0;
             check(state==2 && seconds==99,"START enters FIGHT with full 99 seconds");
         end

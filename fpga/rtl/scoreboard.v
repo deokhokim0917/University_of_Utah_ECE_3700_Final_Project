@@ -1,18 +1,18 @@
-// First player to two round wins wins the match. Ties add no win.
+// Scoreboard: the first player to win two rounds wins the match. A tie adds no win.
 module scoreboard (
     input wire clk,
     input wire reset_n,
     input wire new_match,
     input wire round_end,
-	 // remaining health
+	 // health at the end of the round
     input wire [7:0] p1_health,
     input wire [7:0] p2_health,
 	 
-	 // # of wins
+	 // round wins
     output reg [1:0] p1_wins,
     output reg [1:0] p2_wins,
 	 
-	 // 1 when # of wins is 2
+	 // high when a player has two wins
     output wire match_done
 );
     always @(posedge clk or negedge reset_n) begin

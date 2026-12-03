@@ -1,5 +1,5 @@
 `timescale 1ns/1ps
-// Quick isolated stopwatch regression; one 'second' = 5 clock edges.
+// Stopwatch test. One 'second' is shortened to 5 clocks to keep the test fast.
 module tb_tetris_stopwatch;
     reg clk=0;
     always #5 clk=~clk;

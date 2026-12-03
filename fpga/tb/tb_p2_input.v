@@ -1,5 +1,5 @@
 `timescale 1ns/1ps
-// P2 buttons through the real arcade_top: P2_N[6:0] + P2_SPECIAL_N -> debounced p2 bits -> status payload mask2.
+// Checks Player 2's buttons through arcade_top: pins -> debounce -> status message.
 module tb_p2_input;
     reg clk=0; always #10 clk=~clk;
     reg [1:0] KEY=2'b11; reg [9:0] SW=0;
@@ -27,7 +27,7 @@ module tb_p2_input;
         P2_SPECIAL_N=1; P2_N[3]=0; P2_N[5]=0; expect2(8'b0010_1000, "P2 RIGHT+KICK");
         P2_N=7'h7f;           expect2(8'b0000_0000, "released");
         if (dut.system_inst.p1 !== 0) begin $display("FAIL: P1 changed by P2 inputs"); errors=errors+1; end
-        // P1 SPECIAL now travels as P1 bit 7 (JP1-7 START_N or KEY1), through P1's own 8th filter.
+        // Player 1 SPECIAL is bit 7 (JP1 pin 7 or KEY1).
         START_N=0; repeat(20) @(posedge clk);
         if (dut.system_inst.p1 !== 8'h80 || dut.system_inst.payload[79:72] !== 8'h80) begin
             $display("FAIL P1 SPECIAL (JP1-7): p1=%b", dut.system_inst.p1); errors=errors+1; end
@@ -37,7 +37,7 @@ module tb_p2_input;
         else $display("ok   P1 SPECIAL (KEY1): mask1=10000000");
         KEY[1]=1; repeat(20) @(posedge clk);
         if (dut.system_inst.p1 !== 0) begin $display("FAIL P1 release"); errors=errors+1; end
-        // HOME buttons (JP1-22 / JP1-23) act like KEY0: status back bit = payload[9].
+        // HOME buttons (JP1 pins 22 and 23) act like KEY0.
         if (dut.system_inst.payload[9] !== 1'b0) begin $display("FAIL back idle"); errors=errors+1; end
         P1_HOME_N=0; repeat(20) @(posedge clk);
         if (dut.system_inst.payload[9] !== 1'b1) begin $display("FAIL P1 HOME -> back"); errors=errors+1; end

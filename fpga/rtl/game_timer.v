@@ -1,3 +1,4 @@
+// Round timer: counts down once per second from ROUND_SECONDS while a round is active.
 module game_timer #(
     parameter integer ROUND_SECONDS = 60
 )(

@@ -1,4 +1,4 @@
-// Session handshake, 500 ms watchdog and exactly-once hit command acceptance.
+// Link control: tracks the PC connection, a 0.5 s timeout, and accepts each hit once.
 module link_control #(parameter integer CLOCK_HZ=50000000)(
     input wire clk,reset_n,cmd_valid,
     input wire [7:0] opcode,arg1,arg2,
@@ -31,8 +31,8 @@ module link_control #(parameter integer CLOCK_HZ=50000000)(
                 end else watchdog<=watchdog+1'b1;
             end
             if(cmd_valid && opcode==3 && configured && cmd_session==session && cmd_seq==next_seq) begin
-                // Acknowledge stale/invalid events, but do not apply them.
-                // This lets the host drain a command from the preceding round.
+                // Old or invalid hits are acknowledged but not applied,
+                // so the PC stops resending them.
                 ack<=cmd_seq;
                 if(linked && watchdog<CLOCK_HZ/2-1 && cmd_round==current_round && arg1<=4 && arg2<=4) begin
                     hit_valid<=1;hit1<=arg1[2:0];hit2<=arg2[2:0];

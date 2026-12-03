@@ -1,4 +1,4 @@
-// Latch an atomic 27-byte snapshot, stream it, then append CRC-8/ATM.
+// Status sender: copies the 27-byte status, sends it, then sends its CRC-8.
 module status_tx #(parameter integer CLOCK_HZ=50000000, BAUD=115200)(
     input wire clk,reset_n,request,
     input wire [215:0] payload,

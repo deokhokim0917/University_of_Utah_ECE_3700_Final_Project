@@ -1,26 +1,27 @@
+// Health: both players start each round at 100 and lose health when hit (never below 0).
 module health_system (
     input wire clk,
     input wire reset_n,
 	 
-	 // round_start signal
+	 // resets both players to 100 health
     input wire round_start,
 	 
-	 // In fight signal
+	 // high while a round is being played
     input wire fight_active,
 	 
-	 // got hit signal
+	 // a hit landed on each player
     input wire p1_hit,
     input wire p2_hit,
 	 
-	 // amount of damage they get hit
+	 // damage for each hit
     input wire [7:0] p1_damage,
     input wire [7:0] p2_damage,
 	 
-	 // health
+	 // current health
     output reg [7:0] p1_health,
     output reg [7:0] p2_health,
 	 
-	 //ko
+	 // health reached zero
     output wire p1_ko,
     output wire p2_ko
 );

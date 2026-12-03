@@ -1,5 +1,5 @@
-// Sliding 13-byte window resynchronizes after arbitrary byte insertion/loss.
-// CRC is checked for a candidate beginning C3 3C 01. No blocking RX logic.
+// Command parser: finds 13-byte commands in the received byte stream.
+// A command starts with C3 3C 01 and is accepted only if its CRC-8 is correct.
 module command_rx(
     input wire clk,reset_n,byte_valid,
     input wire [7:0] data,

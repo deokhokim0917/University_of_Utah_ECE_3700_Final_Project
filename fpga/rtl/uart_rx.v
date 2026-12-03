@@ -1,4 +1,4 @@
-// 8N1 UART receiver with 2-FF RX synchronizer and center-bit sampling.
+// UART receiver (8 data bits, no parity, 1 stop bit). Samples each bit in its middle.
 module uart_rx #(
     parameter integer CLOCK_HZ=50000000,
     parameter integer BAUD=115200

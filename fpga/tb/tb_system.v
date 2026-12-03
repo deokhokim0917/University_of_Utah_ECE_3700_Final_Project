@@ -1,5 +1,5 @@
 `timescale 1ns/1ps
-// Full serial path: host bytes -> RX -> parser -> link -> match -> status -> host RX.
+// Full system test: PC bytes -> UART -> parser -> link -> match -> status -> PC.
 module tb_system;
     reg clk=0;always #5 clk=~clk;
     reg reset_n=0,menu_n=1;
@@ -51,12 +51,12 @@ module tb_system;
     endtask
     integer i;
     initial begin
-        // No all-signal VCD here: the long countdown would create a large file.
+        // No waveform dump here: the long test would create a very large file.
         clocks(4);reset_n=1;clocks(10);
         packet(1,0,0,0,0);check(dut.linked,"UART HELLO accepted");
         packet(2,0,0,0,0);                                   // HEARTBEAT keeps the link alive
         packet(4,0,dut.round_id,0,0);check(dut.state==2,"UART START_ROUND enters FIGHT");
-        p1_n=8'he7;for(i=0;i<4;i=i+1)begin packet(2,0,0,0,0);clocks(9000);end   // hold ~4 heartbeats
+        p1_n=8'he7;for(i=0;i<4;i=i+1)begin packet(2,0,0,0,0);clocks(9000);end   // hold for about 4 heartbeats
         check(leds[4:3]==2'b11,"move and punch held together");
         p1_n=255;
         packet(3,1,dut.round_id,0,2);clocks(10);check(dut.hp2==88,"wire hit command reduces health");

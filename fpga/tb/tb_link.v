@@ -1,4 +1,5 @@
 `timescale 1ns/1ps
+// Tests the link: CRC checks, repeated or late hits, and the connection timeout.
 module tb_link;
     reg clk=0;always #5 clk=~clk;
     reg reset_n=0,byte_valid=0;

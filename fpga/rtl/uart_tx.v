@@ -1,4 +1,4 @@
-// 8N1 UART transmitter, no parity. 115200 baud at 50 MHz => 434 clocks/bit.
+// UART transmitter (8N1). 115200 baud at 50 MHz = 434 clocks per bit.
 module uart_tx #(
     parameter integer CLOCK_HZ=50000000,
     parameter integer BAUD=115200

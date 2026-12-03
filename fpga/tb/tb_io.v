@@ -1,4 +1,5 @@
 `timescale 1ns/1ps
+// Tests debounce (bouncing switch, press and release) and the UART with all 256 byte values.
 module tb_io;
     reg clk=0;always #5 clk=~clk;
     reg reset_n=0,switch_n=1,start=0;

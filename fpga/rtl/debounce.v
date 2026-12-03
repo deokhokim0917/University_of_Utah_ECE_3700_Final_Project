@@ -1,5 +1,5 @@
-// Active-low switch -> clean active-high pressed. Familiar Lab 10 style.
-// The first two flip-flops synchronize the asynchronous switch input.
+// Debounce: active-low switch in, clean active-high 'pressed' out.
+// Two flip-flops synchronize the input; the counter waits COUNT_MAX stable cycles.
 module debounce #(parameter COUNT_MAX = 500000)(
     input wire clk,
     input wire reset_n,

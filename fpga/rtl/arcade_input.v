@@ -1,5 +1,5 @@
-// Eight independent input filters, instantiated explicitly like Lab 9 adders.
-// Shared by BOTH Tetris and Street Fight: no game-specific input code here.
+// One player's eight controls, each with its own debounce circuit.
+// Used for both players and both games.
 module arcade_input #(parameter DEBOUNCE_CYCLES = 500000)(
     input wire clk,
     input wire reset_n,

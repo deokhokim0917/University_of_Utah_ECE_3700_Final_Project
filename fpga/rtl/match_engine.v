@@ -1,5 +1,5 @@
-// New match controller; reuses the uploaded timer, health and scoreboard.
-// State numbers intentionally differ from the old 7-byte protocol.
+// Match engine: state machine that runs a fighting match
+// using game_timer, health_system and scoreboard.
 module match_engine #(
     parameter integer CLOCK_HZ=50000000,
     parameter integer ROUND_SECONDS=60
@@ -14,12 +14,12 @@ module match_engine #(
     output reg [15:0] round_id,
     output reg [1:0] winner
 );
-    // State 1 was the old FPGA countdown; the 3 s countdown is now shown by the PC, so it is unused.
+    // State 1 is not used (the countdown is shown by the PC).
     localparam READY=0, FIGHT=2, ROUND_OVER=3, GAME_OVER=4;
     reg [31:0] phase;
     wire timeout,ko1,ko2,match_done;
     
-	 // 6 different states, (combinational)
+	 // Next-state conditions (combinational)
 	 wire begin_round = linked && !clear_match && start_pulse &&
         (state==READY || (state==ROUND_OVER && !match_done) || state==GAME_OVER);
     wire reset_scores = clear_match || (begin_round && state==GAME_OVER);
@@ -29,7 +29,7 @@ module match_engine #(
     wire accept_hit = active && !end_round && hit_valid;
     
 	 
-	 // damage table (combinational)
+	 // Damage table (combinational)
 	 function [7:0] damage;
         input [2:0] code;
         begin
@@ -41,7 +41,7 @@ module match_engine #(
         end
     endfunction
 	 
-	 // connecting game_timer, health_system, and scoreboard scores 
+	 // Timer, health and scoreboard
     game_timer #(.ROUND_SECONDS(ROUND_SECONDS)) timer(
         .clk(clk),.reset_n(reset_n),.round_start(clear_match || begin_round),
         .fight_active(active),.tick_1hz(second_tick),.seconds(seconds),.timeout(timeout));
@@ -55,7 +55,7 @@ module match_engine #(
         .p1_health(hp1),.p2_health(hp2),.p1_wins(wins1),.p2_wins(wins2),.match_done(match_done));
 		  
 		  
-	// changing states using D flipflop
+	// State register (D flip-flops)
     always @(posedge clk or negedge reset_n) begin
         if(!reset_n) 
 		  begin

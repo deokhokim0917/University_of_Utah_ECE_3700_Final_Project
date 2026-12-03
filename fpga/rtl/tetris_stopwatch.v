@@ -1,6 +1,6 @@
-// Tetris stopwatch. Runs only when the host sends HEARTBEAT(run=1).
+// Tetris stopwatch: runs while the game is playing (HEARTBEAT run = 1).
 // Counts MM:SS from 00:00 to 99:59, then stays at 99:59.
-// Uses the SAME 50 MHz clock as the rest of the design (no derived clock).
+// Uses the same 50 MHz clock as the rest of the design.
 module tetris_stopwatch #(parameter integer CLOCK_HZ = 50000000)(
     input wire clk,
     input wire reset_n,
@@ -39,6 +39,6 @@ module tetris_stopwatch #(parameter integer CLOCK_HZ = 50000000)(
 				else
                 divider <= divider + 1'b1;
         end
-        // Pausing holds the fractional second, so resume continues smoothly.
+        // Pausing keeps the partial second, so the time continues correctly.
     end
 endmodule

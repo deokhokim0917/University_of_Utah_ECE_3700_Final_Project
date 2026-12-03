@@ -11,7 +11,7 @@ module arcade_system #(
     input wire back_n
 );
 
-	// Debounce
+	// Debounce: MENU and BACK filters, plus one arcade_input per player
     wire [7:0] p1,p2;
     wire menu_level,back_level;
     debounce #(.COUNT_MAX(DEBOUNCE_CYCLES)) back_filter(clk,reset_n,back_n,back_level);
@@ -36,19 +36,19 @@ module arcade_system #(
         end
     end
 	 
-	 //Tetris stop_watch connect
+	 // Tetris stopwatch
     wire byte_valid,cmd_valid,linked,link_clear,hit_valid;
-    // Unified game selection: both Python games share one FPGA bitstream.
-    // HELLO arg1=1 selects Tetris; existing Street Fight HELLO arg1=0 selects fight.
-    // HEARTBEAT arg1 bit0 is Tetris run/pause; arg2 is the restart epoch.
+    // Game selection: both games use the same FPGA design.
+    // HELLO with arg1=1 selects Tetris; arg1=0 selects the fighting game.
+    // In Tetris, HEARTBEAT arg1 bit 0 = run/pause and arg2 = restart counter.
     reg mode_tetris;
     reg tetris_running;
     reg [7:0] tetris_epoch;
     reg tetris_restart;
     wire [6:0] tetris_minutes;
     wire [5:0] tetris_seconds;
-    // Both players use all eight bitmap bits. In fighting, bit 6 is SKILL and
-    // bit 7 is SPECIAL (P1: JP1-7 / KEY1 / SW7). In Tetris P1 bit 7 is PAUSE.
+    // Input bits: in the fighting game bit 6 is SKILL and bit 7 is SPECIAL.
+    // In Tetris, Player 1 bit 7 is PAUSE.
     tetris_stopwatch #(.CLOCK_HZ(CLOCK_HZ)) stopwatch(
         .clk(clk), .reset_n(reset_n),
         .clear(link_clear || tetris_restart),
@@ -56,7 +56,7 @@ module arcade_system #(
         .minutes(tetris_minutes), .seconds(tetris_seconds)
     );
 	 
-	 // UART
+	 // UART receiver, command parser and link control
     wire [7:0] rx_byte,opcode,arg1,arg2;
     wire [15:0] cmd_session,cmd_seq,cmd_round,session,ack,round_id;
     wire [2:0] hit1,hit2,state;
@@ -80,7 +80,7 @@ module arcade_system #(
                 tetris_running <= 0;
                 tetris_epoch <= 0;
             end
-            // A newly connected host chooses the mode. Do not add a SW9 pin.
+            // The game that connects chooses the mode.
             if (cmd_valid && opcode == 8'd1 && cmd_session != 0 &&
                 (!linked || cmd_session != session)) begin
                 mode_tetris <= (arg1 == 8'd1);
@@ -100,10 +100,10 @@ module arcade_system #(
     end
 	 
 	 
-	 // match_engine connect
-    // Dedicated UART command starts each fighting round on the game screen.
-    // Avoid starting a match when HELLO connects while the user is still in menus.
-    // command_rx already CRC-validates this packet; the round ID prevents stale starts.
+	 // Match engine
+    // A START_ROUND command from the PC starts each fighting round.
+    // Connecting alone does not start a match, so players can stay in the menus.
+    // The round ID makes sure an old START command is ignored.
     wire fight_start_command = cmd_valid && opcode == 8'd4 && linked && !mode_tetris &&
                                cmd_session == session && cmd_round == round_id;
     match_engine #(.CLOCK_HZ(CLOCK_HZ),.ROUND_SECONDS(ROUND_SECONDS)) engine(
@@ -113,7 +113,7 @@ module arcade_system #(
         .hp1(hp1),.hp2(hp2),.wins1(wins1),.wins2(wins2),
         .round_id(round_id),.winner(winner));
     
-	 // UART
+	 // Status message to the PC
 	 reg [31:0] report_count;
     reg [7:0] frame;
     wire report=(report_count==CLOCK_HZ/100-1);
@@ -122,23 +122,23 @@ module arcade_system #(
         else if(report) begin report_count<=0;frame<=frame+1'b1;end
         else report_count<=report_count+1'b1;
     end
-    // Same 28-byte frame and CRC for both games. In Tetris mode:
-    // status.state=5, status.seconds=stopwatch seconds, status.hp1=minutes,
-    // status.mask1[7]=Fighting SPECIAL or Tetris PAUSE; p1[6]=Fighting SKILL.
+    // Status frame (28 bytes with CRC), sent every 10 ms. In Tetris mode:
+    // state = 5, seconds = stopwatch seconds, hp1 = stopwatch minutes,
+    // and P1 bit 7 = PAUSE.
     wire [2:0] report_state = mode_tetris ? 3'd5 : state;
     wire [6:0] report_seconds = mode_tetris ? {1'b0,tetris_seconds} : seconds;
     wire [7:0] report_hp1 = mode_tetris ? {1'b0,tetris_minutes} : hp1;
     wire [215:0] payload={8'ha5,8'h5a,8'h01,frame,
         session[7:0],session[15:8],ack[7:0],ack[15:8],round_id[7:0],round_id[15:8],
-        // 8'b0 below = countdown byte, always 0 (the PC shows the countdown).
+        // The countdown byte is always 0 (the PC shows the countdown).
         5'b0,report_state,1'b0,report_seconds,8'b0,report_hp1,hp2,
         6'b0,wins1,6'b0,wins2,
         p1,p2,e10,e11,e12,e20,e21,e22,6'b0,back_level,linked,6'b0,winner};
     status_tx #(.CLOCK_HZ(CLOCK_HZ),.BAUD(BAUD)) status(clk,reset_n,report,payload,tx);
 
-    // 7-segment shows TIME ONLY (2026-12-01).
-    // Street Fighter: HEX1:HEX0 = 99 s round timer; HEX5..HEX2 blank.
-    // Tetris:         HEX3:HEX2 = play-time minutes, HEX1:HEX0 = seconds; HEX5:HEX4 blank.
+    // Seven-segment displays show time only.
+    // Fighting game: HEX1-HEX0 = round timer, HEX5-HEX2 blank.
+    // Tetris: HEX3-HEX2 = minutes, HEX1-HEX0 = seconds, HEX5-HEX4 blank.
     wire [6:0] display_time = mode_tetris ? {1'b0,tetris_seconds} : seconds;
     wire [3:0] d0=display_time%10,d1=display_time/10;
     wire [3:0] d2=tetris_minutes%10,d3=tetris_minutes/10;

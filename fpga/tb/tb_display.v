@@ -1,5 +1,5 @@
 `timescale 1ns/1ps
-// 7-segment shows time only: fighting = 99 s timer on HEX1:HEX0 (rest blank); Tetris = MM:SS.
+// Checks that the displays show only time: 99 s timer in the fighting game, MM:SS in Tetris.
 module tb_display;
     reg clk=0; always #10 clk=~clk;
     reg [1:0] KEY=2'b11; reg [9:0] SW=0;
@@ -21,14 +21,14 @@ module tb_display;
         end endtask
     initial begin
         repeat(5) @(posedge clk);
-        // Fighting mode after reset: round timer 99, HP is 100 / wins 0 internally but NOT shown.
+        // Fighting mode after reset: timer shows 99; health and wins are not shown.
         show(OFF,OFF,OFF,OFF,seg(9),seg(9), "fighting: only 99 on HEX1:HEX0");
         force dut.system_inst.engine.timer.seconds = 7'd7;
         show(OFF,OFF,OFF,OFF,seg(0),seg(7), "fighting: 07 seconds left");
         force dut.system_inst.engine.health.p1_health = 8'd45;
         show(OFF,OFF,OFF,OFF,seg(0),seg(7), "fighting: HP change does not appear");
         release dut.system_inst.engine.timer.seconds; release dut.system_inst.engine.health.p1_health;
-        // Tetris mode: 12:34
+        // Tetris mode: shows 12:34
         force dut.system_inst.mode_tetris = 1'b1;
         force dut.system_inst.stopwatch.minutes = 7'd12;
         force dut.system_inst.stopwatch.seconds = 6'd34;
