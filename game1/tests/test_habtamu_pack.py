@@ -1,4 +1,4 @@
-"""Task 12: Professor Habtamu integration - anti-jitter, student shields, combo, spike, muscle form.
+"""Professor Habtamu integration - anti-jitter, student shields, combo, spike, muscle form.
 
 Stability is measured on the ACTUAL drawn images: the renderer's blits are recorded and the rear
 heel / torso of every drawn frame is measured from its pixels in world coordinates.
@@ -149,7 +149,7 @@ class StabilityTests(RenderHarness):
         self.assertAlmostEqual(right[3] - 640, 640 - left[3], delta=3)
 
     def test_fatemeh_idle_and_attacks_are_stable_too(self):
-        """The Task 11 Fatemeh shaking had the same cause (drifting keyframes); same fix."""
+        """The Fatemeh shaking had the same cause (drifting keyframes); same fix."""
         self.start((FAT, BEN))
         self.b.x = self.a.x + 90
         frames = list(self.run_draw(n=int(1.2 / S.STEP)))
@@ -238,7 +238,7 @@ class ShieldTests(RenderHarness):
                     self.assertLessEqual(max(abs(x - shift - stable) for x in back), 6, (stable, back[:3]))
                     # the released student starts where the held one stood (no jump at release)
                     self.assertAlmostEqual(stable - x0, self.a.facing * SHIELD_FRONT[muscular], delta=4)
-                    # Task 17 release: defence off at once and the student is back behind him on
+                    # release: defence off at once and the student is back behind him on
                     # the very next frame (no relief pose, no walk-back from the front).
                     rel = list(self.run_draw(n=1))
                     self.assertFalse(self.a.blocking)

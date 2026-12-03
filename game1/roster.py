@@ -42,7 +42,7 @@ ROSTER = (
               cinematic=CinematicProfile('professor_bhutta','PROFESSOR BHUTTA','SHADOW CLONES',
                   accent=(186,140,255),secondary=(60,24,120),theme='shadow',duration=.85,
                   face_box=(.31,.02,.40,.47))),
-    # Task 14: Benoit's named animation pack (assets/benoit/character|bicycle|satellite|vfx|portraits),
+    # Benoit's named animation pack (assets/benoit/character|bicycle|satellite|vfx|portraits),
     # drawn by BenoitVisuals (benoit_pack_visuals.py); the old 6x6 atlas is no longer loaded.
     Character('professor_benoit', 'PROFESSOR BENOIT', 'assets/portraits/select/professor_benoit.png',
               'assets/portraits/vs/professor_benoit.png', factory=Benoit,
@@ -67,17 +67,17 @@ ROSTER = (
               cinematic=CinematicProfile('professor_bellows','PROFESSOR BELLOWS','GIANT SPEAKER CONSTRUCTION',
                   portrait='assets/bellows/bellows_portrait.png',accent=(206,250,70),secondary=(70,20,28),
                   theme='construction',duration=CONSTRUCTION_SECONDS,kind='sequence',
-                  # Task 10: 1.8 s hammer/wrench build; cues follow the hammer strikes and
+                  # 1.8 s hammer/wrench build; cues follow the hammer strikes and
                   # wrench turns of the construction timeline (bellows.CONSTRUCTION_CUES).
                   cues=CONSTRUCTION_CUES)),
-    # The prompt's "Professor Fatima"; the supplied photo/assets spell it Fatemeh.
+    # Spelled "Fatemeh" to match the assets.
     Character('professor_fatemeh', 'PROFESSOR FATEMEH', 'assets/fatemeh/fatemeh_portrait.png',
               'assets/fatemeh/fatemeh_portrait.png', factory=Fatemeh,
               sprite_sheet=None, visual_class='game1.fatemeh_visuals:FatemehVisuals',
               accent=(120,200,255), color=(232,160,180),
               # Activation = world-freezing sequence that starts on the press: the shared portrait
               # cut-in band, then the circuit network forming (FatemehVisuals.draw_sequence).
-              # Task 11: presented as CIRCUIT DOMINATION (ability key 'overload' unchanged).
+              # presented as CIRCUIT DOMINATION (ability key 'overload' unchanged).
               cinematic=CinematicProfile('professor_fatemeh','PROFESSOR FATEMEH','CIRCUIT DOMINATION',
                   portrait='assets/fatemeh/fatemeh_portrait.png',accent=(118,206,255),secondary=(92,40,170),
                   theme='circuit',duration=ACTIVATION_SECONDS,kind='sequence',
@@ -97,13 +97,13 @@ ROSTER = (
                   face_box=(.30,.04,.40,.40),
                   cues=((0.0,'shout'),))),
     # Junho: added alongside everyone else.  Name only (no title / subtitle), green accent.
-    # Task 17: the supplied fighting-pose portrait (Junho_V2_Fighting_Game_Portrait.png) fitted
+    # the fighting-pose portrait (Junho_V2_Fighting_Game_Portrait.png) fitted
     # into the same 512x512 frame, aspect kept; the HUD keeps assets/junho/portraits/hud.
     Character('junho', 'Junho', 'assets/junho_selection/frame_000.png',
               'assets/junho_selection/frame_000.png', factory=Junho,
               sprite_sheet=None, visual_class='game1.junho_pack_visuals:JunhoPackVisuals',
               accent=(90,190,255), color=(30,34,40),
-              # Task 16 (Junho V2): the shared portrait cut-in (opponent paused only then);
+              # the shared portrait cut-in (opponent paused only then);
               # the world phase (slam, giant bottle, capture) is drawn by JunhoPackVisuals.
               cinematic=CinematicProfile('junho','Junho','HYDRO PRISON',
                   portrait='assets/junho/portraits/ultimate_activation/frame_000.png',accent=(110,200,255),

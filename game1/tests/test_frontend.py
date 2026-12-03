@@ -138,7 +138,7 @@ class SessionTests(unittest.TestCase):
         self.assertFalse(s.arena.fighters[0].attack)
         s.simulate(S.STEP,S.STEP,Controls(),True,SilentAudio())
         s.simulate(S.STEP,S.STEP,Controls(S.PUNCH,punch=True),False,SilentAudio())
-        self.assertEqual(s.arena.fighters[0].attack,'lpunch')       # Benoit's combo opener (Task 14)
+        self.assertEqual(s.arena.fighters[0].attack,'lpunch')       # Benoit's combo opener
 
     def test_ai_still_hits_and_timer_untimed(self):
         s = self.start(); s.authority.advance(3)
@@ -265,7 +265,7 @@ class RenderTests(unittest.TestCase):
         snap=replace(s.authority.snapshot,state=S.FIGHT)
         arena.synchronize(snap)
         r.set_characters((benoit,ROSTER[0]))
-        # Task 14: Benoit is drawn from his named animation pack (benoit_pack_visuals).
+        # Benoit is drawn from his named animation pack (benoit_pack_visuals).
         bv=r.benoit_visuals
         for name in [n for n in bv.lib.meta if n.startswith('character/')]:
             for facing in (-1,1):

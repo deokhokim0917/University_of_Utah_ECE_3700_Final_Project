@@ -54,7 +54,7 @@ class ReactionTests(Harness):
                     self.assertFalse(f.receive_hit(1,kind) is False)
 
     def test_existing_normal_damage_and_one_contact(self):
-        # Bhutta's (and, since Task 14, Benoit's) PUNCH opens the three-hit combo with a lighter
+        # Bhutta's (and,, Benoit's) PUNCH opens the three-hit combo with a lighter
         # left punch (6) and KICK is an ordinary standing kick (10).
         expected={BEN:(6,10),BHU:(6,10)}
         for pair in ((BEN,BHU),(BHU,BEN)):
@@ -283,7 +283,7 @@ class CastingTests(Harness):
                 self.assertFalse(self.arena.orbitals)
 
 class AutoLockTests(Harness):
-    """Task 14: Triple Orbital Strike has NO manual aiming; strikes lock the current position."""
+    """Triple Orbital Strike has NO manual aiming; strikes lock the current position."""
     def start(self):
         self.setup_arena();self.a.special_gauge=100
         self.tick(ActionControls(special=True))

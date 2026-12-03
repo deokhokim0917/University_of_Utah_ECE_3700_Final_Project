@@ -1,4 +1,4 @@
-"""Task 7: Deokho Kim (BLACK DRAGON COMMANDO) - the prompt's 15 validation items and more."""
+"""Deokho Kim (BLACK DRAGON COMMANDO) tests."""
 import os
 import unittest
 from pathlib import Path

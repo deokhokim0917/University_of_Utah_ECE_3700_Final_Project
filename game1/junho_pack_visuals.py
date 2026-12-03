@@ -1,6 +1,6 @@
-"""Junho (V2) rendered from the supplied Junho V2 pack (game1/assets/junho/).
+"""Junho (V2) rendered from the Junho V2 pack (game1/assets/junho/).
 
-Task 16.  Pack layout (assets/junho/JUNHO_V2_ASSETS_README.md, animation_metadata.json):
+Pack layout (assets/junho/animation_metadata.json):
     character/..., skills/hydro_cyclone/..., skills/hydro_prison/...   1024x1024 body frames,
         root (512, 928), facing right, held bottle (and the enlarged guard bottle) embedded
     skills/hydro_prison/<layer>/        1088x1536 giant-bottle layers, root (515, 1470)
@@ -43,7 +43,7 @@ C = 'character/'
 CY = 'skills/hydro_cyclone/'
 HP = 'skills/hydro_prison/'
 P = 'props/water_bottle/'
-# Task 17 Hydro Prison water (tint only - the pack art is not regenerated): per-channel multiply
+# Hydro Prison water (tint only - the pack art is not regenerated): per-channel multiply
 # toward a deep cyan-blue and a small blue lift, over a flat translucent deep-blue water body.
 WATER_DEEP_MULTIPLY = (46, 128, 236)
 WATER_DEEP_ADD = (0, 10, 34)
@@ -69,7 +69,7 @@ TRAIL = 2 * SCALE                # the pack's minimal basic-attack effects, kept
 VFX = {
     V + 'basic_attacks/horizontal_trail': TRAIL, V + 'basic_attacks/downward_impact': TRAIL,
     V + 'basic_attacks/uppercut_trail': TRAIL, V + 'basic_attacks/hit_spark': TRAIL,
-    # Task 17: the spin art grows with the Cyclone's larger reach (hitbox radius 92 -> 130).
+    # the spin art grows with the Cyclone's larger reach (hitbox radius 92 -> 130).
     V + 'hydro_cyclone/startup': SCALE * 1.1 * CYCLONE_VFX_SCALE,
     V + 'hydro_cyclone/water_vortex': SCALE * 1.1 * CYCLONE_VFX_SCALE,
     V + 'hydro_cyclone/rotational_speed_lines': SCALE * 1.2 * CYCLONE_VFX_SCALE, V + 'hydro_cyclone/small_contact': SCALE,
@@ -243,7 +243,7 @@ class JunhoPackVisuals:
         self.portrait = image_cache.load(ROOT / 'portraits' / 'hud' / 'frame_000.png')
         self.portrait_cache = {}
         self.masks = {}
-        self.deep = {}                                   # Task 17 deep-water frames
+        self.deep = {}                                   # deep-water frames
         self.ko_times = {}
         self.track = {}
         self.contacts = []               # (start, effect, x, y, facing, life) minimal attack effects
@@ -306,7 +306,7 @@ class JunhoPackVisuals:
         return self.lib.blit(s, name, BOTTLE_SCALE, index, x, FLOOR, direction, alpha)
 
     def deep_water(self, s, name, index, x, direction):
-        """Task 17: the interior water layer, deeper and more saturated (cached per frame).
+        """the interior water layer, deeper and more saturated (cached per frame).
 
         The pack frame is colour-multiplied toward a dark cyan-blue, nudged further into blue and
         laid over a flat, translucent deep-blue body covering the same water footprint, so the filled bottle reads clearly against
@@ -635,7 +635,7 @@ class JunhoPackVisuals:
         phase, back, front, k, x, water, wk = state
         d = p.direction
         if water is not None:
-            self.deep_water(s, water, wk, x, d)          # Task 17: darker, saturated water
+            self.deep_water(s, water, wk, x, d)          # darker, saturated water
             layers.append('water')
         self.bottle_layer(s, front, k, x, d)
         layers.append('front')

@@ -84,9 +84,9 @@ CLONE_ACTIVE = (2 / 14, 3 / 14)              # clones/attack frame 2: the full-e
 CLONE_TIMES.update(summon=.08, startup=.10, attack=.16, recovery=.12, disappear=.16)
 CLONE_ACTIVE = (.06, .13)
 CLONE_PREVIEW_SECONDS = .32
-CLONE_RUN_LIMIT = 2.4                        # Task 13: then SHADOW-STEP beside the target (no dissolve)
+CLONE_RUN_LIMIT = 2.4                        # then SHADOW-STEP beside the target (no dissolve)
 CLONE_REACH = 80
-# Task 13 guaranteed targeting.  Measured misses came from (1) a clone's active frame landing
+# guaranteed targeting.  Measured misses came from (1) a clone's active frame landing
 # while the target was still in the previous clone's hit reaction (not hittable -> whiff),
 # (2) the target walking / jumping out of the fixed box after the clone stopped, and (3) the
 # run limit dissolving the clone.  Now each clone stays locked on the opponent, glides into
@@ -100,14 +100,14 @@ CLONE_RISE_SPEED = 1400.0                   # shadow leap toward an airborne tar
 CLONE_FALL_SPEED = 900.0                    # back to the floor after the punch
 CLONE_LOCK_RANGE = 190.0                    # lunge distance: wind-up (committed) starts here
 CLONE_WAIT_LIMIT = 4.0                      # longest wait for a legal opening (then dissolve, no damage)
-# Task 17 balance: the four clone punches dealt 4 x 6 = 24 (200-unit ledger, 12 displayed HP).
+# balance: the four clone punches dealt 4 x 6 = 24 (200-unit ledger, 12 displayed HP).
 # Raised by 33% to 32 (16 displayed HP).  Edit BHUTTA_ULTIMATE_TOTAL_DAMAGE to tune; each clone
 # deals an equal share (kept even and >= 2 so every DamageEvent stays a legal amount).
 BHUTTA_ULTIMATE_TOTAL_DAMAGE = 32
 BHUTTA_ULTIMATE_BLOCKED_TOTAL = 12             # chip through a guard (was 4 x 2 = 8)
 CLONE_DAMAGE = max(2, BHUTTA_ULTIMATE_TOTAL_DAMAGE // CLONE_COUNT)
 CLONE_CHIP = max(2, BHUTTA_ULTIMATE_BLOCKED_TOTAL // CLONE_COUNT)
-# Task 17: the shadow clones are invulnerable - attacks pass through them (no HP, no dissolve on
+# the shadow clones are invulnerable - attacks pass through them (no HP, no dissolve on
 # hit, never a shield for Bhutta).  They leave only at the end of their own sequence or when the
 # round / Bhutta ends.  The real Bhutta is unaffected and stays fully hittable.
 BHUTTA_CLONES_INVULNERABLE = True
@@ -243,7 +243,7 @@ class ShadowClone:
 
     @property
     def committed(self):
-        """Task 13: locked on and winding up / punching - its one strike can no longer be stopped
+        """locked on and winding up / punching - its one strike can no longer be stopped
         by destroying it (attacks pass through until the punch resolves)."""
         return self.state in ('startup', 'attack')
 
@@ -266,7 +266,7 @@ class ShadowClone:
 
     def take_hit(self, attack_id):
         if BHUTTA_CLONES_INVULNERABLE:
-            return False                         # Task 17: nothing destroys a clone early
+            return False                         # nothing destroys a clone early
         if not self.alive or self.committed or attack_id in self.received:
             return False
         self.received.add(attack_id)
@@ -352,7 +352,7 @@ class ShadowClone:
             if t >= T['disappear']:
                 self.enter('gone')
 
-    # ---- Task 13 targeting helpers -------------------------------------------------------------
+    # ---- targeting helpers -------------------------------------------------------------
     def begin_windup(self, manager, target):
         self.side = 1 if self.x <= target.x else -1           # strike from the side it arrived on
         self.facing = self.side
@@ -412,7 +412,7 @@ class ShadowClone:
 class CloneManager:
     """The independent shadow clones of one cast (the arena's clone-manager interface)."""
     replays_attacks = False                       # clones act on their own, never mirror Bhutta
-    invulnerable = BHUTTA_CLONES_INVULNERABLE     # Task 17: attacks pass through every clone
+    invulnerable = BHUTTA_CLONES_INVULNERABLE     # attacks pass through every clone
 
     def __init__(self, owner, cast_id, fighter, target=None, seed=None):
         self.owner, self.cast_id = owner, cast_id
@@ -425,7 +425,7 @@ class CloneManager:
         facing = fighter.facing if fighter.facing else 1
         target = 1 - owner if target is None else target
         if target == owner or target not in (0, 1):
-            target = 1 - owner                    # Task 13: never Bhutta himself / an invalid index
+            target = 1 - owner                    # never Bhutta himself / an invalid index
         rng = random.Random(seed if seed is not None else cast_id)
         self.clones = []
         for slot, (offset, delay, speed, stop, wait) in enumerate(CLONE_SETUP[:CLONE_COUNT]):
@@ -624,7 +624,7 @@ class Bhutta(ProfessorFighter):
                 arena.clone_managers[owner] = manager
                 self.clones_spawned = True
                 arena.sounds.append('clone_summon')
-                # Task 13: the 1x4 DEMUX routing the cast into four clone outputs (drawn by
+                # the 1x4 DEMUX routing the cast into four clone outputs (drawn by
                 # bhutta_visuals; the arena ages entries out after ~1 s and clears them on reset).
                 demux = getattr(arena, 'demux_effects', None)
                 if demux is not None and not any(o == owner for o, *_ in demux):

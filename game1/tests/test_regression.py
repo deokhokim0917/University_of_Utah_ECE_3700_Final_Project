@@ -1,4 +1,4 @@
-"""Task 2 regression guards: hardware/input files unchanged, rendering smoke (items 30-34).
+"""regression guards: hardware/input files unchanged, rendering smoke (items 30-34).
 
 If you deliberately change a hardware/protocol file later, update its hash here.
 Hashes ignore CRLF/LF differences so a Windows checkout still passes.

@@ -1,6 +1,6 @@
-"""Code-drawn DE10-Lite-style FPGA board: Professor Bhutta's guard (Task 13).
+"""Code-drawn DE10-Lite-style FPGA board: Professor Bhutta's guard.
 
-The original Bhutta sprite sheet (Task 1-3 build) held a blue DE10-Lite board in front of his
+The original Bhutta sprite sheet held a blue DE10-Lite board in front of his
 chest while blocking; that board was baked into the old body art, which the named-animation
 pack replaced with a crossed-arms guard.  Nothing in the current asset pack contains the
 board, so it is drawn here with pygame primitives only (no image files, no generated art):
@@ -38,7 +38,7 @@ SKIN_LINE = (86, 48, 30)
 _SEGMENTS = {'C': 'adef', '0': 'abcdef', 'd': 'bcdeg', 'E': 'adefg', '8': 'abcdefg'}
 
 # Board centre (dx toward the opponent, dy above the feet) per block / block_impact frame,
-# measured from the crossed-forearm position in the supplied frames (stabilised).
+# measured from the crossed-forearm position in the frames (stabilised).
 # The board's top edge stays below his eyes (like the original sheet's guard).
 BLOCK_GRIP = ((24, -92), (28, -99), (30, -104), (30, -105))
 IMPACT_GRIP = ((30, -105), (25, -101), (18, -94), (30, -104))

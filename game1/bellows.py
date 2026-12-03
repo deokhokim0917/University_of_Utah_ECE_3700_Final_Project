@@ -1,7 +1,7 @@
 """Professor Bellows: three-hit combo, Foam Wedge guard, logic-gate turrets (two charge slots)
 and the GIANT SPEAKER CONSTRUCTION sonic ultimate.
 
-Task 10: rendered from the named animation pack in game1/assets/bellows/ (bellows_visuals.py).
+rendered from the named animation pack in game1/assets/bellows/ (bellows_visuals.py).
 
 Basic attack - LEFT PUNCH -> RIGHT PUNCH -> KICK
     PUNCH starts a left punch; KICK alone is an ordinary standing kick.  The combo advances only
@@ -9,7 +9,7 @@ Basic attack - LEFT PUNCH -> RIGHT PUNCH -> KICK
     COMBO_WINDOW (0.5 s) of that hit (a press made while the punch is still animating is buffered
     and cancels its recovery).  A miss, a block or an interruption resets the combo.  Single
     punches never knock down; only the third hit (kick_finisher) knocks back and down.
-    Same rules and timings as Professor Bhutta's Task 9 combo (shared arena hook
+    Same rules and timings as Professor Bhutta's combo (shared arena hook
     ``note_normal_result``).
 
 Foam Wedge guard
@@ -40,7 +40,7 @@ from .professor import ProfessorFighter
 
 CHARACTER_ID = 'professor_bellows'
 
-# ---- three-hit combo (Task 10; same timing model as Bhutta's) ------------------------------
+# ---- three-hit combo (same timing model as Bhutta's) ------------------------------
 # A fighter in a hit reaction cannot be struck again (shared rule), so each punch's .20 s hit-stun
 # ends exactly when a buffered follow-up becomes active: the combo links, while a late press
 # inside the 0.5 s window gives the opponent time to block (which resets the combo).
@@ -82,13 +82,13 @@ SHELL_PROFILE = AttackProfile(12, 6, Reaction.HIT, hit_seconds=.26, push_speed=1
 # ---- ultimate eligibility ----------------------------------------------------------------
 ULTIMATE_RADIUS = 190.0          # Bellows must be this close to one of his active turrets (was 140)
 BUILD_OFFSET = 95                # Bellows works from the rear side of the device
-STEP_BACK = 60                   # Task 10: ... then steps back before the blast (fires from here)
+STEP_BACK = 60                   # ... then steps back before the blast (fires from here)
 FEEDBACK_SECONDS = 1.2
 FEEDBACK_GAUGE, FEEDBACK_TURRET, FEEDBACK_CLOSER, FEEDBACK_CHARGE = (
     'FULL GAUGE REQUIRED', 'DEPLOY A TURRET', 'MOVE CLOSER TO TURRET', 'NO TURRET CHARGE')
 
 # ---- construction (presentation time, world frozen) -------------------------------------
-# Task 10: a .5 s activation (portrait cut-in over ultimate_activation, the turret opening into a
+# a .5 s activation (portrait cut-in over ultimate_activation, the turret opening into a
 # frame) followed by a 1.5 s hammer/wrench build (requested 1.5-2.0 s).  Presentation only: no
 # combat lock, fire deadline or sonic timing changed.  Times are seconds into the sequence.
 CONSTRUCTION_SECONDS = 2.0       # see roster CinematicProfile(kind='sequence'); shared max is 2.0
@@ -456,7 +456,7 @@ class Bellows(ProfessorFighter):
         self.last_result = None               # 'hit' / 'blocked' / 'none' for the current attack
         self.combo_completed = 0              # completed three-hit combos (stats / tests)
 
-    # ---- three-hit combo (identical rules to Bhutta's Task 9 combo) ----------------------------
+    # ---- three-hit combo (identical rules to Bhutta's combo) ----------------------------
     def reset_combo(self):
         self.combo_stage = 0; self.combo_timer = 0.0; self.combo_buffer = False
 

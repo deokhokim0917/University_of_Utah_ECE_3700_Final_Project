@@ -429,7 +429,7 @@ def run(renderer_type, title, *, round_timer=False):
     session = Session(authority,args.mode,serial_factory,main_menu=True,stage_select=True,easter_egg=True)
     screens = Screens(session.flow.roster,renderer)
     training_view = TrainingView(renderer)
-    # Task 13: build any missing scaled-frame cache entries (game1/frame_cache.py) on a
+    # build any missing scaled-frame cache entries (game1/frame_cache.py) on a
     # background thread while the menu is open, so the first fight loads from the small cache.
     from . import frame_cache
     from .renderer import frame_cache_plans
@@ -606,7 +606,7 @@ def run(renderer_type, title, *, round_timer=False):
             music = {states.MAIN_MENU:'title', states.CHARACTER_SELECT:'select', states.STAGE_SELECT:'select', states.EASTER_EGG:'select', states.VS_INTRO:'select',
                      states.FIGHT:'fight', states.TRAINING:'training', states.ROUND_OVER:'result', states.MATCH_OVER:'result'}
             if flow.state in music: audio.music(music[flow.state])
-            # Task 13: the frame-cache warm-up only uses CPU while a menu is on screen.
+            # the frame-cache warm-up only uses CPU while a menu is on screen.
             frame_cache.allow_background(flow.state in (states.MAIN_MENU,states.CHARACTER_SELECT,states.STAGE_SELECT,states.MATCH_OVER))
             pump = getattr(audio,'pump',None)
             audio.duck('cinematic', bool(session.arena and getattr(session.arena.cinematics, 'blocking', False)))

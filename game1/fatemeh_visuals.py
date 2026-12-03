@@ -1,6 +1,6 @@
-"""Professor Fatemeh ("Professor Fatima") rendered from the supplied named animation pack.
+"""Professor Fatemeh ("Professor Fatima") rendered from the named animation pack.
 
-Task 11.  Asset layout (assets/fatemeh/FATIMA_ASSETS_README.txt, animation_metadata.json):
+Asset layout (assets/fatemeh/animation_metadata.json):
     character/<animation>/frame_NNN.png  896x768, ground anchor (384, 720), faces right.  The
                                          breadboard (block frames) and the electric bow + string
                                          (bow frames) are EMBEDDED in the body art: never drawn twice.
@@ -10,7 +10,7 @@ Task 11.  Asset layout (assets/fatemeh/FATIMA_ASSETS_README.txt, animation_metad
                                          CIRCUIT DOMINATION electrical effects.
 One body scale (162/550) for every frame; flips mirror anchors and attachment offsets together.
 
-Task 11 glitch fix (root causes found in the pre-Task-11 renderer, all removed here):
+glitch fix (root causes found in the earlier renderer, all removed here):
   * ordinary wire hits drew the ELECTRICAL fx_wire row and the old wire atlas had cyan sparks
     baked in; the breadboard draw added fx_charge arcs on blocked hits; the boxing spark row was
     picked by attack name from a shared 4x4 effect sheet; the breadboard/bow props were overlaid
@@ -65,11 +65,11 @@ VFX_SCALE = {'melee_physical_impact': .42, 'red_wire_physical_impact': .42, 'bre
              'final_shockwave_warning': .34}
 PLATE_SRC_W = 544                      # visible width of the circuit floor plates (traces / discharge)
 PLATE_FLAT = .55                       # floor plates are flattened further onto the stage floor
-CIRCUIT_TILE = 140                     # max display width of one hazard tile (as before Task 11)
+CIRCUIT_TILE = 140                     # max display width of one hazard tile
 PILLAR_SRC_H = 524                     # pillar art height above its base anchor
 PILLAR_SRC_W = 351
 SHOCKWAVE_SCALE = .95                  # massive_final_shockwave (896 canvas) at its largest frame
-# Task 17 performance (Circuit Overload lag).  Measured: every cast drew plates / pillars /
+# performance (Circuit Overload lag).  Measured: every cast drew plates / pillars /
 # warning rings at the exact width of each hazard tile (97 distinct widths, 2-140 px), so the
 # renderer decoded and smooth-scaled PNGs from disk DURING the ultimate (~160 loads per cast,
 # 125-130 ms hitches) and kept growing an LRU of one-off scales.  Widths are now snapped to a
@@ -90,8 +90,8 @@ ATTACK_ANIMATION = {'lpunch': 'attack_1_left_punch', 'rpunch': 'attack_2_right_p
 WIRE_PHASES = (('red_wire_startup', 'red_wire_extension'), ('red_wire_attack',),
                ('red_wire_retraction', 'red_wire_recovery'))
 BOARD_RAISE, BOARD_IMPACT, BOARD_LOWER = .16, .28, .16
-HOLD_FPS = 6                           # Task 12: calm guard-hold loop (pack suggests 10)
-# Task 13 anti-jitter: the pack's idle loop sways the head ~10 px (frames 2-3 lean back) and the
+HOLD_FPS = 6                           # calm guard-hold loop (pack suggests 10)
+# anti-jitter: the pack's idle loop sways the head ~10 px (frames 2-3 lean back) and the
 # 4 guard-hold frames shift the torso ~7 px; read in game as shaking.  Idle now breathes calmly
 # between the two nearly identical upright frames, and the guard is held on ONE stable frame
 # (hold frame 2, which continues the activation's last pose: torso/head within ~1 px).
@@ -139,7 +139,7 @@ def foot_anchors(cells, cols, x, airborne=()):
 
 def thick_wire(image, anchor):
     """Readability pass for the thin downscaled wire: dark outline, 1 px thicker red core and a
-    light highlight, all derived from the supplied frame (same length, so the reach is unchanged)."""
+    light highlight, all derived from the frame (same length, so the reach is unchanged)."""
     pad = 3
     mask = pg.mask.from_surface(image, 90)
     dark = mask.to_surface(setcolor=(28, 6, 12, 255), unsetcolor=(0, 0, 0, 0))
@@ -214,9 +214,9 @@ def load_plan(meta):
             for item in frame.get('attachments', ()):
                 plan.append((item['asset'], SCALE * item['scale_relative_to_body']))
     plan += [('vfx/' + name, scale) for name, scale in VFX_SCALE.items()]
-    plan.append(('vfx/massive_final_shockwave', SHOCKWAVE_SCALE))   # Task 17: was loaded mid-ultimate
+    plan.append(('vfx/massive_final_shockwave', SHOCKWAVE_SCALE))   # was loaded mid-ultimate
     plan = [(name, scale, scale) for name, scale in plan]
-    # Circuit Overload floor plates / pillars / warning rings: the fixed snapped set (Task 17)
+    # Circuit Overload floor plates / pillars / warning rings: the fixed snapped set
     for width in TILE_WIDTHS:
         sx, sy = plate_scales(width)
         plan += [('vfx/' + name, sx, sy) for name in PLATE_NAMES]
@@ -254,7 +254,7 @@ class AnimationLibrary:
         if key not in self.frames:
             entry = self.meta[name]
             files = [frame['file'] for frame in entry['frames']]
-            # Task 17: every stretched plate / pillar scale comes from the fixed snapped set, so all
+            # every stretched plate / pillar scale comes from the fixed snapped set, so all
             # of them can be persisted in the frame cache like the rest of the pack.
             frames = [image for image, _ in frame_cache.scaled_frames(ROOT, files, sx, sy, persist=True)]
             ax, ay = entry['anchor']
@@ -328,7 +328,7 @@ class FatemehVisuals:
     def __init__(self, ui):
         self.ui = ui
         self.lib = AnimationLibrary(load_metadata())
-        # Task 12 anti-jitter: per-frame horizontal corrections (the pack's keyframes drift up to
+        # anti-jitter: per-frame horizontal corrections (the pack's keyframes drift up to
         # ~50 px inside one animation; see game1/stabilization.py).  Drawing only.
         self.stab = FrameStabilizer(ROOT)
         for name, sx, sy in load_plan(self.lib.meta):
@@ -340,14 +340,14 @@ class FatemehVisuals:
         self.contacts = []                # (kind, x, y, facing, start, big) confirmed physical hits
         self.seen_contacts = set()
         self.dim = pg.Surface((WIDTH, HEIGHT))
-        self.darkeners = {}               # Task 17: cached multiply surfaces per darkness step
+        self.darkeners = {}               # cached multiply surfaces per darkness step
         self.glow = self.radial(160, (90, 120, 255))
         self._arena = None
         self._elapsed = 0.0
         self._proxy = {}
 
     def darken(self, s, alpha, tint):
-        """Darken the frame like an alpha overlay of `tint` (Task 17: a cached multiply blit is
+        """Darken the frame like an alpha overlay of `tint` (a cached multiply blit is
         ~3x cheaper than a full-screen alpha blend; the slight purple tint is kept per channel)."""
         alpha = max(0, min(255, int(alpha) // 6 * 6))      # 43 steps: fades stay smooth
         if alpha <= 0:
@@ -743,7 +743,7 @@ class FatemehVisuals:
 
     def plate(self, s, name, k, cx, width, alpha=None, index=None):
         """A circuit floor plate stretched to a tile width and flattened onto the floor."""
-        sx, sy = plate_scales(width)                     # snapped to the preloaded set (Task 17)
+        sx, sy = plate_scales(width)                     # snapped to the preloaded set
         idx = self.lib.by_progress('vfx/' + name, k) if index is None else index
         self.lib.blit(s, 'vfx/' + name, sx, idx, cx, FLOOR + 6, 1, alpha, sy)
 
@@ -824,7 +824,7 @@ class FatemehVisuals:
             if state is None:
                 continue
             name, index = state
-            sx, sy = pillar_scales(w)                    # snapped + alpha baked once (Task 17)
+            sx, sy = pillar_scales(w)                    # snapped + alpha baked once
             self.lib.blit_baked(s, 'vfx/' + name, sx, index, cx, FLOOR + 4, 1, PILLAR_ALPHA, sy)
             for pulse in PULSE_TIMES:                    # node discharge on every pulse event
                 if 0 <= t - pulse < .15:
@@ -899,7 +899,7 @@ class FatemehVisuals:
         index = (self.lib.by_progress('character/ultimate_activation', age / 1.05) if age < 1.05
                  else self.lib.index_at('character/ultimate_circuit_control', age - 1.05))
         self.draw_body(s, name, index, f.x, f.y, d)
-        # constant-alpha layers drawn from alpha-baked cached frames (Task 17)
+        # constant-alpha layers drawn from alpha-baked cached frames
         self.lib.blit_baked(s, 'vfx/circuit_domination_aura', VFX_SCALE['circuit_domination_aura'],
                             self.lib.by_progress('vfx/circuit_domination_aura', (age * 1.5) % 1), f.x, f.y - 4, d, 210)
         self.lib.blit_baked(s, 'vfx/electrical_charging_particles', VFX_SCALE['electrical_charging_particles'],

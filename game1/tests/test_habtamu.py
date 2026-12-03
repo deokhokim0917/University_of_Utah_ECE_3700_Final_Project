@@ -1,4 +1,4 @@
-"""Task 3: Professor Habtamu (checklist items 1-55)."""
+"""Professor Habtamu (checklist items 1-55)."""
 import os
 import random
 import unittest
@@ -82,14 +82,14 @@ class IntegrationTests(Harness):
         self.assertEqual(Habtamu.skill_spec.cooldown, 5.0)
         self.assertEqual((Bhutta.skill_spec.cooldown, Benoit.skill_spec.cooldown), (7.0, 5.0))
         self.assertEqual(Habtamu.special_spec.gauge_cost, 100)
-        # Task 12: Habtamu has the shared three-hit combo; no single hit exceeds the shared basics.
+        # Habtamu has the shared three-hit combo; no single hit exceeds the shared basics.
         for name, spec in Habtamu.normal_attacks.items():
             self.assertLessEqual(spec.profile.damage, Benoit.normal_attacks['kick'].profile.damage, name)
 
 
 class NormalAttackTests(Harness):
     def test_punch_and_kick_normal_damage_without_knockdown(self):       # items 5-7
-        for command, damage in ((A(punch=True), 6), (A(kick=True), 10)):     # Task 12: lpunch / kick_single
+        for command, damage in ((A(punch=True), 6), (A(kick=True), 10)):     # lpunch / kick_single
             self.setup_arena(); self.b.x = self.a.x + 100
             self.tick(command); self.tick(n=60)
             self.assertEqual(self.auth.snapshot.hp2, 100 - damage)
@@ -166,7 +166,7 @@ class SpikeTests(Harness):
 
 
 class MuscleTests(Harness):
-    def test_cutin_protection_and_fifteen_second_duration(self):    # items 19, 22-24 (Task 12: 15 s)
+    def test_cutin_protection_and_fifteen_second_duration(self):    # items 19, 22-24 (15 s)
         self.setup_arena(); self.a.special_gauge = 100
         self.tick(A(special=True))
         cut = self.arena.cinematics.active
@@ -382,7 +382,7 @@ class VisualTests(Harness):
         self.addCleanup(lambda: setattr(v.lib, 'blit', original))
         return calls
 
-    def test_named_pack_loads_at_one_scale_for_bodies_and_students(self):  # Task 12
+    def test_named_pack_loads_at_one_scale_for_bodies_and_students(self):
         from game1.renderer import Renderer
         from game1.habtamu_visuals import HabtamuVisuals, SCALE, BODY, STUDENT_ANIMS, FORMS
         r = Renderer()
@@ -437,7 +437,7 @@ class VisualTests(Harness):
         for form in ('normal', 'muscular'):
             for anim in ('idle', 'attack_1_left_punch', 'block_student_grab', 'block_student_hold', 'landing'):
                 self.assertIn(f'character/{form}/{anim}', names)
-        # Task 17: the guard release is instant (the student snaps back), so block_student_release
+        # the guard release is instant (the student snaps back), so block_student_release
         # is no longer drawn; the walk uses students/<name>/return_to_waiting.
         self.assertNotIn('character/normal/block_student_release', names)
         for anim in ('attack_2_right_punch', 'attack_3_kick', 'block_student_impact',
@@ -455,7 +455,7 @@ class VisualTests(Harness):
             self.assertIn('vfx/' + name, names)
         students = {c[0].split('/')[1] for c in calls if c[0].startswith('students/')}
         self.assertTrue(students <= {'junho', 'deokho'})
-        for name in ('idle_waiting', 'surprised_grab', 'pitiful_shield_hold'):   # Task 17: no relief pose
+        for name in ('idle_waiting', 'surprised_grab', 'pitiful_shield_hold'):   # no relief pose
             self.assertTrue(any(c[0].endswith(name) for c in calls), name)
         # every body frame renders mirrored too
         for (key, scale) in list(v.lib.frames):
@@ -491,7 +491,7 @@ class RegressionTests(Harness):
         self.assertEqual(len(self.arena.clone_managers[0].clones), 4)
         self.setup_arena((BEN, BHU)); self.a.special_gauge = 100
         self.tick(A(special=True)); self.tick(n=int(2.4 / S.STEP))
-        self.assertEqual(self.auth.snapshot.hp2, 80)          # Task 14: Auto-Lock I + II (9 + 11) so far
+        self.assertEqual(self.auth.snapshot.hp2, 80)          # Auto-Lock I + II (9 + 11) so far
         self.assertEqual((NORMAL_PROFILES['punch'].damage, NORMAL_PROFILES['kick'].damage), (8, 12))
         self.assertEqual(Benoit.special_spec.protected_until, Benoit.special_spec.duration)
 

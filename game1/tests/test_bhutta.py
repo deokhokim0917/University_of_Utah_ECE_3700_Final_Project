@@ -335,7 +335,7 @@ class CloneTests(Harness):
         self.wait(lambda: clone.state in ('startup', 'attack', 'disappear', 'gone'))
         self.assertGreater(clone.x, 700)                                        # followed it right
 
-    def test_clones_cannot_be_destroyed(self):                             # Task 17
+    def test_clones_cannot_be_destroyed(self):
         self.cast(300, 800)
         self.wait(lambda: 0 in self.arena.clone_managers)
         manager = self.arena.clone_managers[0]

@@ -1,4 +1,4 @@
-"""Task 5: Professor Fatemeh (the prompt's "Professor Fatima") - the prompt's 13 test items and more."""
+"""Professor Fatemeh tests."""
 import os
 import random
 import unittest
@@ -125,7 +125,7 @@ class Harness(unittest.TestCase):
 class IdentityTests(Harness):
     def test_roster_assets_and_profiles(self):
         self.assertEqual((FAT.id, FAT.name), ('professor_fatemeh', 'PROFESSOR FATEMEH'))
-        # Task 11: the named animation pack replaced the old atlases (portrait kept).
+        # the named animation pack replaced the old atlases (portrait kept).
         for name in ('fatemeh_portrait.png', 'animation_metadata.json', 'character/idle/frame_000.png',
                      'character/breadboard_block_hold/frame_000.png', 'character/thunder_arrow_release/frame_001.png',
                      'equipment/red_wire/frame_002.png', 'vfx/thunder_arrow_projectile/frame_000.png',
@@ -173,7 +173,7 @@ class BasicAttackTests(Harness):
     def test_2_left_punch_at_close_range(self):
         self.setup_fight(); self.place(400, 400 + 90)
         self.frame(A(punch=True))
-        self.assertEqual(self.a.attack, 'lpunch')                    # Task 11: combo opener
+        self.assertEqual(self.a.attack, 'lpunch')                    # combo opener
         self.frame(n=40)
         self.assertEqual(self.hp2, MAX_HP - FATEMEH_ATTACKS['lpunch'].profile.damage)
 
@@ -305,7 +305,7 @@ class ThunderArrowTests(Harness):
         self.arena.clone_managers[1] = manager
         self.fire(300, 900)
         self.wait(lambda: not self.objects(ThunderArrow))
-        self.assertEqual(sum(c.hits for c in manager.clones), 0)      # Task 17: invulnerable echoes
+        self.assertEqual(sum(c.hits for c in manager.clones), 0)      # invulnerable echoes
         self.assertEqual(self.hp2, MAX_HP - ARROW_PROFILE.damage)    # the arrow reaches Bhutta
 
 
@@ -590,7 +590,7 @@ class IntegrationTests(Harness):
 
 
 
-# ---- Task 11: combo, distance selection, instant Thunder Arrow, breadboard on DOWN ---------------
+# ---- combo, distance selection, instant Thunder Arrow, breadboard on DOWN ---------------
 class ComboTests(Harness):
     FAST = {0: A(punch=True), 20: A(punch=True), 44: A(punch=True)}
 
@@ -761,7 +761,7 @@ class VisualTests(Harness):
             return original(s, name, sx, index, x, y, facing, alpha, sy)
         v.lib.blit = blit
         self.addCleanup(lambda: setattr(v.lib, 'blit', original))
-        baked = v.lib.blit_baked            # Task 17: constant-alpha layers use baked frames
+        baked = v.lib.blit_baked            # constant-alpha layers use baked frames
 
         def blit_baked(s, name, sx, index, x, y, facing=1, alpha=255, sy=None):
             calls.append((name, index, x, facing))
@@ -781,7 +781,7 @@ class VisualTests(Harness):
         self.renderer.set_characters((FAT, BEN))
         v = self.renderer.visuals[CHARACTER_ID]
         self.assertAlmostEqual(SCALE, 162 / 550)
-        for name in CHARACTER:                              # all 39 supplied body animations used
+        for name in CHARACTER:                              # all 39 body animations used
             frames, anchor = v.lib.frames[('character/' + name, round(SCALE, 4), round(SCALE, 4))]
             self.assertEqual({f.get_size() for f in frames}, {(round(896 * SCALE), round(768 * SCALE))}, name)
             self.assertEqual(anchor, (384 * SCALE, 720 * SCALE))

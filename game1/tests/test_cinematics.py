@@ -1,4 +1,4 @@
-"""Task 2: reusable special-ability cut-ins and the presentation pause (items 8-15)."""
+"""reusable special-ability cut-ins and the presentation pause (items 8-15)."""
 import unittest
 from common import settings as S
 from common.authority import LocalAuthority
@@ -130,7 +130,7 @@ class PresentationPauseTests(unittest.TestCase):
             self.assertTrue(a.protected_casting)
         self.assertAlmostEqual(held * S.STEP, cut.duration, delta=S.STEP * 1.5)
         self.assertFalse(session.pending.punch or session.pending.kick or session.pending.skill)
-        # Task 14: no manual aim - a held direction never moves a strike or Benoit.
+        # no manual aim - a held direction never moves a strike or Benoit.
         x = a.x
         frame(session, ActionControls(S.RIGHT), 20)
         self.assertEqual(a.x, x)

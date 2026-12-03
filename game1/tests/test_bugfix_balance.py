@@ -1,4 +1,4 @@
-"""Task 13: code-only bug fixes, balance patch and loading optimisation.
+"""code-only bug fixes, balance patch and loading optimisation.
 
 * Fatemeh jitter: idle / guard / attacks measured on the ACTUAL rendered pixels.
 * Bhutta: guaranteed shadow-clone targeting, FPGA-board guard, 1x4 DEMUX, stabilised frames.
@@ -146,7 +146,7 @@ class FatemehJitterTests(Render):
                         self.body(presses.get(i))
                 finally:
                     lib.blit = original
-                from game1.tests.test_task12 import measure
+                from game1.tests.test_habtamu_pack import measure
                 heels = []
                 for name, (scale, index, x, y, facing, *_rest) in seen:
                     if '/attack_' in name or name.endswith('/idle'):
@@ -225,7 +225,7 @@ class BhuttaCloneTests(Harness):
         self.tick(n=int(1.5 / S.STEP))
         self.assertNotIn(0, self.arena.clone_managers)
 
-    def test_clones_cannot_be_swatted_in_any_state(self):                  # Task 17: invulnerable
+    def test_clones_cannot_be_swatted_in_any_state(self):                  # invulnerable
         clone = BH.ShadowClone(0, 0, 300, 1, 0, 400, 80, .1, 1)
         for state in ('summon', 'idle', 'run', 'startup', 'attack', 'recovery'):
             clone.enter(state)

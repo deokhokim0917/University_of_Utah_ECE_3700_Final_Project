@@ -1,4 +1,4 @@
-"""Task 14: Professor Benoit - named animation pack, combo, orange bicycle shield, rolling bicycle,
+"""Professor Benoit - named animation pack, combo, orange bicycle shield, rolling bicycle,
 TRIPLE ORBITAL STRIKE (auto-lock I, auto-lock II, wide-area finisher)."""
 import json
 import os
@@ -21,7 +21,7 @@ from game1.combat import AbilityCPU
 from game1.roster import ROSTER
 from game1 import benoit as BN
 from game1.tests.test_habtamu import Harness
-from game1.tests.test_task13 import head_and_torso
+from game1.tests.test_bugfix_balance import head_and_torso
 
 BY = {c.id: c for c in ROSTER}
 BEN, BHU, BEL, FAT, HAB, JUN, DEO = (BY[i] for i in ('professor_benoit', 'professor_bhutta', 'professor_bellows',
@@ -361,7 +361,7 @@ class RenderTests(Harness):
         self.assertEqual(hold, roll)                                             # same 718 x 442 raster
 
     def test_attacks_keep_feet_planted(self):
-        from game1.tests.test_task12 import measure
+        from game1.tests.test_habtamu_pack import measure
         for flip in (False, True):
             with self.subTest(facing_left=flip):
                 self.begin(flip); self.b.x = self.a.x + (-90 if flip else 90)

@@ -1,4 +1,4 @@
-"""Task 16: Junho V2 pack, sprite stability, minimal effects, Hydro Prison rendering, regression."""
+"""Junho V2 pack, sprite stability, minimal effects, Hydro Prison rendering, regression."""
 import hashlib
 import json
 import os
@@ -66,7 +66,7 @@ class PackTests(unittest.TestCase):
 
     def test_roster_uses_v2_portraits(self):
         self.assertEqual(JUN.visual_class, 'game1.junho_pack_visuals:JunhoPackVisuals')
-        # Task 17: select / VS use the newly supplied portrait (kept outside the hashed V2 pack).
+        # select / VS use the newly portrait (kept outside the hashed V2 pack).
         self.assertEqual(JUN.select_portrait, 'assets/junho_selection/frame_000.png')
         self.assertEqual(JUN.vs_portrait, JUN.select_portrait)
         self.assertTrue(JUN.cinematic.portrait.startswith('assets/junho/portraits/'))

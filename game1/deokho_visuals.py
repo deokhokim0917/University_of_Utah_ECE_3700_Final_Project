@@ -1,6 +1,6 @@
-"""Deokho Kim's rendering, built only from the supplied sheets in game1/assets/deokho/.
+"""Deokho Kim's rendering, built only from the sheets in game1/assets/deokho/.
 
-Frame meanings follow assets/deokho/readme.txt (zero-based, left->right, top->bottom):
+Frame layout of assets/deokho/deokho_fighter_6x6.png (zero-based, left->right, top->bottom):
   deokho_fighter_6x6          combat body (one scale from the standing idle; per-frame feet)
   deokho_abilities_4x4        entrance 0-5, EMP 6-11, ultimate 12-15 (calibrated to the same height)
   deokho_parachute_3x2        canopy states; harness connector at the raised hands

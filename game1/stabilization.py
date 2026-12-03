@@ -1,6 +1,6 @@
-"""Per-frame horizontal draw corrections for generated keyframe packs (Task 12).
+"""Per-frame horizontal draw corrections for generated keyframe packs.
 
-The supplied animation packs are independently generated keyframes: inside one animation the
+The animation packs are independently generated keyframes: inside one animation the
 drawn body sits at a different x in every canvas, so drawing all frames at one fixed canvas
 anchor makes a standing fighter slide forward and backward.  ``game1/tools/build_stabilization.py``
 measures each frame once (rear heel for planted poses, torso for moving/airborne poses) and

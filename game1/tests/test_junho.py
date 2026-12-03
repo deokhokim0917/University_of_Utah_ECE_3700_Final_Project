@@ -1,4 +1,4 @@
-"""Junho V2 gameplay (Task 16): selection, combo, mobile Hydro Cyclone, Hydro Guard, Hydro Prison."""
+"""Junho V2 gameplay: selection, combo, mobile Hydro Cyclone, Hydro Guard, Hydro Prison."""
 import os
 import unittest
 os.environ.setdefault('SDL_VIDEODRIVER', 'dummy')
@@ -429,7 +429,7 @@ class PrisonTests(Harness):
         self.assertFalse(j.hittable)                                # protected startup
         self.opponent_control = A(S.RIGHT)
         self.frame(n=20)
-        self.assertAlmostEqual(self.b.x, b[0], delta=1)             # Task 17: pinned, capture is certain
+        self.assertAlmostEqual(self.b.x, b[0], delta=1)             # pinned, capture is certain
 
     def test_medium_range_capture_both_directions(self):
         for a_x, b_x in ((380, 540), (900, 740), (380, 610), (900, 670)):
@@ -456,7 +456,7 @@ class PrisonTests(Harness):
                 self.assertEqual(self.b.x, b_x)                               # never pulled across
                 self.assertFalse(self.b.reaction)
 
-    def test_walking_away_after_activation_cannot_escape(self):          # Task 17: decided at activation
+    def test_walking_away_after_activation_cannot_escape(self):          # decided at activation
         j = self.cast(380, 540)
         away = S.RIGHT
         p = self.run_prison(j, lambda p: A(away) if p.time < PRISON_TIMES['capture'] else A())
@@ -469,7 +469,7 @@ class PrisonTests(Harness):
         self.assertEqual(p.result, 'hit')
         self.assertEqual(200 - self.hp2, PRISON_DAMAGE)
 
-    def test_out_of_range_at_activation_misses_even_if_it_walks_in(self):  # Task 17
+    def test_out_of_range_at_activation_misses_even_if_it_walks_in(self):
         j = self.cast(380, 380 + PRISON_CAPTURE_RANGE + 40)
         toward = S.LEFT
         p = self.run_prison(j, lambda p: A(toward) if p.time < PRISON_TIMES['capture'] else A())
@@ -482,7 +482,7 @@ class PrisonTests(Harness):
         self.assertEqual(p.result, 'miss')
         self.assertEqual(self.hp2, 200)
 
-    def test_guarding_opponent_is_still_captured(self):                  # Task 17: guaranteed
+    def test_guarding_opponent_is_still_captured(self):                  # guaranteed
         j = self.cast(380, 540)
         p = self.run_prison(j, lambda p: A(S.BLOCK))
         self.assertEqual(p.result, 'hit')
@@ -493,7 +493,7 @@ class PrisonTests(Harness):
         p = self.run_prison(j, lambda p: A(jump=True) if abs(p.time - (PRISON_TIMES['capture'] - .25)) < .005 else A())
         self.assertEqual(p.result, 'hit')
 
-    def test_knocked_down_opponent_is_captured(self):                    # Task 17
+    def test_knocked_down_opponent_is_captured(self):
         self.setup_fight()
         self.place(380, 540)
         self.b.reaction, self.b.reaction_age = 'down', 0.0
@@ -534,7 +534,7 @@ class PrisonTests(Harness):
         self.wait(lambda: not self.arena.presentation_paused)
         p = self.objects(HydroPrison)[0]
         self.wait(lambda: p.missed_at is not None)
-        self.assertTrue(j.protected_casting)                        # Task 17: protected through the miss
+        self.assertTrue(j.protected_casting)                        # protected through the miss
         steps = 0
         while j.ability:
             self.frame()

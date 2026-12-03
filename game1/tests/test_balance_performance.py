@@ -1,4 +1,4 @@
-"""Task 17: balance, bug-fix and performance update (all characters).
+"""balance, bug-fix and performance update (all characters).
 
 Fatemeh overload loading, Bhutta ultimate damage + invulnerable clones, Benoit's confirmed orbital
 strikes, Habtamu's walking companions / instant shield return / longer, more reliable volleyball,

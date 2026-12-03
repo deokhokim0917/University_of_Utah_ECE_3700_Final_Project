@@ -175,7 +175,7 @@ SW7/KEY1 = start/pause, KEY0 = back).
 ├── arduino/         Player-2 joystick sketch
 ├── tests/           Python test suite
 ├── tools/           HDL test runner, diagram and showcase generators, serial probe
-├── docs/            Protocol, wiring, verification, design notes, presentation PDFs
+├── docs/            Protocol, wiring, verification and design notes
 └── licenses/        Source provenance
 ```
 
@@ -203,11 +203,10 @@ path, the Tetris stopwatch and a full-system test. They can also run in Questa w
 | [`docs/PROTOCOL_UNIFIED.md`](docs/PROTOCOL_UNIFIED.md) | UART frame format, CRC-8, game modes |
 | [`docs/WIRING.md`](docs/WIRING.md) | Controller, JP1 header and UART wiring (+ SVG diagrams) |
 | [`docs/VERIFICATION.md`](docs/VERIFICATION.md) | What was tested and how |
-| [`docs/ECE3700_Project_Guideline_Reference.md`](docs/ECE3700_Project_Guideline_Reference.md) | Original project plan and requirements |
-| [`docs/game1/`](docs/game1) | Fighter design notes, balance and combat architecture |
-| [`docs/tetris_premium/`](docs/tetris_premium) | UAC Tetris design notes |
-| [`docs/presentation/`](docs/presentation) | Showcase PDFs (Korean) |
-| [`docs/START_HERE_KO.md`](docs/START_HERE_KO.md) | Korean quick-start checklist |
+| [`docs/game1/CORE_ARCHITECTURE.md`](docs/game1/CORE_ARCHITECTURE.md) | Fighting-game code structure |
+| [`docs/game1/BALANCE.md`](docs/game1/BALANCE.md) | Fighter stats and damage values |
+| [`docs/How_To_Play_ECE_Showdown.pdf`](docs/How_To_Play_ECE_Showdown.pdf) | Printable controls guide |
+| [`tetris_premium/README.md`](tetris_premium/README.md) | UAC Tetris features and controls |
 
 ---
 

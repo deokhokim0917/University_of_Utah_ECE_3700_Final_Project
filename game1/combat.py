@@ -75,7 +75,7 @@ def deliver_events(authority,mode,events):
         authority.snapshot=replace(snap,hp1=max(0,snap.hp1-amounts[0]),hp2=max(0,snap.hp2-amounts[1]))
         if not authority.snapshot.hp1 or not authority.snapshot.hp2:authority.finish_round()
 
-# Task 17 attack classes (Hydro Cyclone interruption).  Normal attacks resolved by the arena's
+# attack classes (Hydro Cyclone interruption).  Normal attacks resolved by the arena's
 # melee pass are BASIC_MELEE; every ability hit (skills - projectiles and long-range skills
 # included - and ultimates) keeps the existing rules and may interrupt a vulnerable cast.
 BASIC_MELEE='basic_melee'
@@ -118,7 +118,7 @@ class AbilityArena(Arena):
         self.guard_snapshot=[False,False];self.command_controls=None
         self.parries=[];self.parried_ids=set()
 
-    # ---- presentation-only hooks (Task 2) --------------------------------
+    # ---- presentation-only hooks --------------------------------
     @property
     def presentation_paused(self):
         """True while the app loop must hold the combat simulation (cut-in or hit-stop)."""
@@ -250,7 +250,7 @@ class AbilityArena(Arena):
         if not getattr(target,'hittable',True) and not follow:return False
         if isinstance(target,ProfessorFighter):
             extra={'follow_up':follow_up} if follow else {}
-            # Task 17: the attack class (e.g. 'basic_melee' for punches / kicks / basic combos) for
+            # the attack class (e.g. 'basic_melee' for punches / kicks / basic combos) for
             # fighters whose ability reacts to it (Junho's Hydro Cyclone); others never see it.
             if category is not None and getattr(target,'accepts_hit_category',False):extra['category']=category
             if not target.receive_hit(direction,blocked=blocked,clone=clone,profile=profile,**extra):return False
@@ -370,7 +370,7 @@ class AbilityArena(Arena):
             for c in manager.living:
                 if overlaps(box,c.body):self.hit_clone(c,manager,hit_id)
         target=self.fighters[1-owner]
-        # Task 17: follow_up lets a confirmed cast's later strike land on its combo-locked target.
+        # follow_up lets a confirmed cast's later strike land on its combo-locked target.
         follow=follow_up is not None and getattr(target,'can_follow_up',lambda token:False)(follow_up)
         if not (getattr(target,'hittable',True) or follow) or not overlaps(box,target.body):return None
         parry=self.parried(owner,target,target.x,hit_id)

@@ -1,4 +1,4 @@
-"""Task 2: tiered impact feedback, hit-stop and screen shake (checklist items 1-7)."""
+"""tiered impact feedback, hit-stop and screen shake (checklist items 1-7)."""
 import unittest
 from common import settings as S
 from common.authority import LocalAuthority
@@ -76,7 +76,7 @@ class ConfirmedHitTests(Harness):
         self.assertEqual(self.tiers(), [NORMAL])
         self.assertEqual(self.arena.fx.shake, 0)
         self.assertEqual(self.arena.fx.hitstop, 0)
-        self.assertEqual(self.auth.snapshot.hp2, 94)                  # Benoit's left punch (Task 14 combo)
+        self.assertEqual(self.auth.snapshot.hp2, 94)                  # Benoit's left punch
 
     def test_skill_hit_is_stronger(self):                           # item 2
         self.setup_arena(); self.b.x = self.a.x + 300
@@ -102,7 +102,7 @@ class ConfirmedHitTests(Harness):
             self.tick()
             if SPECIAL in self.tiers(): break
         self.assertEqual(self.tiers(), [SPECIAL])
-        self.assertEqual(self.auth.snapshot.hp2, 91)                  # Task 14: Auto-Lock Strike I = 9
+        self.assertEqual(self.auth.snapshot.hp2, 91)                  # Auto-Lock Strike I = 9
         burst = self.arena.fx.bursts[-1]
         self.assertEqual((burst.character_id, burst.source), ('professor_benoit', 'special'))
         self.assertEqual(self.arena.fx.current_shake, STYLES[SPECIAL].shake)

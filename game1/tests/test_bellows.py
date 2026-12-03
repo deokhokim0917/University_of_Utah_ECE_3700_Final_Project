@@ -1,4 +1,4 @@
-"""Task 4: Professor Bellows (logic-gate turrets, construction sequence, sonic wall pin)."""
+"""Professor Bellows (logic-gate turrets, construction sequence, sonic wall pin)."""
 import os
 import random
 import unittest
@@ -118,7 +118,7 @@ class IdentityTests(Harness):
         self.assertEqual(BEL.id, 'professor_bellows')
         self.assertEqual(BEL.name, 'PROFESSOR BELLOWS')
         self.assertEqual(Bellows.character_id, CHARACTER_ID)
-        # Task 10: the named animation pack replaced the old atlases (portrait kept).
+        # the named animation pack replaced the old atlases (portrait kept).
         for name in ('bellows_portrait.png', 'animation_metadata.json', 'construction_timeline.json',
                      'character/idle/frame_000.png', 'equipment/foam_wedge/frame_000.png',
                      'equipment/logic_gate_turret/idle/frame_000.png', 'equipment/giant_speaker/complete/frame_000.png',
@@ -128,7 +128,7 @@ class IdentityTests(Harness):
         profile = profile_for('professor_bellows')
         self.assertEqual(profile.kind, 'sequence')
         self.assertTrue(profile.freezes_world)
-        self.assertTrue(1.5 <= profile.duration <= 2.0)                     # Task 10: requested 1.5-2.0 s
+        self.assertTrue(1.5 <= profile.duration <= 2.0)                     # requested 1.5-2.0 s
         self.assertEqual(profile.duration, CONSTRUCTION_SECONDS)
         for other in ('professor_benoit', 'professor_bhutta', 'professor_habtamu'):
             self.assertEqual(profile_for(other).kind, 'cutin')            # no global lengthening
@@ -292,7 +292,7 @@ class TurretTests(Harness):
         self.wait(lambda: not self.objects(TurretShell) and not self.objects(LogicGateTurret))
         self.assertEqual(self.hp2, MAX_HP - 2 * SHELL_PROFILE.chip)
 
-    def test_shell_passes_through_an_invulnerable_clone(self):          # Task 17
+    def test_shell_passes_through_an_invulnerable_clone(self):
         self.setup_fight(opponent=BHU)
         manager = CloneManager(1, 77, self.b)
         clone = manager.clones[0]
@@ -350,7 +350,7 @@ class UltimateEligibilityTests(Harness):
         slot = self.a.slots[turret.slot]
         self.assertEqual((slot.state, slot.remaining), (RECHARGING, TURRET_RECHARGE_SECONDS))
         self.assertEqual(len(self.objects(GiantSpeaker)), 1)
-        # Task 10: builds BUILD_OFFSET behind the device, casts after stepping back STEP_BACK further.
+        # builds BUILD_OFFSET behind the device, casts after stepping back STEP_BACK further.
         self.assertEqual(self.a.work_x, max(48, min(S.WIDTH - 48, turret.x - turret.direction * 95)))
         self.assertEqual(self.a.x, max(48, min(S.WIDTH - 48, turret.x - turret.direction * (95 + STEP_BACK))))
         self.finish_construction()
@@ -393,7 +393,7 @@ class ConstructionTests(Harness):
         self.assertEqual(self.a.attack, '')
         names = [n for _, n in CONSTRUCTION_CUES]
         cues = [s for s in self.audio.played if s in set(names)]
-        self.assertEqual(cues, names)                                       # Task 10 hammer/wrench cues
+        self.assertEqual(cues, names)                                       # hammer/wrench cues
         self.assertEqual(names.count('hammer_hit'), 2)
         self.assertEqual(names.count('wrench_ratchet'), 2)
         self.frame(n=3)
@@ -520,7 +520,7 @@ class SonicPinTests(Harness):
         for i in range(int(.8 / S.STEP)):
             self.a.ability_age += S.STEP
             speaker.update(self.arena, S.STEP)
-        self.assertEqual(clone.hits, 0)                    # Task 17: clones are invulnerable
+        self.assertEqual(clone.hits, 0)                    # clones are invulnerable
         self.assertTrue(clone.alive or clone.state == 'pending')
         self.assertIsNone(speaker.hit_result)
         self.assertIsNone(self.b.carry)
@@ -668,7 +668,7 @@ class RegressionTests(Harness):
 
 
 
-# ---- Task 10: three-hit combo, Foam Wedge guard (gameplay) ---------------------------------------
+# ---- three-hit combo, Foam Wedge guard (gameplay) ---------------------------------------
 from game1.bellows import BELLOWS_ATTACKS, COMBO, COMBO_WINDOW
 from game1.combat_rules import Reaction
 
@@ -866,7 +866,7 @@ class VisualTests(Harness):
         self.assertAlmostEqual(SCALE, 162 / 550)
         self.assertAlmostEqual(TURRET_SCALE, 162 * .6 / 300)
         self.assertAlmostEqual(SPEAKER_SCALE, 162 * 1.8 / 660)
-        for name in CHARACTER:                              # every supplied body animation is used
+        for name in CHARACTER:                              # every body animation is used
             frames, anchor = v.lib.frames[('character/' + name, round(SCALE, 5))]
             self.assertEqual({f.get_size() for f in frames}, {(round(768 * SCALE), round(640 * SCALE))}, name)
             self.assertEqual(anchor, (384 * SCALE, 600 * SCALE))

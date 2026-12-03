@@ -153,7 +153,7 @@ class AbilityTests(unittest.TestCase):
         self.assertEqual(self.player.attack_id,1)
 
     def test_strikes_lock_current_position_and_can_all_be_dodged(self):
-        # Task 14: Acquire -> Lock -> Warn -> Fire.  A locked x never changes; walking out of
+        # Acquire -> Lock -> Warn -> Fire.  A locked x never changes; walking out of
         # every warning zone avoids all three strikes (no prediction, no tracking).
         self.player.x,self.target.x=100,250                                # room to keep walking right
         orbital=self.special()

@@ -492,7 +492,7 @@ class Renderer(UI):
                 # Already lying when the KO lands: start the KO pose at its final (lying) frame.
                 times=getattr(visual,'ko_times',None)
                 if times is not None and id(f) not in times:times[id(f)]=elapsed-10
-            # Optional claim (Task 16, Junho's Hydro Prison): another character's renderer may
+            # Optional claim (Junho's Hydro Prison): another character's renderer may
             # draw this fighter itself - still through the fighter's OWN renderer - e.g. clipped
             # inside a giant bottle.  No claim (every other case) keeps the normal call.
             claim=self.claimed_by(arena,f)

@@ -1,4 +1,4 @@
-"""Disk cache of SCALED animation frames for the large named-animation packs (Task 13).
+"""Disk cache of SCALED animation frames for the large named-animation packs.
 
 Why: measured with game1/tools/measure_startup.py, building a character's visuals before a
 fight took 1-3.5 s, ~70 % of it decoding the full-size (768-1024 px) source PNGs that are then

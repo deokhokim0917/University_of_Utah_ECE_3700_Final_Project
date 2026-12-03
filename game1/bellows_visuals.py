@@ -1,6 +1,6 @@
-"""Professor Bellows's rendering from the supplied named animation pack (assets/bellows/).
+"""Professor Bellows's rendering from the named animation pack (assets/bellows/).
 
-Asset layout (see assets/bellows/BELLOWS_ASSETS_README.txt and animation_metadata.json):
+Asset layout (see assets/bellows/animation_metadata.json):
     character/<animation>/frame_NNN.png   768x640, ground anchor (384, 600), faces right, NO baked
                                           equipment (foam wedge / hammer / wrench are attachments)
     equipment/<item>/...                  foam wedge (grip anchor 80,256), hammer / wrench (grip
@@ -54,7 +54,7 @@ VFX_SCALE = {'turret_projectile': .30, 'turret_projectile_trail': .30, 'turret_m
              'turret_impact': .50, 'construction_sparks': .42, 'sonic_impact': .70, 'floor_dust': .80,
              'foam_shield_impact': .32, 'turret_deployment': .34, 'turret_charge': .24, 'hammer_impact': .30,
              'screen_distortion': .95, 'sonic_dissipation': .85, 'speaker_charge': .55}
-WAVE_SY = 300 / 330                    # display height of the pressure cone (as before Task 10)
+WAVE_SY = 300 / 330                    # display height of the pressure cone
 WAVE_ALPHA = 215
 ATTACK_ANIMATION = {'lpunch': 'attack_1_left_punch', 'punch': 'attack_1_left_punch',
                     'rpunch': 'attack_2_right_punch', 'kick_single': 'attack_3_kick',

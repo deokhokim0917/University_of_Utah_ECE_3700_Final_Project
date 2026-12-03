@@ -1,7 +1,7 @@
-"""Professor Fatemeh (the prompt's "Professor Fatima"): physical combo / red wire, Thunder Arrow,
+"""Professor Fatemeh: physical combo / red wire, Thunder Arrow,
 breadboard guard and the CIRCUIT DOMINATION ultimate (ability key 'overload').
 
-Task 11 (rendered from the named animation pack in game1/assets/fatemeh/, fatemeh_visuals.py):
+
   * Close range: LEFT PUNCH -> RIGHT PUNCH -> KICK, hit-confirmed with a 0.5 s window (the same
     rules and timings as Bhutta/Bellows; shared arena hook ``note_normal_result``).  A miss, a
     block or an interruption resets the combo; only the third hit knocks down.
@@ -52,7 +52,7 @@ BOX_ATTACK = NormalAttackSpec(.06, .08, .15, BOX_RANGE - BODY_W, BOX_PROFILE, (1
 # she was forced into the single wire hit while the opponent could already combo her.
 CLOSE_ENTER = 130
 CLOSE_EXIT = 144
-# ---- three-hit physical combo (Task 11; same timing model as Bhutta/Bellows) ----------------
+# ---- three-hit physical combo (same timing model as Bhutta/Bellows) ----------------
 # Each punch's .20 s hit-stun ends exactly when a buffered follow-up becomes active, so the chain
 # links; a late press inside the 0.5 s window gives the opponent time to block (combo resets).
 # Hit timing follows the animations: startup = frames 0-2, active = contact frame 3, recovery 4.
@@ -64,14 +64,14 @@ COMBO_ATTACKS = {
     'kick_single': NormalAttackSpec(.15, .13, .24, 84, AttackProfile(10, 2, Reaction.HIT, hit_seconds=.26, push_speed=110, gauge_gain=10), (0, 3, 4)),
     'kick_finisher': NormalAttackSpec(.15, .13, .24, 84, AttackProfile(11, 2, Reaction.KNOCKDOWN, hit_seconds=.4, push_speed=330, launch_speed=300, gauge_gain=12), (0, 3, 4)),
 }
-# 'box' (the pre-Task-11 single boxing jab) stays defined for compatibility; it is no longer used.
+# 'box' (the earlier single boxing jab) stays defined for compatibility; it is no longer used.
 # Balance 2026-12-02: every fighter's opening punch reaches 72 px and the second 74 (they were 58-72).
 FATEMEH_ATTACKS = {**NORMAL_ATTACKS, 'wire': WIRE_ATTACK, 'box': BOX_ATTACK, **COMBO_ATTACKS}
 PHYSICAL = ('lpunch', 'rpunch', 'kick_single', 'kick_finisher')
 
 # ---- Thunder Arrow ------------------------------------------------------------------------
-ARROW_SECONDS = .30             # total lock, unchanged (Task 6 removed the old .44 s casting wait)
-ARROW_RELEASE = .12             # Task 11: the bow animation starts on the press; the arrow leaves
+ARROW_SECONDS = .30             # total lock, unchanged
+ARROW_RELEASE = .12             # the bow animation starts on the press; the arrow leaves
                                 # on its release frame after the draw (= the shared kick startup)
 ARROW_COOLDOWN = 2.5            # seconds per replenished charge
 ARROW_MAX_CHARGES = 3

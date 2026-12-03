@@ -9,7 +9,7 @@ from common.settings import WIDTH, HEIGHT
 
 ASSET_ROOT = Path(__file__).resolve().parent / 'assets' / 'school_stages' / 'pixel'
 # Optional extra locations join the random rotation when their PNG exists
-# (tools/install_showdown_art.py copies rooftop.png here).
+# (rooftop.png and christmas.png are included).
 OPTIONAL_STAGES = ('rooftop', 'christmas')
 STAGES = ('classroom', 'ece_lab', 'ece_department') + tuple(
     name for name in OPTIONAL_STAGES if (ASSET_ROOT / (name + '.png')).is_file())

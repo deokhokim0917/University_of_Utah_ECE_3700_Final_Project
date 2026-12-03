@@ -188,7 +188,7 @@ def install(g):
         for i,msg in enumerate(entries):center(s,f,msg,(i+.5)*w/len(entries),21,IVORY)
         return s
     cls.build_footer=footer
-    # Disable the old synthesized loop; stream the user's song playlist instead.
+    # Disable the old synthesized loop; stream our song playlist instead.
     from music_player import MusicPlayer
     audio_cls=g['Audio'];old_init=audio_cls.__init__
     audio_cls.build_music=lambda self: None

@@ -24,7 +24,7 @@ BIKE_HEADLIGHT=(248,52)                     # front of the head tube (source px,
 
 
 def recolor_bicycle(frame):
-    """Programmatic orange repaint of the supplied bicycle frame (no new artwork).
+    """Programmatic orange repaint of the bicycle frame (no new artwork).
 
     Frame tubes (silver/teal, any non-dark pixel outside the wheels, plus the stays and fork
     inside them) become bright orange with their original shading; tyres, spokes, rims, the
@@ -50,7 +50,7 @@ def recolor_bicycle(frame):
     colours=region.to_surface(setsurface=orange,unsetsurface=frame)
     # clearer wheels: a thin light rim on each tyre (colour only; alpha comes from the original)
     for c in BIKE_WHEELS:pg.draw.circle(colours,(150,156,170,255),c,BIKE_WHEEL_R-6,2)
-    # Exact original transparency: start from the supplied frame, zero its RGB, add new RGB.
+    # Exact original transparency: start from the frame, zero its RGB, add new RGB.
     out=frame.copy()
     out.fill((0,0,0),special_flags=pg.BLEND_RGB_MULT)
     out.blit(colours,(0,0),special_flags=pg.BLEND_RGB_ADD)
@@ -223,7 +223,7 @@ class Visuals:
                     pg.draw.rect(s,CREAM,(px,py,3,5))
         shake=0
         for beam in getattr(arena,'orbitals',[]):
-            if not hasattr(beam,'preview_x'):continue          # Task 14 satellites: benoit_pack_visuals
+            if not hasattr(beam,'preview_x'):continue          # satellites: benoit_pack_visuals
             x=int(beam.locked_x if beam.locked_x is not None else beam.preview_x)
             t=beam.age
             deploy=4+min(3,max(0,int((t-.3)*6)))

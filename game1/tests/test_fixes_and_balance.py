@@ -1,4 +1,4 @@
-"""Task 6: code-only fixes, balance and optimisation (bicycle, Bellows, 200 HP, delayed KO,
+"""code-only fixes, balance and optimisation (bicycle, Bellows, 200 HP, delayed KO,
 start screen, Fatemeh grounding/wire/glitches/instant arrow, startup)."""
 import math
 import os
@@ -124,7 +124,7 @@ class BicycleTests(Harness):
         self.assertEqual(self.shown.hp2, MAX_HP - 4)
 
     @unittest.skip(LEGACY_BICYCLE)
-    def test_bike_passes_invulnerable_clones_and_continues(self):     # Task 17
+    def test_bike_passes_invulnerable_clones_and_continues(self):
         self.setup_fight(BEN, BHU)
         self.a.x, self.b.x = 300, 900
         self.b.facing = -1
@@ -164,7 +164,7 @@ class BicycleVisualTests(unittest.TestCase):
         cls.v = Renderer().visuals['professor_benoit']
 
     def test_orange_frame_alpha_and_rotation(self):
-        # Task 14: the supplied pack's orange bike (skill_rolling, 8 wheel phases) replaces the
+        # the pack's orange bike (skill_rolling, 8 wheel phases) replaces the
         # programmatic repaint of the old effects sheet; same visible size as before.
         v = self.v
         lib = v.lib
@@ -214,7 +214,7 @@ class BellowsTests(Harness):
         self.assertGreater(SHELL_SPEED, 450)
         self.assertLess(TURRET_SHOT_TIMES[0], .45)
         self.assertGreater(ULTIMATE_RADIUS, 140)
-        # Task 10: Bellows has his own three-hit combo; no single hit exceeds the shared basics.
+        # Bellows has his own three-hit combo; no single hit exceeds the shared basics.
         shared = Benoit.normal_attacks
         for name, spec in Bellows.normal_attacks.items():
             self.assertLessEqual(spec.profile.damage, shared['kick'].profile.damage, name)
@@ -249,7 +249,7 @@ class HealthTests(Harness):
         self.setup_fight(BEN, BEL)
         self.a.x, self.b.x = 400, 490; self.frame(n=2)
         self.frame(A(punch=True)); self.frame(n=40)
-        self.assertEqual(self.shown.hp2, MAX_HP - 6)                           # Benoit's left punch (Task 14)
+        self.assertEqual(self.shown.hp2, MAX_HP - 6)                           # Benoit's left punch
         self.assertEqual(self.session.authority.snapshot.hp2, HARDWARE_HP - 3)  # board units = HP / 2
 
     def test_fpga_mapping_uses_legacy_packets_and_never_kos_early(self):
@@ -379,7 +379,7 @@ class FatemehVisualTests(Harness):
         cls.renderer = Renderer()
         cls.v = cls.renderer.visuals['professor_fatemeh']
 
-    # Task 11: Fatemeh now uses the named animation pack; these keep the Task 6 intent
+    # Fatemeh now uses the named animation pack; these keep the intent
     # (feet on the floor, a thicker but not longer wire, glitch-free fast state changes).
     def feet(self, name, index):
         from game1.fatemeh_visuals import SCALE

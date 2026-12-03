@@ -1,6 +1,6 @@
-"""Professor Bhutta's rendering from the supplied named animations (assets/bhutta/).
+"""Professor Bhutta's rendering from the named animations (assets/bhutta/).
 
-Asset layout (see assets/bhutta/BHUTTA_ASSETS_README.txt and animation_metadata.json):
+Asset layout (see assets/bhutta/animation_metadata.json):
     character/<animation>/frame_NNN.png   768x640, ground anchor (384, 600), faces right
     clones/<animation>/frame_NNN.png      same canvas and anchor (dark violet shadow clones)
     vfx/<effect>/frame_NNN.png            512x512, centre anchor (256, 256) unless listed
@@ -34,7 +34,7 @@ VIOLET = (150, 92, 255)
 CYAN = (90, 225, 255)
 RED = (235, 40, 46)
 GOLD = (255, 195, 72)
-# Animations the renderer uses (all of the supplied ones).
+# Animations the renderer uses (all of the ones).
 CHARACTER = ('idle', 'walk_forward', 'walk_backward', 'fall', 'landing', 'jump_start', 'jump_rise',
              'attack_1_left_punch', 'attack_2_right_punch', 'attack_3_kick', 'block', 'block_impact',
              'hit_light', 'hit_heavy', 'knockback', 'knockdown', 'grounded', 'getup', 'skill_syntax_error',
@@ -45,7 +45,7 @@ VFX_SCALE = {'holographic_terminal': .40, 'programming_code': .22, 'syntax_error
              'residual_digital_fragments': .55, 'clone_attack_impact': .45, 'ultimate_dark_energy': .62,
              'clone_spawn': .48, 'clone_shadow_trail': .42, 'clone_disappearance': .45}
 UNMIRRORED = ('programming_code', 'syntax_error_warning')
-DEMUX_SECONDS = 1.0                 # Task 13: the restored 1x4 DEMUX cast visual
+DEMUX_SECONDS = 1.0                 # the restored 1x4 DEMUX cast visual
 TERMINAL_SCREEN = (256, 250)        # monitor centre on the terminal canvas (code overlays it)
 ATTACK_ANIMATION = {'lpunch': 'attack_1_left_punch', 'punch': 'attack_1_left_punch',
                     'rpunch': 'attack_2_right_punch', 'kick_single': 'attack_3_kick',
@@ -79,7 +79,7 @@ class AnimationLibrary:
         self.frames = {}
         self.flipped = {}
         self.scales = {}
-        self.stab = stab                  # Task 13: per-frame anti-drift corrections (body + clones)
+        self.stab = stab                  # per-frame anti-drift corrections (body + clones)
 
     def load(self, name, scale):
         entry = self.meta[name]
@@ -136,7 +136,7 @@ class AnimationLibrary:
 class BhuttaVisuals:
     def __init__(self, ui):
         self.ui = ui
-        # Task 13: the punches/kick keyframes drift 16-21 px inside one animation; corrections
+        # the punches/kick keyframes drift 16-21 px inside one animation; corrections
         # from assets/bhutta/stabilization.json keep the feet planted (drawing only).
         self.lib = AnimationLibrary(load_metadata(), FrameStabilizer(ROOT))
         for name, scale in load_plan(self.lib.meta):
@@ -361,7 +361,7 @@ class BhuttaVisuals:
             pg.draw.ellipse(s, (10, 10, 14), (int(f.x) - 46, FLOOR - 8, 92, 16))
         self.lib.blit(s, name, index, f.x, f.y, f.facing)
         if name in ('character/block', 'character/block_impact'):
-            # Task 13: the DE10-Lite board guard (code-drawn, see fpga_board.py), gripped at
+            # the DE10-Lite board guard (code-drawn, see fpga_board.py), gripped at
             # the stabilised forearm position of this frame and mirrored with facing.
             bx = f.x + f.facing * self.lib.frame_dx(name, index)
             flash = max(0.0, min(1.0, f.guard_stun / .12)) if name.endswith('impact') else 0.0
@@ -395,7 +395,7 @@ class BhuttaVisuals:
                 self.lib.blit(s, 'vfx/clone_attack_impact', min(3, int(p * 4)), event.x, event.y, event.direction)
 
     def draw_demux(self, s, arena, owner, f, direction, age):
-        """Task 13: the 1x4 DEMUX that routes the cast into the four shadow clones.
+        """the 1x4 DEMUX that routes the cast into the four shadow clones.
 
         One input from Bhutta's raised hand -> DEMUX block above him -> four outputs O0-O3, each
         wired to its own clone, with signal pulses travelling input -> block -> output -> clone

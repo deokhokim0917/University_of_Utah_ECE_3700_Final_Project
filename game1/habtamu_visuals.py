@@ -1,13 +1,13 @@
-"""Professor Habtamu rendered from the supplied named animation pack (game1/assets/habtamu/).
+"""Professor Habtamu rendered from the named animation pack (game1/assets/habtamu/).
 
-Task 12.  Layout (assets/habtamu/HABTAMU_ASSETS_README.txt, animation_metadata.json):
+Layout (assets/habtamu/animation_metadata.json):
     character/normal|muscular/<anim>/frame_NNN.png  1024x832, ground anchor (448, 768), faces right
     students/junho|deokho/<anim>/                    independent full-size student shields
     vfx/<effect>/                                    impacts, volleyball, wall burst, landing, transformation
 ONE world scale s = 162/550 for every body AND student frame, in both forms (the muscular
 raster already contains its bulk; students are never scaled by the muscle factor).
 
-ANTI-JITTER (the Task 12 priority; same fix now used for Fatemeh):
+ANTI-JITTER (the priority; same fix now used for Fatemeh):
   * World position, collision boxes and physics are never derived from images.
   * The pack's keyframes drift inside their canvas (idle slides ~41 px, a kick ~48 px at game
     scale).  stabilization.json (built by game1/tools/build_stabilization.py) gives a per-frame
@@ -62,11 +62,11 @@ ATTACK_ANIMATION = {'lpunch': 'attack_1_left_punch', 'punch': 'attack_1_left_pun
                     'rpunch': 'attack_2_right_punch', 'kick_single': 'attack_3_kick',
                     'kick_finisher': 'attack_3_kick', 'kick': 'attack_3_kick'}
 GRAB_SECONDS = .09                    # visual pull (the guard itself is active on the press)
-# Task 13 instant guard: the grab starts at the first ATTACHED frame (frame 0 is a bare reach
+# instant guard: the grab starts at the first ATTACHED frame (frame 0 is a bare reach
 # with the student still at the waiting slot), so a student is in front of Habtamu on the very
 # first drawn guard frame; the pull plays 1-2-3 in .09 s (was 0-1-2-3 in .16 s).
 GRAB_FRAMES = (1, 2, 3)
-# Task 13: waiting students hold ONE idle frame (their idle loop nodded the heads).
+# waiting students hold ONE idle frame (their idle loop nodded the heads).
 WAITING_FRAME = 0
 HOLD_FRAMES = (1, 2)                  # calm hand frames of block_student_hold (no oscillation)
 HOLD_FPS = 4
@@ -390,7 +390,7 @@ class HabtamuVisuals:
         if shield.recovering.get(student, 0) > 0:
             k = 1 - shield.recovering[student] / RECOVER_SECONDS
             return 'relieved_recovery', min(3, 2 + int(k * 2))
-        # Task 17: following Habtamu = a real walk.  The pack has no dedicated student walk, so the
+        # following Habtamu = a real walk.  The pack has no dedicated student walk, so the
         # stride frames of return_to_waiting (0-1-2-1) are cycled by distance travelled; standing
         # still shows the calm idle frame.
         walking, index, _ = shield.walking(student)

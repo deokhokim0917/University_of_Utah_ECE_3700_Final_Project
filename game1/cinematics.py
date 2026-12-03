@@ -3,7 +3,7 @@
 Timing policy (explicit)
 ------------------------
 ``PAUSE`` (default): when a special is *validated* (``begin_ability`` succeeded and the
-caster entered the Task 1 casting state), the arena queues a ``CutIn``.  While that
+caster entered the casting state), the arena queues a ``CutIn``.  While that
 cut-in is blocking, the application loop (``Session``) does **not** call
 ``arena.step``: neither fighter, no cooldown, no ability timer, no projectile and no
 collision advances.  Only presentation time (this clock and impact particles) moves.

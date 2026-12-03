@@ -1,7 +1,0 @@
-{
-  "status": "passed",
-  "method": "ZIP CRC plus full extraction and byte-for-byte SHA-256 comparison of every packaged file",
-  "archive_root": "Junho_Complete_Assets",
-  "initial_verified_files": 371,
-  "final_archive_reverified_after_report_write": true
-}

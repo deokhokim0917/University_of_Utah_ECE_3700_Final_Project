@@ -1,4 +1,4 @@
-"""Measure Game 1 startup and per-character loading with time.perf_counter() (Task 13).
+"""Measure Game 1 startup and per-character loading with time.perf_counter().
 
 Run from the project folder (one fresh process per measurement, so nothing is cached):
     py -3.12 -m game1.tools.measure_startup              # menu startup phases
@@ -61,7 +61,7 @@ def phases(headless):
     t = mark('first main-menu frame', t)
     out['TOTAL until main menu usable'] = round((time.perf_counter() - t0) * 1000, 1)
     warm = None
-    try:                                                    # Task 13 build: same as app.run
+    try:                                                    # build: same as app.run
         from game1 import frame_cache
         from game1.renderer import frame_cache_plans
         warm = frame_cache.warm(frame_cache_plans([c for c in ROSTER if c.enabled]))

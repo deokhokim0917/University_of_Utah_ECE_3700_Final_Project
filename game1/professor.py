@@ -31,7 +31,7 @@ class ProfessorFighter(Fighter):
         # juggle_token lets the *same* combo land one scripted follow-up while airborne;
         # carry scripts the airborne knockback path; reaction_events report e.g. wall hits.
         self.juggle_token=None;self.carry=None;self.reaction_events=[]
-        # Task 17: a confirmed multi-hit ultimate (Benoit's orbital strikes) holds its target in
+        # a confirmed multi-hit ultimate (Benoit's orbital strikes) holds its target in
         # hitstun under this token; only that cast's remaining strikes may connect.
         self.combo_lock=None
         # Deokho's commands (deokho_commands.py): while set, hold(self,dt) replaces this fighter's
@@ -148,7 +148,7 @@ class ProfessorFighter(Fighter):
     def can_follow_up(self,token):
         """A launched fighter accepts only the scripted follow-up of the combo that launched it."""
         if token is not None and self.alive and token==getattr(self,'combo_lock',None) and self.reaction:
-            return True                                   # Task 17: a confirmed ultimate's next strike
+            return True                                   # a confirmed ultimate's next strike
         return token is not None and self.alive and self.reaction=='fall' and token==self.juggle_token
 
     def receive_hit(self,direction,kind='punch',blocked=False,clone=False,profile=None,follow_up=None):

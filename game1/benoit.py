@@ -1,7 +1,7 @@
 """Professor Benoit: three-hit combo, orange bicycle (shield + riding skill), TRIPLE ORBITAL STRIKE.
 
 Gameplay only, independent of rendering and transport (drawing: benoit_pack_visuals.py with the
-supplied named animation pack in game1/assets/benoit/).
+named animation pack in game1/assets/benoit/).
 
 Basic attack - LEFT PUNCH -> RIGHT PUNCH -> KICK  (the shared hit-confirmed combo)
     PUNCH starts a left punch; KICK alone is an ordinary kick.  The combo advances only when the
@@ -104,11 +104,11 @@ BEAM_ACTIVE = .12                    # damaging window of each beam
 STRIKE_RECOVERY = .35                # beam breakup / impact before the next acquisition
 FINISHER_AFTERMATH = .50             # impact, shockwave, smoke, dissipation
 SATELLITE_EXIT = .30
-# Task 17: Strike I widened 72 -> 92 px (+28%).  Lock to fire stays .25 s, so a fighter standing
+# Strike I widened 72 -> 92 px (+28%).  Lock to fire stays .25 s, so a fighter standing
 # still at the lock is caught (it needs 46 + 30 = 76 px of travel = .245 s of walking), while one
 # already moving / dashing away at the lock instant, or guarding, can still avoid the confirm.
 STRIKE_WIDTHS = (92, 80, 240)        # damaging column widths == drawn warning widths
-# Task 17 confirm: a clean (unblocked) Strike I hit puts the target in a combo-lock - hitstun held
+# confirm: a clean (unblocked) Strike I hit puts the target in a combo-lock - hitstun held
 # with no movement, jump, guard or knockback escape - so Strikes II and III always connect (each
 # still locks the target's current x; nothing teleports).  The lock ends at the finisher's
 # knockdown, on KO / round end, or if the cast ends early.  A missed / blocked Strike I gives no
@@ -225,7 +225,7 @@ class TripleOrbitalStrike:
     stopped: bool = False            # the target was defeated: no further acquisitions
     end_time: float = ORBITAL_SECONDS
     done: bool = False
-    confirmed: bool = False          # Task 17: Strike I landed cleanly -> II and III guaranteed
+    confirmed: bool = False          # Strike I landed cleanly -> II and III guaranteed
     lock_target: object = None       # the fighter currently held by this cast's combo-lock
 
     def __post_init__(self):

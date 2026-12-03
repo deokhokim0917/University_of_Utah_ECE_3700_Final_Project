@@ -15,7 +15,7 @@ STAGE_SELECT = 'STAGE_SELECT'
 # 2026-12-02 easter egg: Bhutta vs Junho / Deokho story (easter_egg.py) before the VS screen.
 EASTER_EGG = 'EASTER_EGG'
 RANDOM_STAGE = 'random'
-# Task 2 additions. MAIN_MENU is only used when the application enables it, so
+# additions. MAIN_MENU is only used when the application enables it, so
 # the existing select-first flow (and its tests) keep working unchanged.
 MAIN_MENU = 'MAIN_MENU'
 TRAINING = 'TRAINING'

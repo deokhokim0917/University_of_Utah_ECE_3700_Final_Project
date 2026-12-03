@@ -1,4 +1,4 @@
-"""Optional generated art for the ECE SHOWDOWN screens (assets/showdown_ui/, see tools/install_showdown_art.py).
+"""Optional generated art for the ECE SHOWDOWN screens (assets/showdown_ui/).
 
 Every image is optional: when a file is missing, the caller keeps drawing its original look, so the
 game never depends on these files.  Images are decoded and scaled once and cached.  Presentation only.

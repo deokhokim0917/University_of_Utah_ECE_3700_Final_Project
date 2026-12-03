@@ -1,6 +1,6 @@
-"""Professor Benoit rendered from the supplied named animation pack (game1/assets/benoit/).
+"""Professor Benoit rendered from the named animation pack (game1/assets/benoit/).
 
-Task 14.  Layout (assets/benoit/BENOIT_ASSETS_README.txt, animation_metadata.json):
+Layout (assets/benoit/animation_metadata.json):
     character/<anim>/frame_NNN.png   1024x832, ground anchor (448, 768), faces right
     bicycle/shield_*                 the SAME canvas/root as the body: drawn at the body's anchor
     bicycle/skill_*                  1024x640, ground anchor (512, 576), 8-frame rolling loop

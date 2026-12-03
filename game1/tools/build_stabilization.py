@@ -1,6 +1,6 @@
 """Developer tool: measure horizontal drift in an animation pack and write stabilization.json.
 
-Why (Task 12): the supplied keyframes are independently generated images.  Inside one
+Why: the keyframes are independently generated images.  Inside one
 animation the drawn body sits at a different x in each canvas (Habtamu's idle slides ~41 px,
 Fatemeh's punches ~50 px at gameplay scale).  Drawing every frame at the same canvas anchor
 therefore makes a standing character slide forward/backward although the world position never
@@ -50,16 +50,16 @@ PACKS = {
         'groups': {'body': ('character/idle', 'character/')},
         'torso': ('walk_forward', 'walk_backward', 'jump_start', 'jump_rise', 'fall', 'landing', 'hit_light',
                   'hit_heavy', 'knockback', 'knockdown', 'grounded', 'getup', 'defeat'),
-        # Task 13: the guard frames are pinned by the feet (heel) like the other planted poses;
+        # the guard frames are pinned by the feet (heel) like the other planted poses;
         # the renderer holds the guard on one frame, and the impact recoil must not slide.
         'mixed': ('ultimate_circuit_control', 'ultimate_final_charge'),
     },
-    'benoit': {   # Task 14: the new pack claims registered soles; measured and corrected the same way
+    'benoit': {   # the new pack claims registered soles; measured and corrected the same way
         'groups': {'body': ('character/idle', 'character/')},
         'torso': ('walk_forward', 'walk_backward', 'jump_start', 'jump_rise', 'fall', 'landing', 'hit_light',
                   'hit_heavy', 'knockback', 'knockdown', 'grounded', 'getup', 'defeat'),
     },
-    'bhutta': {   # Task 13: attack_3_kick drifted ~40 px inside one animation
+    'bhutta': {   # attack_3_kick drifted ~40 px inside one animation
         'groups': {'body': ('character/idle', 'character/'), 'clones': ('clones/idle', 'clones/')},
         'torso': ('walk_forward', 'walk_backward', 'jump_start', 'jump_rise', 'fall', 'landing', 'hit_light',
                   'hit_heavy', 'knockback', 'knockdown', 'grounded', 'getup', 'defeat', 'run'),

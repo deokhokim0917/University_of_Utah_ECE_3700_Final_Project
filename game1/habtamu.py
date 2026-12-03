@@ -1,7 +1,7 @@
 """Professor Habtamu: three-hit combo, Volleyball Spike, Muscle Transformation, Ground Slam,
 Human (student) Shield.
 
-Task 12: rendered from the named animation pack in game1/assets/habtamu/ (habtamu_visuals.py)
+rendered from the named animation pack in game1/assets/habtamu/ (habtamu_visuals.py)
 with per-frame anti-jitter corrections (game1/stabilization.py).  Gameplay changes:
   * LEFT PUNCH -> RIGHT PUNCH -> KICK, hit-confirmed, 0.5 s window (same rules and timings as
     Bhutta / Bellows / Fatemeh). Muscular damage is latched when an attack starts.
@@ -9,7 +9,7 @@ with per-frame anti-jitter corrections (game1/stabilization.py).  Gameplay chang
   * When the form expires during an attack or the spike, the stats revert at once but the
     deflate visual waits until that action has finished (``deflate_pending``).
 
-Task 17:
+
   * Volleyball Spike: activation range 135 -> 185 px (centre to centre), front-only launch box
     185 px x 240 px re-checked every frame for 0.12 s, startup protected until the first active
     frame, a clean launch commits (protected) until the spike lands; a whiff or guarded launch
@@ -17,7 +17,7 @@ Task 17:
   * Junho / Deokho companions walk with him (distance-driven stride, facing their movement).
   * The shield student snaps straight back behind him the moment the guard ends.
 
-Built entirely on the shared Task 1 architecture: ``ProfessorFighter`` movement,
+Built entirely on the shared architecture: ``ProfessorFighter`` movement,
 reactions, recovery and protected casting; ``AbilitySpec`` timing and the shared skill
 cooldown; ``AttackProfile`` damage; ``AbilityArena.combo_strike``/``strike`` collision.
 No rendering here (see habtamu_visuals.py).
@@ -30,17 +30,17 @@ from .combat_rules import (AbilitySpec, AttackProfile, Reaction, MovementConfig,
                            NORMAL_ATTACKS)
 
 # ---- shared conventions -------------------------------------------------------
-# Task 13 balance patch (before -> after): spike cooldown 5.0 -> 7.0 s, spike damage 20 -> 16
+# balance patch (before -> after): spike cooldown 5.0 -> 7.0 s, spike damage 20 -> 16
 # (8+12 -> 6+10), muscular damage bonus x1.5 -> none (punches 6/7/10/11 in both forms, spike 30
 # -> 16 while muscular), landing shockwave 12 -> 8 HP, push 300 -> 200 px/s, radius 120 -> 100.
-# Balance 2026-12-02 (he won only ~30 % of simulated rounds; most of the Task 13 cut is given
+# Balance 2026-12-02 (he won only ~30 % of simulated rounds; most of the cut is given
 # back): spike cooldown 7.0 -> 6.0 s, spike 16 -> 20 (8+12), muscular damage x1.25 -> x1.4.
 # Balance 2026-12-03 (still felt weak): cooldown 5.0 s, spike 24 (10+14), muscular x1.5, slam 10.
-HABTAMU_SKILL_COOLDOWN = 5.0          # 5.0 -> 7.0 (Task 13) -> 6.0 -> 5.0
+HABTAMU_SKILL_COOLDOWN = 5.0          # 5.0 -> 7.0 -> 6.0 -> 5.0
 SPECIAL_GAUGE_COST = 100
 
 # ---- Volleyball Spike -----------------------------------------------------------
-# Task 17 reach: activation range 135 -> 185 px body-centre distance (+37%, a 125 px gap between
+# reach: activation range 135 -> 185 px body-centre distance (+37%, a 125 px gap between
 # the bodies).  For comparison his longest normal (the kick) connects up to 146 px centre to
 # centre, so the spike now reaches farther than every punch / kick but stays close-to-medium.
 SPIKE_RANGE = 185                     # max |dx| (body centres) for a valid activation (was 135)
@@ -67,14 +67,14 @@ SPIKE_PROFILE = AttackProfile(14, 3, Reaction.KNOCKDOWN, hit_seconds=.2, push_sp
 # ---- Muscle Transformation ------------------------------------------------------
 MUSCLE_CAST = 1.30                    # protected transformation animation (8 frames)
 MUSCLE_TEAR_T = .65                   # shirt rips apart (transformation frame 4)
-MUSCLE_SECONDS = 15.0                 # active muscular time, counted after the animation (Task 12: 15 s)
+MUSCLE_SECONDS = 15.0                 # active muscular time, counted after the animation (15 s)
 DAMAGE_MULTIPLIER = 1.5               # 50% stronger while transformed
 SPEED_MULTIPLIER = 1.4               # 40% faster than normal
 JUMP_HEIGHT_MULTIPLIER = 1.2
 MUSCLE_MOVEMENT = MovementConfig(MOVEMENT.jump_height_multiplier * JUMP_HEIGHT_MULTIPLIER)
 DEFLATE_SECONDS = .45                 # visual transition back to normal form
 
-# ---- three-hit combo (Task 12; identical rules to Bhutta / Bellows / Fatemeh) ------------------
+# ---- three-hit combo (identical rules to Bhutta / Bellows / Fatemeh) ------------------
 # Hit timing follows the animations: startup = frames 0-2, contact frame 003 = active, recovery 4.
 COMBO_WINDOW = .5
 COMBO = ('lpunch', 'rpunch', 'kick_finisher')
@@ -90,7 +90,7 @@ PHYSICAL = ('lpunch', 'rpunch', 'kick_single', 'kick_finisher')
 
 # ---- Ground Slam (passive while muscular) ---------------------------------------
 SLAM_PROFILE = AttackProfile(10, 2, Reaction.KNOCKBACK, hit_seconds=.24, push_speed=200,
-                             gauge_gain=0, impact='skill')     # push 300 -> 200 (Task 13)
+                             gauge_gain=0, impact='skill')     # push 300 -> 200
 SLAM_RADIUS = 100                     # horizontal reach either side of the landing point (was 120)
 SLAM_HEIGHT = 70                      # only grounded/low targets are struck
 SLAM_MIN_AIR = .12                    # a genuine jump, not a position correction
@@ -102,12 +102,12 @@ SHIELD_PULL = .08                     # fast enough to match normal blocking
 SHIELD_RELEASE = .16
 STUDENT_SLOTS = {'junho': 74, 'deokho': 118}      # distance behind Habtamu (px)
 STUDENT_FOLLOW_SPEED = 520.0
-# Task 17 companion walk: the students' return_to_waiting frames 0-1-2 are a walking stride; the
+# companion walk: the students' return_to_waiting frames 0-1-2 are a walking stride; the
 # cycle advances with the distance actually travelled, so the steps match the follow speed.
 STUDENT_WALK_CYCLE = (0, 1, 2, 1)
 STUDENT_WALK_STEP_PX = 24.0           # travel per walk frame
 STUDENT_WALK_HOLD = .08               # keep walking this long after stopping (no 1-frame flicker)
-# Task 12: where the held student stands in front (world px, measured from the pack's
+# where the held student stands in front (world px, measured from the pack's
 # shield_attachments; habtamu_visuals.SHIELD_HOLD uses the same values) and how long the
 # released student shows relief before walking back to its waiting slot.
 SHIELD_FRONT = {False: 86, True: 94}
@@ -177,7 +177,7 @@ class HumanShield:
         self.recovering = {}            # student -> seconds of relief left after a release
         self.hits = 0                   # blocked hits absorbed in the current sequence
         self._guard = 0.0
-        self.walk_phase = {}            # Task 17: distance-driven walk cycle per student
+        self.walk_phase = {}            # distance-driven walk cycle per student
         self.walk_dir = {}
         self.walk_hold = {}
 
@@ -210,7 +210,7 @@ class HumanShield:
         for name in STUDENTS:
             target = self.slot_x(fighter, name)
             x = self.positions.get(name, target)
-            if self.recovering.get(name, 0) > 0:          # (legacy relief pose; unused since Task 17)
+            if self.recovering.get(name, 0) > 0:          # (legacy relief pose; unused)
                 self.recovering[name] = max(0.0, self.recovering[name] - dt)
                 continue
             step = STUDENT_FOLLOW_SPEED * dt
@@ -244,7 +244,7 @@ class HumanShield:
                 self.struck = .32                            # the shield takes the blocked hit
                 self.hits += 1
         elif self.phase != 'idle':
-            # Task 17: guard released (button up, hit, knockdown, jump, KO...): the student snaps
+            # guard released (button up, hit, knockdown, jump, KO...): the student snaps
             # straight back to its waiting slot behind Habtamu and the shield state is cleared.
             self._released(fighter)
             self.phase, self.selected, self.t = 'idle', None, 0.0
@@ -278,7 +278,7 @@ class Habtamu(ProfessorFighter):
     normal_attacks = HABTAMU_ATTACKS
     getup_frames = (29, 29)
     cpu_skill_distance = (0, SPIKE_RANGE - 15)
-    # Task 17: protected only until the first active frame (a press is never stopped by a jab
+    # protected only until the first active frame (a press is never stopped by a jab
     # during the .14 s wind-up); after a clean launch he stays protected until the spike lands.
     skill_spec = AbilitySpec('spike', SPIKE_DURATION, cooldown=HABTAMU_SKILL_COOLDOWN,
                              protected_until=SPIKE_LAUNCH_T,
@@ -298,7 +298,7 @@ class Habtamu(ProfessorFighter):
         self.spike_launched = False
         self.spike_jumped = False
         self.spike_connected = False
-        self.spike_resolved = False       # Task 17: launch window closed (hit / guarded / whiff)
+        self.spike_resolved = False       # launch window closed (hit / guarded / whiff)
         self.spike_missed = False
         self.spike_window = 0.0
         self.spike_spiked = False         # the spike contact has been resolved
@@ -358,7 +358,7 @@ class Habtamu(ProfessorFighter):
     def protected_casting(self):
         if super().protected_casting:
             return True
-        # Task 17: a confirmed launch commits the automatic combo - nothing breaks it before the
+        # a confirmed launch commits the automatic combo - nothing breaks it before the
         # spike contact (the opponent is already in a launch reaction and cannot escape).
         return bool(self.alive and self.ability == 'spike' and self.spike_launched and not self.spike_spiked)
 
@@ -423,7 +423,7 @@ class Habtamu(ProfessorFighter):
         if self.ability != 'spike':
             return
         if not self.spike_resolved and 0 in self._cast_events:
-            # Task 17 forgiving launch window: the first check ran on the SPIKE_LAUNCH_T event;
+            # forgiving launch window: the first check ran on the SPIKE_LAUNCH_T event;
             # keep re-checking the same single-hit launch every frame for SPIKE_ACTIVE seconds
             # while holding the launch pose (the rest of the combo stays aligned to contact).
             self.spike_window += dt
@@ -540,7 +540,7 @@ class Habtamu(ProfessorFighter):
             if self.ability != 'spike' or self.spike_resolved or uid != self.attack_id:
                 return
             first = self.spike_window == 0.0
-            # Task 17: front-only box from his centre, SPIKE_BOX_REACH long, floor to
+            # front-only box from his centre, SPIKE_BOX_REACH long, floor to
             # SPIKE_BOX_HEIGHT; the facing direction is the cast's (both sides mirror exactly).
             reach = SPIKE_BOX_REACH
             left = self.x if direction > 0 else self.x - reach

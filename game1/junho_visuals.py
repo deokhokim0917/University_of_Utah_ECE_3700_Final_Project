@@ -1,6 +1,6 @@
-"""Junho's rendering, built only from the supplied sheets in game1/assets/junho/.
+"""Junho's rendering, built only from the sheets in game1/assets/junho/.
 
-Frame meanings follow assets/junho/readme.txt (zero-based, left->right, top->bottom):
+Frame layout of the Junho sprite sheet (zero-based, left->right, top->bottom):
   junho_core_4x4            idle, walk, crouch, jump, jab / straight, cap-adjust and stretch idles
   junho_bottle_combat_4x4   explicit source rectangles (uneven rows): overhead strike 0-3, two-handed
                             skill 4-7, Hydro Guard 8-11, Overdrive Kick 12-15 (jug baked in 0-11)

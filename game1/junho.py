@@ -1,6 +1,6 @@
 """Junho (V2) - close-range fighter with an enormous translucent water bottle.
 
-Gameplay only.  Rendering: junho_pack_visuals.py with the supplied Junho V2 pack in
+Gameplay only.  Rendering: junho_pack_visuals.py with the Junho V2 pack in
 game1/assets/junho/.  Everything is built on the shared systems every character uses:
 ``ProfessorFighter`` movement / guard / reactions / normal-attack data, ``AbilitySpec`` casts,
 ``AbilityArena.strike`` / ``combo_strike`` / ``hit_clone`` / ``add_effect`` and the shared
@@ -18,9 +18,9 @@ Basic attack - THREE-HIT WATER BOTTLE COMBO (shared hit-confirmed combo conventi
 Basic skill - MOBILE HYDRO CYCLONE (standard 5 s cooldown)
     Starts on the press.  While spinning, LEFT / RIGHT (joystick or keyboard) move Junho at
     CYCLONE_MOVE_SCALE (70 %) of his walk speed; world x comes from this code, never from the art.
-    The circular hitbox (radius CYCLONE_RADIUS = 130 px since Task 17, was 92) follows him.  Five
+    The circular hitbox (radius CYCLONE_RADIUS = 130 px, was 92) follows him.  Five
     contacts (2 dmg, one hit id each, per-target interval 0.18 s) and a stronger final strike
-    (6 dmg, knockdown + knockback): 16 total.  Task 17: ordinary punches / kicks / basic combos
+    (6 dmg, knockdown + knockback): 16 total.  ordinary punches / kicks / basic combos
     (BASIC_MELEE) still damage him but do not stop the spin; skill hits (projectiles, long-range
     and other skills) and ultimates interrupt it as before.
 
@@ -33,7 +33,7 @@ Separate special - none.  Junho's ``special_spec`` IS the ultimate (one skill + 
     ultimate is the convention for every character).  Nothing was invented.
 
 Ultimate - HYDRO PRISON (full gauge; replaces Maximum Hydro Overdrive completely)
-    Portrait cut-in (the shared PAUSE cut-in: the opponent is paused only then).  Task 17 rules:
+    Portrait cut-in (the shared PAUSE cut-in: the opponent is paused only then).  rules:
     the capture is DECIDED ONCE, on the frame the ultimate is accepted: an opponent whose centre is
     in front of Junho within PRISON_CAPTURE_RANGE (360 px, ~6 fighter widths beyond his body),
     in ANY state (standing, crouching, guarding, jumping, falling, hitstun, knocked down, lying,
@@ -97,12 +97,12 @@ CYCLONE_HITS = (.22, .40, .58, .76, .94)      # spaced 0.18 s: the per-target hi
 CYCLONE_FINAL = 1.20
 CYCLONE_WINDOW = .09             # each contact retries this long (a target leaving hit-stun is caught)
 CYCLONE_MOVE_SCALE = .70         # fraction of Junho's walk speed while spinning (configurable)
-# Task 17 reach: his basic swing reaches 78 px beyond his body edge (138 px centre to centre);
+# reach: his basic swing reaches 78 px beyond his body edge (138 px centre to centre);
 # the spin now reaches 100 px beyond it (+28%; was 62 px, i.e. a 160 px centre-to-centre reach,
 # was 122).  Hitbox only - Junho's hurtbox (body) is unchanged; the vortex art is scaled to match.
 CYCLONE_RADIUS = 130             # circular area: Junho's current x +/- radius (was 92)
 CYCLONE_VFX_SCALE = 1.55          # spin VFX enlarged with the reach (vortex ~210 px wide, was ~135)
-# Task 17 interruption classes (game1.combat.BASIC_MELEE): ordinary punches / kicks / basic combos
+# interruption classes (game1.combat.BASIC_MELEE): ordinary punches / kicks / basic combos
 # still deal their damage to a spinning Junho but do not stop the Cyclone (no hitstun, no knock-
 # back).  Skill hits (projectiles such as Fatemeh's Thunder Arrow, long-range and other skills)
 # and ultimates keep the existing rule: a hit cancels the spin, its hitbox and VFX end at once,
@@ -126,7 +126,7 @@ HOLD_TIMES = {'pull': .15, 'fill': 0.0, 'current': .50, 'drain': 1.25, 'release'
 TICKS = (.20, .38, .56, .74, .92, 1.10)      # underwater damage ticks (explicit, one hit id each)
 # After a miss: the empty bottle holds briefly, shrinks, Junho recovers.
 EMPTY_TIMES = {'hold': 0.0, 'shrink': .35, 'recovery': .63, 'end': .90}
-# Task 17 capture rule: decided ONCE, at activation (the frame the ULTIMATE input is accepted).
+# capture rule: decided ONCE, at activation (the frame the ULTIMATE input is accepted).
 # The opponent is captured when its body centre is in front of Junho, from overlapping him
 # (-PRISON_CAPTURE_BEHIND) up to PRISON_CAPTURE_RANGE px from his centre - i.e. up to 6
 # fighter widths (BODY_W = 60) beyond his own body, any height (standing, crouching, jumping,
@@ -150,7 +150,7 @@ CAPTURE_PROFILE = AttackProfile(4, 8, Reaction.KNOCKDOWN, hit_seconds=.3, push_s
                                 gauge_gain=0, impact='special', cinematic='hit')
 TICK_PROFILE = AttackProfile(3, 0, Reaction.KNOCKDOWN, hit_seconds=.3, push_speed=0, launch_speed=0,
                              gauge_gain=0, impact='normal', cinematic='hit')
-# Task 17: a successful prison ends in the shared KNOCKDOWN (thrown out of the bottle -> lands ->
+# a successful prison ends in the shared KNOCKDOWN (thrown out of the bottle -> lands ->
 # lies .45 s -> gets up .30 s), never a standing stagger.  Same 10 damage as before.
 RELEASE_PROFILE = AttackProfile(10, 0, Reaction.KNOCKDOWN, hit_seconds=.4, push_speed=300, launch_speed=380,
                                 gauge_gain=0, impact='special', cinematic='final')
@@ -240,7 +240,7 @@ class HydroCyclone:
 
 
 def prison_capturable(caster, target, direction):
-    """Task 17 activation test (deterministic, evaluated once): in front and within range."""
+    """activation test (deterministic, evaluated once): in front and within range."""
     if target is None or not getattr(target, 'alive', True) or getattr(target, 'defeated', False):
         return False                                   # KO / round over: never captured
     if getattr(target, 'protected_casting', False):
@@ -277,7 +277,7 @@ class PrisonCarry:
 class HydroPrison:
     """Activation (capture decided) -> one slam -> giant bottle in front -> capture / empty bottle.
 
-    Task 17: whether the opponent is captured is decided when the ultimate is accepted
+    whether the opponent is captured is decided when the ultimate is accepted
     (Junho.begin_ability) and never re-evaluated.  A doomed opponent is pinned at once (pending
     capture: no attacks, no movement, no escape, its current reaction frozen) until the bottle
     closes over it at PRISON_TIMES['capture'].
@@ -323,7 +323,7 @@ class HydroPrison:
         return (x - CAPTURE_HALF_WIDTH, FLOOR - CAPTURE_TOP, 2 * CAPTURE_HALF_WIDTH, CAPTURE_TOP)
 
     def in_zone(self, target):
-        """Task 17: the activation decision (kept for callers/tests; never re-evaluated)."""
+        """the activation decision (kept for callers/tests; never re-evaluated)."""
         return self.capture_planned
 
     @property
@@ -504,7 +504,7 @@ class HydroPrison:
 
 class Junho(ProfessorFighter):
     character_id = CHARACTER_ID
-    accepts_hit_category = True                    # Task 17: told which attack class hit him
+    accepts_hit_category = True                    # told which attack class hit him
     skill_label = 'HYDRO CYCLONE'
     getup_frames = (0, 3)
     normal_attacks = JUNHO_ATTACKS
@@ -526,7 +526,7 @@ class Junho(ProfessorFighter):
         self.cyclone_travel = 0                    # -1 / 0 / +1 while spinning (presentation)
         self._cast_end = None
         self._vulnerable_from = None
-        self.prison_decision = None                # Task 17: capture decided at activation
+        self.prison_decision = None                # capture decided at activation
         self.cyclone_armor_hits = 0                # basic-melee hits absorbed while spinning
 
     # ---- three-hit water bottle combo (shared convention: Bhutta / Benoit / Fatemeh ...) -------
@@ -595,7 +595,7 @@ class Junho(ProfessorFighter):
                     category=None):
         if (self.ability == 'cyclone' and category in CYCLONE_ARMOR_CLASSES and not blocked
                 and self.hittable and self.alive):
-            # Task 17: basic melee lands (damage, gauge, impact effect) but the spin continues.
+            # basic melee lands (damage, gauge, impact effect) but the spin continues.
             if not clone:
                 self.gain_gauge(TAKEN_HIT_GAUGE_GAIN)
             self.cyclone_armor_hits += 1
@@ -605,7 +605,7 @@ class Junho(ProfessorFighter):
     def begin_ability(self, spec, opponent):
         started = super().begin_ability(spec, opponent)
         if started and spec is self.special_spec:
-            # Task 17: the ONE capture decision, made on the frame the ULTIMATE is accepted.
+            # the ONE capture decision, made on the frame the ULTIMATE is accepted.
             self.prison_decision = {'cast_id': self.attack_id,
                                     'capture': prison_capturable(self, opponent, self.ability_direction),
                                     'target_x': float(opponent.x)}
@@ -628,7 +628,7 @@ class Junho(ProfessorFighter):
     def end_cast_at(self, end, vulnerable_from=None):
         """The ultimate ends after the empty bottle / after the release + recovery.
 
-        Task 17: Junho stays protected for the WHOLE cast (capture or miss); vulnerable_from is
+        Junho stays protected for the WHOLE cast (capture or miss); vulnerable_from is
         kept only for compatibility and None means "protected until the cast ends"."""
         self._cast_end = min(end, self.special_spec.duration)
         self._vulnerable_from = vulnerable_from

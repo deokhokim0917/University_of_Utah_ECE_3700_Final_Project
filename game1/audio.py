@@ -58,13 +58,13 @@ def _bellows(name, freq, duration, rng):
         if name == 'pressure':      # seamless loop: whole cycles, constant level
             tone = .5*math.sin(math.tau*58*t)+.3*math.sin(math.tau*116*t)+.2*rng.uniform(-1,1)
             samples.append(int(tone*3600)); continue
-        if name == 'wrench_ratchet':  # Task 10: three dry ratchet clicks
+        if name == 'wrench_ratchet':  # three dry ratchet clicks
             click = (t*12.5) % 1
             tone = (math.sin(math.tau*freq*t)*.4+.6*rng.uniform(-1,1)) if click < .12 else 0.0
             samples.append(int(tone*(1-click/.12 if click < .12 else 0)*5200)); continue
         pitch = freq*(1+1.5*p if name == 'speaker_charge' else 1-.6*p)
         tone = math.sin(math.tau*pitch*t)
-        if name == 'hammer_hit':      # Task 10: metallic clank (two inharmonic partials + noise)
+        if name == 'hammer_hit':      # metallic clank (two inharmonic partials + noise)
             tone = .45*tone+.3*math.sin(math.tau*pitch*2.76*t)+.25*rng.uniform(-1,1)
         if name in ('turret_shot','construct','sonic'): tone = .5*tone+.5*rng.uniform(-1,1)
         samples.append(int(tone*(1-p)**1.4*6500))

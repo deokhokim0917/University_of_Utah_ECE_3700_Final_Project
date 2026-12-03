@@ -1,6 +1,6 @@
 # ECE Showdown balance (2026-12-03)
 
-Every fighter has 200 HP. These are the current values; older numbers in the per-character READMEs are history.
+Every fighter has 200 HP. These are the current values.
 
 | Fighter | Changed | Before | Now |
 |---|---|---|---|

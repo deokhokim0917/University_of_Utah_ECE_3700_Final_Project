@@ -1,4 +1,4 @@
-"""Task 2: Training Mode flow, dummy and session isolation (items 16-29, 35)."""
+"""Training Mode flow, dummy and session isolation (items 16-29, 35)."""
 import random
 import unittest
 from dataclasses import replace
@@ -121,7 +121,7 @@ class DummyTests(unittest.TestCase):
         self.assertAlmostEqual(dummy.x, S.WIDTH * 2 / 3)
         player.x = dummy.x - 100
         frame(session, ActionControls(punch=True)); frame(session, n=100)        # past the 0.5 s combo window
-        self.assertEqual((arena.stats.last_damage, arena.stats.last_tier), (6, NORMAL))   # Task 14: left punch
+        self.assertEqual((arena.stats.last_damage, arena.stats.last_tier), (6, NORMAL))   # left punch
         frame(session, ActionControls(kick=True)); frame(session, n=80)
         self.assertEqual(arena.stats.last_damage, 10)                         # ordinary kick (combo convention)
         self.assertFalse(dummy.reaction)                                  # never knocked down
@@ -323,7 +323,7 @@ class StuckStateTests(unittest.TestCase):                              # item 35
                         protected = protected + 1 if casting else 0
                         asking = any(getattr(f, 'ability', '') == 'wrong_answer' for f in session.arena.fighters)
                         long_cast = (long_cast or asking) if casting else False
-                    # Task 17: time spent inside an opponent's scripted hold (a carry: Bellows'
+                    # time spent inside an opponent's scripted hold (a carry: Bellows'
                     # sonic pin, Deokho's dragon, Junho's Hydro Prison) is bounded separately -
                     # a normal hit right before such a hold no longer counts as being "stuck".
                     # Like `protected`, a reaction frozen by a presentation hold (an opponent's

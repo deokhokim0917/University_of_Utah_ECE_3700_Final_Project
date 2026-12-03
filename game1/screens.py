@@ -51,7 +51,7 @@ class Screens(UI):
     def __init__(self, roster, fighter_renderer):
         super().__init__()
         self.roster = roster
-        # Task 13: portraits load on first use through the shared image cache (the background
+        # portraits load on first use through the shared image cache (the background
         # prefetch thread has usually decoded them already), instead of 14 synchronous decodes
         # (~0.5 s measured) before the main menu could appear.
         self.portraits = LazyPortraits(roster, fighter_renderer, self.fallback)
