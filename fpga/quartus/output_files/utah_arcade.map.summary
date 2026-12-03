@@ -1,0 +1,16 @@
+Analysis & Synthesis Status : Successful - Thu Dec  3 10:38:52 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : utah_arcade
+Top-level Entity Name : arcade_top
+Family : MAX 10
+Total logic elements : 2,398
+    Total combinational functions : 2,029
+    Dedicated logic registers : 1,395
+Total registers : 1395
+Total pins : 86
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
+UFM blocks : 0
+ADC blocks : 0
