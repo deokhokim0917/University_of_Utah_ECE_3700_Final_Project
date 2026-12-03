@@ -7,8 +7,8 @@ artwork in this repository were created by Deokho Kim and Junho Yun for the
 ECE 3700 final project.
 
 * **Code** is licensed under the MIT License (`/LICENSE`).
-* **Artwork** (character art, sprites, portraits, stages, UI and menu art) is licensed under
-  CC BY-NC 4.0 (`licenses/ASSETS_LICENSE.md`).
+* **Artwork** (character art, sprites, portraits, stages, UI and menu art) is
+  all rights reserved and not licensed for reuse (`licenses/ASSETS_LICENSE.md`).
 
 ## Earlier team RTL
 

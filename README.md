@@ -11,7 +11,7 @@
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![Pygame](https://img.shields.io/badge/Pygame-2.6-2E8B57)
 ![Code: MIT](https://img.shields.io/badge/Code-MIT-green)
-![Art: CC BY-NC 4.0](https://img.shields.io/badge/Art-CC%20BY--NC%204.0-lightgrey)
+![Art: All rights reserved](https://img.shields.io/badge/Art-All%20rights%20reserved-red)
 
 <img src="arcade_assets/fighter_card.png" width="49%" alt="ECE Showdown fighting game"> <img src="arcade_assets/tetris_card.png" width="49%" alt="UAC Tetris">
 
@@ -224,7 +224,8 @@ ECE 3700-301 Digital System Design, University of Utah.
 
 * **Code:** [MIT License](LICENSE).
 * **Artwork** (all original images: fighters, stages, UI, Tetris art, menu cards, diagrams):
-  [CC BY-NC 4.0](licenses/ASSETS_LICENSE.md). You may share and adapt it with credit, but not commercially.
+  **All rights reserved.** See [`licenses/ASSETS_LICENSE.md`](licenses/ASSETS_LICENSE.md).
+  The characters depict real people, so please do not copy, repost or reuse the images.
 * Third-party fonts, sound effects and reference documents are listed in
   [`licenses/PROVENANCE.md`](licenses/PROVENANCE.md).
 * The fighting game was inspired by

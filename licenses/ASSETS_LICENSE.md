@@ -1,36 +1,32 @@
-# Artwork license: CC BY-NC 4.0
+# Artwork: All Rights Reserved
 
-Copyright (c) 2026 Deokho Kim and Junho Yun
+Copyright (c) 2026 Deokho Kim and Junho Yun. All rights reserved.
 
-All original images in this repository are licensed under the
-**Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)**:
-https://creativecommons.org/licenses/by-nc/4.0/
+The original images in this repository are **not** covered by the MIT License and are
+**not** licensed for reuse. They include character art depicting real people (ECE faculty
+members and the authors), and are published only so the project can be viewed and run
+as a portfolio and course piece.
 
 This covers every original `.png`, `.gif` and `.svg` file in:
 
-* `game1/assets/`: fighter sprites, portraits, cinematics, stages, HUD and UI art
-* `tetris_premium/assets/`: UAC Tetris backgrounds, characters, Santa's Forge, events and UI art
-* `arcade_assets/`: arcade menu cards
-* `docs/`: wiring diagrams, contact sheets and previews
+* `game1/assets/` (fighter sprites, portraits, cinematics, stages, HUD and UI art)
+* `tetris_premium/assets/` (UAC Tetris backgrounds, characters, Santa's Forge, events and UI art)
+* `arcade_assets/` (arcade menu cards)
+* `docs/` (wiring diagrams, contact sheets and previews)
 
-It does **not** cover:
+## What is allowed
 
-* the Terasic DE10-Lite schematic excerpts (`docs/de10_schematic_*`)
-* fonts (`tetris_premium/assets/fonts/`, which have their own license)
-* audio (see `game1/assets/audio/CREDITS.txt`)
+* Viewing the artwork on GitHub, and cloning or forking the repository to build and play
+  the game for personal or educational use, as permitted by GitHub's Terms of Service.
 
-## You are free to
+## What is not allowed without written permission from both authors
 
-* **Share:** copy and redistribute the artwork in any medium or format.
-* **Adapt:** remix, transform and build upon it.
+* Copying, redistributing, reposting or publishing the images outside this repository
+* Modifying them or using them in other projects, games, videos, social media or AI training
+* Any commercial use
+* Using the likenesses of the people depicted for any purpose
 
-## Under these terms
+To ask for permission, open an issue on this repository.
 
-* **Attribution:** credit "Deokho Kim and Junho Yun (Utah Arcade)", link to the license, and indicate
-  any changes you made.
-* **NonCommercial:** you may not use the artwork for commercial purposes.
-
-Several characters depict real people. Do not use the artwork to misrepresent, ridicule or imply
-endorsement by the people shown.
-
-The **code** in this repository is licensed separately under the MIT License (see `/LICENSE`).
+Excluded from this notice (they have their own licenses, see `licenses/PROVENANCE.md`):
+the Terasic DE10-Lite schematic excerpts (`docs/de10_schematic_*`), fonts and audio.
