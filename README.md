@@ -19,6 +19,15 @@
 
 ---
 
+## Videos
+
+| Trailer | Hardware demo | Full walkthrough |
+|:---:|:---:|:---:|
+| [![UAC Arcade trailer](https://img.youtube.com/vi/iGA3e3ygQMo/hqdefault.jpg)](https://youtu.be/iGA3e3ygQMo) | [![Hardware demo](https://img.youtube.com/vi/u3syPbmVcCQ/hqdefault.jpg)](https://youtu.be/u3syPbmVcCQ) | [![Full walkthrough](https://img.youtube.com/vi/SckRraraeXc/hqdefault.jpg)](https://youtu.be/SckRraraeXc) |
+| A short look at the games | Two players on the real FPGA hardware | Every feature explained in detail |
+
+---
+
 ## Overview
 
 Utah Arcade turns a Terasic **DE10-Lite** board into the "brain" of a two-game arcade machine.
